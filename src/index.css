@@ -1,0 +1,264 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --font-latin: 'Inter', system-ui, -apple-system, sans-serif;
+    --font-arabic: 'IBM Plex Sans Arabic', 'Inter', system-ui, sans-serif;
+  }
+
+  html {
+    font-family: var(--font-latin);
+    scroll-behavior: smooth;
+  }
+
+  html[lang="ar"] {
+    font-family: var(--font-arabic);
+  }
+}
+
+.font-arabic {
+  font-family: var(--font-arabic);
+}
+
+.font-latin {
+  font-family: var(--font-latin);
+}
+
+/* Ensure KaTeX formulas always render left-to-right even inside RTL Arabic blocks */
+.katex-inline {
+  direction: ltr;
+  unicode-bidi: isolate;
+  display: inline-block;
+  max-width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding-block: 0.12em;
+  margin-inline: 0.16em;
+  vertical-align: middle;
+  scrollbar-width: none;
+  -webkit-overflow-scrolling: touch;
+}
+
+.katex-inline::-webkit-scrollbar {
+  display: none;
+}
+
+.katex-display-block {
+  direction: ltr;
+  unicode-bidi: isolate;
+  max-width: 100%;
+  margin-block: 0.85rem;
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding-block: 0.35rem;
+  -webkit-overflow-scrolling: touch;
+  break-inside: avoid;
+  page-break-inside: avoid;
+}
+
+.katex-display-block .katex-display {
+  margin: 0;
+}
+
+/* Clean, well-defined elevation shadow behind every card + subtle lift & ambient glow on hover */
+.exercise-card {
+  position: relative;
+  transition:
+    transform 280ms cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 240ms cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 300ms cubic-bezier(0.22, 1, 0.36, 1),
+    background-color 220ms ease;
+  box-shadow:
+    0 1px 3px rgba(15, 23, 42, 0.06),
+    0 8px 24px -6px rgba(15, 23, 42, 0.09);
+}
+
+.exercise-card:hover {
+  transform: translateY(-2px);
+  box-shadow:
+    0 4px 10px rgba(4, 120, 87, 0.07),
+    0 16px 34px -10px rgba(15, 23, 42, 0.13);
+}
+
+.dark .exercise-card {
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.05),
+    0 4px 12px rgba(0, 0, 0, 0.42),
+    0 14px 32px -10px rgba(0, 0, 0, 0.65);
+}
+
+.dark .exercise-card:hover {
+  transform: translateY(-2px);
+  box-shadow:
+    inset 0 1px 0 rgba(52, 211, 153, 0.18),
+    0 0 0 1px rgba(16, 185, 129, 0.2),
+    0 18px 40px -12px rgba(0, 0, 0, 0.78),
+    0 8px 26px -8px rgba(16, 185, 129, 0.14);
+}
+
+.dark .exercise-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  pointer-events: none;
+  opacity: 0;
+  background: radial-gradient(
+    420px circle at 50% 0%,
+    rgba(16, 185, 129, 0.08),
+    transparent 65%
+  );
+  transition: opacity 320ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.dark .exercise-card:hover::before {
+  opacity: 1;
+}
+
+/* Smooth continuous horizontal scrolling marquee (Bandeau d'affichage) */
+@keyframes marquee-scroll {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.marquee-track {
+  display: flex;
+  width: max-content;
+  animation: marquee-scroll 34s linear infinite;
+  will-change: transform;
+}
+
+.marquee-container:hover .marquee-track {
+  animation-play-state: paused;
+}
+
+.marquee-mask {
+  mask-image: linear-gradient(
+    to right,
+    transparent 0%,
+    black 7%,
+    black 93%,
+    transparent 100%
+  );
+  -webkit-mask-image: linear-gradient(
+    to right,
+    transparent 0%,
+    black 7%,
+    black 93%,
+    transparent 100%
+  );
+}
+
+/* Custom color-inverting cursor (desktop fine pointer only) */
+.custom-invert-cursor {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 18px;
+  height: 18px;
+  margin-left: -9px;
+  margin-top: -9px;
+  border-radius: 9999px;
+  background-color: #ffffff;
+  mix-blend-mode: difference;
+  pointer-events: none;
+  z-index: 9999;
+  will-change: transform, opacity;
+  transition: width 180ms ease, height 180ms ease, margin 180ms ease, opacity 180ms ease;
+}
+
+.custom-invert-cursor.is-pointer {
+  width: 34px;
+  height: 34px;
+  margin-left: -17px;
+  margin-top: -17px;
+}
+
+@media (pointer: coarse), (hover: none), (prefers-reduced-motion: reduce) {
+  .custom-invert-cursor {
+    display: none !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .marquee-track {
+    animation: none !important;
+    width: 100%;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+  }
+  .marquee-duplicate {
+    display: none !important;
+  }
+  .marquee-mask {
+    mask-image: none;
+    -webkit-mask-image: none;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Printable A4 Document Stylesheet */
+@page {
+  size: A4;
+  margin: 14mm 14mm 16mm 14mm;
+}
+
+@media print {
+  .custom-invert-cursor,
+  .no-print {
+    display: none !important;
+  }
+
+  html,
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+    font-size: 11pt !important;
+    line-height: 1.7 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  .print-sheet {
+    max-width: none !important;
+    width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    border: none !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    background: #ffffff !important;
+    color: #000000 !important;
+  }
+
+  .print-exercise * {
+    color: #000000 !important;
+  }
+
+  .print-solution {
+    background: #f8fafc !important;
+    border-color: #cbd5e1 !important;
+    border-inline-start-color: #000000 !important;
+  }
+
+  .exercise-figure,
+  .katex-display-block,
+  .print-avoid-break {
+    break-inside: avoid !important;
+    page-break-inside: avoid !important;
+  }
+}
