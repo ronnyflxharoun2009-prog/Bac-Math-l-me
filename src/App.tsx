@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useMemo, useState } from 'react';
 import { AnimatePresence, motion, useReducedMotion } from 'motion/react';
-import { WarningCircle } from '@phosphor-icons/react';
+import { ArrowLeft, ArrowRight, WarningCircle } from '@phosphor-icons/react';
 import {
   getEnabledChapters,
   getSubjectById,
@@ -9,13 +9,16 @@ import {
 } from './config/subjects';
 import type { Exercise, Language, Theme } from './types/exercise';
 import { getCopy } from './i18n/translations';
+import { normalizeExercises } from './utils/exerciseHelpers';
 import { Navbar } from './components/Navbar';
+import { SubjectSelector } from './components/SubjectSelector';
 import { ChapterList } from './components/ChapterList';
 import { ChapterExercisesView } from './components/ChapterExercisesView';
 import { ExerciseDetailView } from './components/ExerciseDetailView';
 import { CustomCursor } from './components/CustomCursor';
 
 type ViewMode =
+  | { kind: 'landing' }
   | { kind: 'home' }
   | { kind: 'chapter'; chapterId: string }
   | { kind: 'exercise'; chapterId: string; exerciseId: string };
@@ -31,7 +34,9 @@ function getInitialTheme(): Theme {
 
 function getInitialLang(): Language {
   if (typeof window === 'undefined') return 'fr';
-  return window.localStorage.getItem('bac-lang') === 'ar' ? 'ar' : 'fr';
+  const saved = window.localStorage.getItem('bac-lang');
+  if (saved === 'ar' || saved === 'en' || saved === 'fr') return saved;
+  return 'fr';
 }
 
 export function App() {
@@ -42,13 +47,15 @@ export function App() {
   const [loading, setLoading] = useState<boolean>(true);
   const [error, setError] = useState<string | null>(null);
 
-  const [view, setView] = useState<ViewMode>({ kind: 'home' });
+  const [view, setView] = useState<ViewMode>({ kind: 'landing' });
   const [yearFilter, setYearFilter] = useState<number | 'all'>('all');
   const [subjectNumFilter, setSubjectNumFilter] = useState<1 | 2 | 'all'>('all');
 
   const reduceMotion = useReducedMotion();
   const copy = getCopy(lang);
+  const BackIcon = lang === 'ar' ? ArrowRight : ArrowLeft;
   const activeSubject = useMemo(() => getSubjectById(activeSubjectId), [activeSubjectId]);
+  const enabledSubjects = useMemo(() => SUBJECTS.filter((s) => s.enabled), []);
   const enabledChapters = useMemo(() => getEnabledChapters(activeSubject), [activeSubject]);
   const upcomingChapters = useMemo(() => getUpcomingChapters(activeSubject), [activeSubject]);
   const upcomingSubjects = useMemo(() => SUBJECTS.filter((s) => !s.enabled), []);
@@ -81,10 +88,17 @@ export function App() {
       if (!res.ok) {
         throw new Error(`HTTP ${res.status}`);
       }
-      const data: Exercise[] = await res.json();
+      const rawData: unknown[] = await res.json();
+      const data = normalizeExercises(rawData);
       const sorted = [...data].sort((a, b) => {
-        if (b.year !== a.year) return b.year - a.year;
-        if (a.subject !== b.subject) return a.subject - b.subject;
+        if (a.year !== b.year) {
+          if (a.year === 0) return 1;
+          if (b.year === 0) return -1;
+          return b.year - a.year;
+        }
+        const subA = a.subject ?? 0;
+        const subB = b.subject ?? 0;
+        if (subA !== subB) return subA - subB;
         return a.exercise_number - b.exercise_number;
       });
       setExercises(sorted);
@@ -107,7 +121,7 @@ export function App() {
   }, [enabledChapters, exercises]);
 
   const currentChapter = useMemo(() => {
-    if (view.kind === 'home') return null;
+    if (view.kind === 'home' || view.kind === 'landing') return null;
     return enabledChapters.find((c) => c.id === view.chapterId) ?? null;
   }, [view, enabledChapters]);
 
@@ -117,7 +131,15 @@ export function App() {
   }, [currentChapter, exercises]);
 
   const availableYears = useMemo(() => {
-    return Array.from(new Set(chapterExercises.map((ex) => ex.year))).sort((a, b) => b - a);
+    return Array.from(new Set(chapterExercises.map((ex) => ex.year))).sort((a, b) => {
+      if (a === 0) return 1;
+      if (b === 0) return -1;
+      return b - a;
+    });
+  }, [chapterExercises]);
+
+  const hasSubjectSplit = useMemo(() => {
+    return chapterExercises.some((ex) => ex.subject === 1 || ex.subject === 2);
   }, [chapterExercises]);
 
   const filteredChapterExercises = useMemo(() => {
@@ -183,6 +205,21 @@ export function App() {
     window.scrollTo({ top: 0, behavior: reduceMotion ? 'auto' : 'smooth' });
   };
 
+  const selectSubject = (id: string) => {
+    setActiveSubjectId(id);
+    setYearFilter('all');
+    setSubjectNumFilter('all');
+    setView({ kind: 'home' });
+    window.scrollTo({ top: 0, behavior: reduceMotion ? 'auto' : 'smooth' });
+  };
+
+  const goToLanding = () => {
+    setYearFilter('all');
+    setSubjectNumFilter('all');
+    setView({ kind: 'landing' });
+    window.scrollTo({ top: 0, behavior: reduceMotion ? 'auto' : 'smooth' });
+  };
+
   const goHome = () => {
     setYearFilter('all');
     setSubjectNumFilter('all');
@@ -199,18 +236,45 @@ export function App() {
         theme={theme}
         subjects={SUBJECTS}
         activeSubject={activeSubject}
-        onSelectSubject={(id) => {
-          setActiveSubjectId(id);
-          goHome();
-        }}
-        onToggleLang={() => setLang((prev) => (prev === 'fr' ? 'ar' : 'fr'))}
+        isLanding={view.kind === 'landing'}
+        onSelectSubject={selectSubject}
+        onSelectLang={setLang}
         onToggleTheme={() => setTheme((prev) => (prev === 'dark' ? 'light' : 'dark'))}
-        onGoHome={goHome}
+        onGoHome={goToLanding}
       />
 
       <main className="mx-auto w-full max-w-5xl flex-1 px-4 pt-10 pb-20 sm:px-6 sm:pt-14">
         <AnimatePresence mode="wait">
-          {loading ? (
+          {view.kind === 'landing' ? (
+            <motion.div
+              key="landing-view"
+              initial={reduceMotion ? false : { opacity: 0, y: 8 }}
+              animate={{ opacity: 1, y: 0 }}
+              exit={reduceMotion ? undefined : { opacity: 0, y: -4 }}
+              transition={{ duration: 0.35, ease: FLUID_EASE }}
+              className="space-y-12"
+            >
+              {/* Calm, left/start-aligned academic hero */}
+              <section className="max-w-2xl space-y-3">
+                <p className="text-xs font-medium text-emerald-700 dark:text-emerald-400">
+                  {copy.brandSubtitle} · 2008-2026
+                </p>
+                <h1 className="text-3xl font-semibold tracking-tight text-zinc-950 sm:text-4xl dark:text-zinc-50">
+                  {copy.heroTitle}
+                </h1>
+                <p className="max-w-[60ch] text-base leading-relaxed text-zinc-600 dark:text-zinc-400">
+                  {copy.heroDescription}
+                </p>
+              </section>
+
+              <SubjectSelector
+                lang={lang}
+                subjects={enabledSubjects}
+                upcomingSubjects={upcomingSubjects}
+                onSelectSubject={selectSubject}
+              />
+            </motion.div>
+          ) : loading ? (
             <motion.div
               key="loading"
               initial={{ opacity: 0 }}
@@ -254,27 +318,40 @@ export function App() {
             </motion.div>
           ) : view.kind === 'home' ? (
             <motion.div
-              key="home-view"
+              key={`home-view-${activeSubject.id}`}
               initial={reduceMotion ? false : { opacity: 0, y: 8 }}
               animate={{ opacity: 1, y: 0 }}
               exit={reduceMotion ? undefined : { opacity: 0, y: -4 }}
               transition={{ duration: 0.35, ease: FLUID_EASE }}
-              className="space-y-12"
+              className="space-y-10"
             >
-              {/* Calm, left/start-aligned academic hero */}
-              <section className="max-w-2xl space-y-3">
-                <p className="text-xs font-medium text-emerald-700 dark:text-emerald-400">
-                  {activeSubject.name[lang]} · {activeSubject.yearRange}
-                </p>
-                <h1 className="text-3xl font-semibold tracking-tight text-zinc-950 sm:text-4xl dark:text-zinc-50">
-                  {copy.heroTitle}
-                </h1>
-                <p className="max-w-[60ch] text-base leading-relaxed text-zinc-600 dark:text-zinc-400">
-                  {copy.heroDescription}
-                </p>
-              </section>
+              <div className="space-y-6">
+                <button
+                  type="button"
+                  onClick={goToLanding}
+                  className="inline-flex min-h-[40px] w-fit items-center gap-2 rounded-lg border border-zinc-200 bg-white px-3.5 py-2 text-xs font-medium text-zinc-700 shadow-xs transition-colors hover:border-zinc-300 hover:text-zinc-950 dark:border-zinc-800 dark:bg-[#13161b] dark:text-zinc-300 dark:hover:border-zinc-700 dark:hover:text-white"
+                >
+                  <BackIcon size={15} weight="regular" />
+                  <span>{copy.backToSubjects}</span>
+                </button>
 
-              {/* 3 Core Active Chapters + Moving Marquee for Upcoming Units */}
+                {/* Calm, left/start-aligned academic hero */}
+                <section className="max-w-2xl space-y-3">
+                  <p className="text-xs font-medium text-emerald-700 dark:text-emerald-400">
+                    {activeSubject.name[lang]} · {activeSubject.yearRange}
+                  </p>
+                  <h1 className="text-3xl font-semibold tracking-tight text-zinc-950 sm:text-4xl dark:text-zinc-50">
+                    {activeSubject.name[lang]}
+                  </h1>
+                  {activeSubject.description && (
+                    <p className="max-w-[60ch] text-base leading-relaxed text-zinc-600 dark:text-zinc-400">
+                      {activeSubject.description[lang]}
+                    </p>
+                  )}
+                </section>
+              </div>
+
+              {/* Active Chapters + Moving Marquee for Upcoming Units */}
               <ChapterList
                 lang={lang}
                 activeChapters={chaptersWithCounts}
@@ -290,6 +367,7 @@ export function App() {
               chapter={currentChapter}
               exercises={filteredChapterExercises}
               availableYears={availableYears}
+              hasSubjectSplit={hasSubjectSplit}
               selectedYear={yearFilter}
               selectedSubjectNum={subjectNumFilter}
               onYearChange={setYearFilter}

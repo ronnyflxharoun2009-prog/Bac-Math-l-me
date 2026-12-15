@@ -4,21 +4,26 @@
 @layer base {
   :root {
     --font-latin: 'Inter', system-ui, -apple-system, sans-serif;
-    --font-arabic: 'IBM Plex Sans Arabic', 'Inter', system-ui, sans-serif;
+    --font-arabic: 'Calibri', 'Segoe UI', Tahoma, sans-serif;
   }
 
   html {
     font-family: var(--font-latin);
+    font-size: 16.5px;
     scroll-behavior: smooth;
   }
 
-  html[lang="ar"] {
+  html[lang="ar"],
+  [dir="rtl"],
+  :lang(ar) {
     font-family: var(--font-arabic);
+    line-height: 1.8;
   }
 }
 
 .font-arabic {
   font-family: var(--font-arabic);
+  line-height: 1.82;
 }
 
 .font-latin {

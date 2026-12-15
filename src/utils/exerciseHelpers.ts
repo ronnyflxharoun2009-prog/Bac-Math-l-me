@@ -15,11 +15,89 @@ export function formatBacMeta(ex: Exercise, lang: Language): string {
 }
 
 export function resolveAssetUrl(subject: SubjectConfig, relativePath: string): string {
+  if (/^(?:https?:)?\/\//.test(relativePath) || relativePath.startsWith('./')) {
+    return relativePath;
+  }
   const cleanRel = relativePath.replace(/^\/+/, '');
   const cleanBase = subject.assetBasePath.endsWith('/')
     ? subject.assetBasePath
     : `${subject.assetBasePath}/`;
   return `${cleanBase}${cleanRel}`;
+}
+
+interface RawPhysicsFigure {
+  src?: string;
+}
+
+interface RawExerciseRecord {
+  id: string;
+  year?: number;
+  subject?: 1 | 2 | string;
+  subjectNumber?: 1 | 2;
+  exercise_number?: number;
+  exerciseNumber?: number;
+  points?: number;
+  primary_unit?: string;
+  unitId?: string;
+  unitLabel?: string;
+  secondary_unit?: string | null;
+  sub_topics?: string[];
+  has_figure?: boolean;
+  hasFigure?: boolean;
+  figure_images?: string[] | null;
+  figures?: RawPhysicsFigure[] | null;
+  statement_latex?: string;
+  statementLatex?: string;
+  solution_latex?: string;
+  needs_review?: boolean;
+  source_pages?: number[];
+  page?: number;
+  source_file?: string;
+  sourceFile?: string;
+  session?: string;
+}
+
+/**
+ * Normalizes both Math (`exercises.json`) and Physics (`physics-m.json`)
+ * datasets into a unified `Exercise` shape without mutating the source files.
+ */
+export function normalizeExercises(rawList: unknown[]): Exercise[] {
+  return rawList.map((item) => {
+    const raw = item as RawExerciseRecord;
+    const isPhysics = raw.subject === 'physics' || typeof raw.unitId === 'string';
+
+    const figureImages = Array.isArray(raw.figure_images)
+      ? raw.figure_images
+      : Array.isArray(raw.figures)
+        ? raw.figures.map((f) => f?.src ?? '').filter(Boolean)
+        : null;
+
+    return {
+      id: raw.id,
+      year: typeof raw.year === 'number' ? raw.year : 0,
+      subject:
+        raw.subject === 1 || raw.subject === 2
+          ? raw.subject
+          : raw.subjectNumber === 1 || raw.subjectNumber === 2
+            ? raw.subjectNumber
+            : undefined,
+      exercise_number: raw.exercise_number ?? raw.exerciseNumber ?? 1,
+      points: typeof raw.points === 'number' ? raw.points : undefined,
+      primary_unit: raw.primary_unit ?? raw.unitLabel ?? '',
+      unit_id: raw.unitId,
+      secondary_unit: raw.secondary_unit ?? null,
+      sub_topics: Array.isArray(raw.sub_topics) ? raw.sub_topics : [],
+      has_figure: Boolean(raw.has_figure ?? raw.hasFigure ?? (figureImages && figureImages.length > 0)),
+      figure_images: figureImages,
+      statement_latex: raw.statement_latex ?? raw.statementLatex ?? '',
+      solution_latex: raw.solution_latex ?? '',
+      needs_review: raw.needs_review,
+      source_pages: raw.source_pages ?? (typeof raw.page === 'number' ? [raw.page] : undefined),
+      source_file: raw.source_file ?? raw.sourceFile,
+      session: raw.session,
+      is_physics: isPhysics,
+    };
+  });
 }
 
 /**

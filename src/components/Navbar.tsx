@@ -8,23 +8,32 @@ interface NavbarProps {
   theme: Theme;
   subjects: SubjectConfig[];
   activeSubject: SubjectConfig;
+  isLanding?: boolean;
   onSelectSubject: (id: string) => void;
-  onToggleLang: () => void;
+  onSelectLang: (lang: Language) => void;
   onToggleTheme: () => void;
   onGoHome: () => void;
 }
+
+const LANG_OPTIONS: { id: Language; label: string }[] = [
+  { id: 'fr', label: 'FR' },
+  { id: 'ar', label: 'AR' },
+  { id: 'en', label: 'EN' },
+];
 
 export const Navbar: React.FC<NavbarProps> = ({
   lang,
   theme,
   subjects,
   activeSubject,
+  isLanding = false,
   onSelectSubject,
-  onToggleLang,
+  onSelectLang,
   onToggleTheme,
   onGoHome,
 }) => {
   const copy = getCopy(lang);
+  const visibleSubjects = subjects.filter((subj) => subj.enabled);
 
   return (
     <header className="no-print sticky top-0 z-40 h-16 border-b border-zinc-200/80 bg-[#f8f8f7]/85 backdrop-blur-md dark:border-zinc-800/80 dark:bg-[#0d0f12]/85">
@@ -52,44 +61,52 @@ export const Navbar: React.FC<NavbarProps> = ({
         </button>
 
         <div className="flex items-center gap-2">
-          {/* Subject registry switcher */}
+          {/* Subject registry switcher (enabled subjects only: Mathématiques & Physique) */}
           <nav aria-label={copy.subjectLabel} className="hidden items-center gap-1 rounded-xl border border-zinc-200/80 bg-zinc-100/70 p-1 sm:flex dark:border-zinc-800 dark:bg-zinc-900/70">
-            {subjects.map((subj) => {
-              const isActive = subj.id === activeSubject.id;
+            {visibleSubjects.map((subj) => {
+              const isActive = !isLanding && subj.id === activeSubject.id;
               return (
                 <button
                   key={subj.id}
                   type="button"
-                  disabled={!subj.enabled}
-                  onClick={() => subj.enabled && onSelectSubject(subj.id)}
-                  className={`rounded-lg px-2.5 py-1 text-xs font-medium whitespace-nowrap transition-colors ${
+                  onClick={() => onSelectSubject(subj.id)}
+                  className={`rounded-lg px-3 py-1 text-xs font-medium whitespace-nowrap transition-colors ${
                     isActive
                       ? 'bg-white text-zinc-900 shadow-xs dark:bg-zinc-800 dark:text-zinc-100'
-                      : subj.enabled
-                        ? 'text-zinc-600 hover:text-zinc-900 dark:text-zinc-400 dark:hover:text-zinc-200'
-                        : 'cursor-not-allowed text-zinc-400 dark:text-zinc-600'
+                      : 'text-zinc-600 hover:text-zinc-900 dark:text-zinc-400 dark:hover:text-zinc-200'
                   }`}
-                  title={!subj.enabled ? copy.comingSoonUnitNote : undefined}
                 >
                   {subj.name[lang]}
-                  {!subj.enabled && (
-                    <span className="ms-1.5 text-[10px] opacity-75">({copy.upcomingBadge})</span>
-                  )}
                 </button>
               );
             })}
           </nav>
 
-          {/* Language toggle */}
-          <button
-            type="button"
-            onClick={onToggleLang}
-            className="inline-flex min-h-[44px] min-w-[44px] items-center justify-center gap-1.5 rounded-xl border border-zinc-200 bg-white px-3 text-xs font-medium text-zinc-700 transition-all hover:border-zinc-300 hover:text-zinc-950 active:scale-[0.98] dark:border-zinc-800 dark:bg-zinc-900 dark:text-zinc-300 dark:hover:border-zinc-700 dark:hover:text-white"
-            aria-label="Switch language"
+          {/* Language switcher (FR / AR / EN) */}
+          <div
+            role="group"
+            aria-label="Language"
+            className="inline-flex min-h-[44px] items-center gap-0.5 rounded-xl border border-zinc-200 bg-white p-1 dark:border-zinc-800 dark:bg-zinc-900"
           >
-            <Translate size={16} weight="regular" />
-            <span>{copy.langToggle}</span>
-          </button>
+            <Translate size={15} weight="regular" className="mx-1.5 hidden text-zinc-500 xs:block sm:block dark:text-zinc-400" />
+            {LANG_OPTIONS.map((opt) => {
+              const active = lang === opt.id;
+              return (
+                <button
+                  key={opt.id}
+                  type="button"
+                  onClick={() => onSelectLang(opt.id)}
+                  className={`rounded-lg px-2 py-1 text-xs font-medium transition-colors ${
+                    active
+                      ? 'bg-zinc-900 text-white dark:bg-zinc-100 dark:text-zinc-950'
+                      : 'text-zinc-600 hover:text-zinc-950 dark:text-zinc-400 dark:hover:text-white'
+                  }`}
+                >
+                  {opt.label}
+                </button>
+              );
+            })}
+          </div>
 
           {/* Theme toggle */}
           <button

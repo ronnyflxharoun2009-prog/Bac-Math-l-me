@@ -50,7 +50,11 @@ export const ExerciseDetailView: React.FC<ExerciseDetailViewProps> = ({
   const PrevIcon = lang === 'ar' ? CaretRight : CaretLeft;
   const NextIcon = lang === 'ar' ? CaretLeft : CaretRight;
   const figurePaths = exercise.figure_images?.filter(Boolean) ?? [];
-  const idBadge = copy.idCardBadge(exercise.year, exercise.subject);
+  const idBadge = copy.idCardBadge(exercise.year, exercise.subject, exercise.exercise_number);
+  const hasSolution = Boolean(exercise.solution_latex?.trim());
+  const cleanedStatement = exercise.statement_latex.trim();
+  const hasReadableStatement =
+    cleanedStatement.length > 0 && !/^www\.deepbac\.com$/i.test(cleanedStatement);
 
   // Reset solution toggle and scroll to top smoothly whenever switching exercises
   useEffect(() => {
@@ -147,29 +151,31 @@ export const ExerciseDetailView: React.FC<ExerciseDetailViewProps> = ({
 
           <div className="flex items-center gap-2">
             {/* Official Solution Switch */}
-            <button
-              type="button"
-              role="switch"
-              aria-checked={showSolution}
-              onClick={() => setShowSolution((prev) => !prev)}
-              className={`inline-flex min-h-[44px] min-w-[44px] items-center justify-center gap-1.5 rounded-lg border px-3 text-xs font-medium whitespace-nowrap transition-all active:scale-[0.98] ${
-                showSolution
-                  ? 'border-emerald-700 bg-emerald-700 text-white dark:border-emerald-500 dark:bg-emerald-500 dark:text-zinc-950'
-                  : 'border-zinc-200 bg-white text-zinc-700 hover:border-zinc-300 dark:border-zinc-700 dark:bg-zinc-900 dark:text-zinc-200'
-              }`}
-            >
-              {showSolution ? (
-                <EyeSlash size={16} weight="regular" />
-              ) : (
-                <Eye size={16} weight="regular" />
-              )}
-              <span className="sm:hidden">
-                {showSolution ? copy.hideSolutionShort : copy.showSolutionShort}
-              </span>
-              <span className="hidden sm:inline">
-                {showSolution ? copy.hideSolution : copy.showSolution}
-              </span>
-            </button>
+            {hasSolution && (
+              <button
+                type="button"
+                role="switch"
+                aria-checked={showSolution}
+                onClick={() => setShowSolution((prev) => !prev)}
+                className={`inline-flex min-h-[44px] min-w-[44px] items-center justify-center gap-1.5 rounded-lg border px-3 text-xs font-medium whitespace-nowrap transition-all active:scale-[0.98] ${
+                  showSolution
+                    ? 'border-emerald-700 bg-emerald-700 text-white dark:border-emerald-500 dark:bg-emerald-500 dark:text-zinc-950'
+                    : 'border-zinc-200 bg-white text-zinc-700 hover:border-zinc-300 dark:border-zinc-700 dark:bg-zinc-900 dark:text-zinc-200'
+                }`}
+              >
+                {showSolution ? (
+                  <EyeSlash size={16} weight="regular" />
+                ) : (
+                  <Eye size={16} weight="regular" />
+                )}
+                <span className="sm:hidden">
+                  {showSolution ? copy.hideSolutionShort : copy.showSolutionShort}
+                </span>
+                <span className="hidden sm:inline">
+                  {showSolution ? copy.hideSolution : copy.showSolution}
+                </span>
+              </button>
+            )}
 
             {/* Print / Save as PDF */}
             <button
@@ -213,18 +219,28 @@ export const ExerciseDetailView: React.FC<ExerciseDetailViewProps> = ({
           </header>
 
           {/* Formatted Problem Statement (RTL + LTR KaTeX math with horizontal scroll protection) */}
-          <div
-            dir="rtl"
-            className="font-arabic max-w-full overflow-x-hidden text-[15px] leading-[1.85] text-zinc-900 sm:text-[15.5px] dark:text-zinc-100"
-          >
-            <LatexText text={exercise.statement_latex} />
-          </div>
+          {hasReadableStatement && (
+            <div
+              dir="rtl"
+              className="font-arabic max-w-full overflow-x-hidden text-[16px] leading-[1.85] text-zinc-900 sm:text-[17px] dark:text-zinc-100"
+            >
+              <LatexText text={exercise.statement_latex} />
+            </div>
+          )}
 
           {/* Locked, Non-Downloadable, Non-Expandable Figures */}
           {exercise.has_figure && (
-            <div className="exercise-figure mt-6 select-none space-y-3">
+            <div className={`exercise-figure ${hasReadableStatement ? 'mt-6' : ''} select-none space-y-3`}>
               {figurePaths.length > 0 ? (
-                <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
+                <>
+                  <p className="text-xs font-medium text-emerald-700 dark:text-emerald-400">
+                    {copy.graphsBelowNote}
+                  </p>
+                  <div
+                    className={`grid grid-cols-1 gap-4 ${
+                      figurePaths.length > 1 ? 'sm:grid-cols-2' : ''
+                    }`}
+                  >
                   {figurePaths.map((imgRel) => (
                     <figure
                       key={imgRel}
@@ -242,7 +258,8 @@ export const ExerciseDetailView: React.FC<ExerciseDetailViewProps> = ({
                       />
                     </figure>
                   ))}
-                </div>
+                  </div>
+                </>
               ) : (
                 <div className="flex select-none items-center gap-2 rounded-lg border border-dashed border-zinc-300 bg-zinc-50 px-3.5 py-2.5 text-xs text-zinc-600 dark:border-zinc-700 dark:bg-zinc-900/50 dark:text-zinc-400">
                   <ImageIcon size={15} weight="regular" />
@@ -254,7 +271,7 @@ export const ExerciseDetailView: React.FC<ExerciseDetailViewProps> = ({
 
           {/* Official Solution */}
           <AnimatePresence initial={false}>
-            {showSolution && (
+            {hasSolution && showSolution && (
               <motion.section
                 key={`sol-${exercise.id}`}
                 initial={reduceMotion ? false : { opacity: 0, y: 8 }}
@@ -270,7 +287,7 @@ export const ExerciseDetailView: React.FC<ExerciseDetailViewProps> = ({
                   dir="rtl"
                   className="font-arabic max-w-full overflow-x-hidden text-[14.5px] leading-[1.85] text-zinc-800 sm:text-[15px] dark:text-zinc-200"
                 >
-                  <LatexText text={exercise.solution_latex} />
+                  <LatexText text={exercise.solution_latex ?? ''} />
                 </div>
               </motion.section>
             )}

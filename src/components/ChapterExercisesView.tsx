@@ -11,6 +11,7 @@ interface ChapterExercisesViewProps {
   chapter: ChapterConfig;
   exercises: Exercise[];
   availableYears: number[];
+  hasSubjectSplit: boolean;
   selectedYear: number | 'all';
   selectedSubjectNum: 1 | 2 | 'all';
   onYearChange: (year: number | 'all') => void;
@@ -27,6 +28,7 @@ export const ChapterExercisesView: React.FC<ChapterExercisesViewProps> = ({
   chapter,
   exercises,
   availableYears,
+  hasSubjectSplit,
   selectedYear,
   selectedSubjectNum,
   onYearChange,
@@ -57,7 +59,7 @@ export const ChapterExercisesView: React.FC<ChapterExercisesViewProps> = ({
           <span>{copy.backToChapters}</span>
         </button>
 
-        <div className="grid grid-cols-2 gap-2 sm:flex sm:flex-wrap sm:items-center">
+        <div className={hasSubjectSplit ? 'grid grid-cols-2 gap-2 sm:flex sm:flex-wrap sm:items-center' : 'flex items-center'}>
           <select
             aria-label={copy.allYears}
             value={selectedYear}
@@ -69,25 +71,27 @@ export const ChapterExercisesView: React.FC<ChapterExercisesViewProps> = ({
             <option value="all">{copy.allYears}</option>
             {availableYears.map((yr) => (
               <option key={yr} value={yr}>
-                {yr}
+                {yr > 0 ? yr : copy.undatedYear}
               </option>
             ))}
           </select>
 
-          <select
-            aria-label={copy.allSubjects}
-            value={selectedSubjectNum}
-            onChange={(e) =>
-              onSubjectNumChange(
-                e.target.value === 'all' ? 'all' : (Number(e.target.value) as 1 | 2)
-              )
-            }
-            className="min-h-[44px] rounded-lg border border-zinc-200 bg-white px-3 text-xs font-medium text-zinc-800 shadow-xs focus:border-emerald-600 focus:outline-none dark:border-zinc-800 dark:bg-[#13161b] dark:text-zinc-200"
-          >
-            <option value="all">{copy.allSubjects}</option>
-            <option value="1">{copy.subject1}</option>
-            <option value="2">{copy.subject2}</option>
-          </select>
+          {hasSubjectSplit && (
+            <select
+              aria-label={copy.allSubjects}
+              value={selectedSubjectNum}
+              onChange={(e) =>
+                onSubjectNumChange(
+                  e.target.value === 'all' ? 'all' : (Number(e.target.value) as 1 | 2)
+                )
+              }
+              className="min-h-[44px] rounded-lg border border-zinc-200 bg-white px-3 text-xs font-medium text-zinc-800 shadow-xs focus:border-emerald-600 focus:outline-none dark:border-zinc-800 dark:bg-[#13161b] dark:text-zinc-200"
+            >
+              <option value="all">{copy.allSubjects}</option>
+              <option value="1">{copy.subject1}</option>
+              <option value="2">{copy.subject2}</option>
+            </select>
+          )}
         </div>
       </div>
 
