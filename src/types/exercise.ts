@@ -15,12 +15,18 @@ export interface Exercise {
   points?: number;
   primary_unit: string;
   unit_id?: string;
+  unit_ids?: string[];
   secondary_unit?: string | null;
   sub_topics: string[];
   has_figure: boolean;
   figure_images?: string[] | null;
   statement_latex: string;
   solution_latex?: string;
+  clean_pdf_file?: string;
+  clean_pdf_url?: string;
+  clean_correction_pdf_file?: string;
+  clean_correction_pdf_url?: string;
+  has_correction?: boolean;
   needs_review?: boolean;
   source_pages?: number[];
   source_file?: string;

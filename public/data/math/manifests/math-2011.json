@@ -1,0 +1,327 @@
+[
+  {
+    "id": "math-2011-principale-ex01",
+    "subject": "math",
+    "stream": "M",
+    "year": 2011,
+    "session": "principale",
+    "exerciseNumber": 1,
+    "unitIds": [
+      "nombres-complexes"
+    ],
+    "pdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2011-principale.pdf",
+    "pdfFile": "bac-m-math-2011-principale.pdf",
+    "correctionPdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2011-principale.pdf",
+    "crops": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2011-principale-ex01-p1.webp",
+        "file": "math-2011-principale-ex01-p1.webp",
+        "page": 1,
+        "width": 2038,
+        "height": 986
+      }
+    ],
+    "corrections": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2011-principale-ex01-corr-p1.webp",
+        "file": "math-2011-principale-ex01-corr-p1.webp",
+        "page": 5,
+        "width": 1570,
+        "height": 787
+      }
+    ],
+    "cleanPdfFile": "math-2011-principale-ex01.pdf",
+    "cleanPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2011-principale-ex01.pdf",
+    "cleanCorrectionPdfFile": "math-2011-principale-ex01-corr.pdf",
+    "cleanCorrectionPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2011-principale-ex01-corr.pdf"
+  },
+  {
+    "id": "math-2011-principale-ex02",
+    "subject": "math",
+    "stream": "M",
+    "year": 2011,
+    "session": "principale",
+    "exerciseNumber": 2,
+    "unitIds": [
+      "geometrie-dans-lespace"
+    ],
+    "pdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2011-principale.pdf",
+    "pdfFile": "bac-m-math-2011-principale.pdf",
+    "correctionPdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2011-principale.pdf",
+    "crops": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2011-principale-ex02-p1.webp",
+        "file": "math-2011-principale-ex02-p1.webp",
+        "page": 1,
+        "width": 2008,
+        "height": 897
+      }
+    ],
+    "corrections": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2011-principale-ex02-corr-p1.webp",
+        "file": "math-2011-principale-ex02-corr-p1.webp",
+        "page": 5,
+        "width": 1560,
+        "height": 1086
+      }
+    ],
+    "cleanPdfFile": "math-2011-principale-ex02.pdf",
+    "cleanPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2011-principale-ex02.pdf",
+    "cleanCorrectionPdfFile": "math-2011-principale-ex02-corr.pdf",
+    "cleanCorrectionPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2011-principale-ex02-corr.pdf"
+  },
+  {
+    "id": "math-2011-principale-ex03",
+    "subject": "math",
+    "stream": "M",
+    "year": 2011,
+    "session": "principale",
+    "exerciseNumber": 3,
+    "unitIds": [
+      "suites-numeriques"
+    ],
+    "pdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2011-principale.pdf",
+    "pdfFile": "bac-m-math-2011-principale.pdf",
+    "correctionPdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2011-principale.pdf",
+    "crops": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2011-principale-ex03-p1.webp",
+        "file": "math-2011-principale-ex03-p1.webp",
+        "page": 2,
+        "width": 1749,
+        "height": 992
+      }
+    ],
+    "corrections": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2011-principale-ex03-corr-p1.webp",
+        "file": "math-2011-principale-ex03-corr-p1.webp",
+        "page": 6,
+        "width": 1629,
+        "height": 558
+      }
+    ],
+    "cleanPdfFile": "math-2011-principale-ex03.pdf",
+    "cleanPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2011-principale-ex03.pdf",
+    "cleanCorrectionPdfFile": "math-2011-principale-ex03-corr.pdf",
+    "cleanCorrectionPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2011-principale-ex03-corr.pdf"
+  },
+  {
+    "id": "math-2011-principale-ex04",
+    "subject": "math",
+    "stream": "M",
+    "year": 2011,
+    "session": "principale",
+    "exerciseNumber": 4,
+    "unitIds": [
+      "fonctions-exponentielles",
+      "primitives-et-integrales"
+    ],
+    "pdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2011-principale.pdf",
+    "pdfFile": "bac-m-math-2011-principale.pdf",
+    "correctionPdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2011-principale.pdf",
+    "crops": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2011-principale-ex04-p1.webp",
+        "file": "math-2011-principale-ex04-p1.webp",
+        "page": 2,
+        "width": 1983,
+        "height": 1624
+      },
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2011-principale-ex04-p3.webp",
+        "file": "math-2011-principale-ex04-p3.webp",
+        "page": 2,
+        "width": 1908,
+        "height": 1644
+      }
+    ],
+    "corrections": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2011-principale-ex04-corr-p1.webp",
+        "file": "math-2011-principale-ex04-corr-p1.webp",
+        "page": 6,
+        "width": 1639,
+        "height": 1669
+      },
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2011-principale-ex04-corr-p2.webp",
+        "file": "math-2011-principale-ex04-corr-p2.webp",
+        "page": 6,
+        "width": 1435,
+        "height": 504
+      }
+    ],
+    "cleanPdfFile": "math-2011-principale-ex04.pdf",
+    "cleanPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2011-principale-ex04.pdf",
+    "cleanCorrectionPdfFile": "math-2011-principale-ex04-corr.pdf",
+    "cleanCorrectionPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2011-principale-ex04-corr.pdf"
+  },
+  {
+    "id": "math-2011-principale-ex05",
+    "subject": "math",
+    "stream": "M",
+    "year": 2011,
+    "session": "principale",
+    "exerciseNumber": 5,
+    "unitIds": [
+      "arithmetique-z"
+    ],
+    "pdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2011-principale.pdf",
+    "pdfFile": "bac-m-math-2011-principale.pdf",
+    "correctionPdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2011-principale.pdf",
+    "crops": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2011-principale-ex05-p1.webp",
+        "file": "math-2011-principale-ex05-p1.webp",
+        "page": 3,
+        "width": 1854,
+        "height": 912
+      }
+    ],
+    "corrections": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2011-principale-ex05-corr-p1.webp",
+        "file": "math-2011-principale-ex05-corr-p1.webp",
+        "page": 7,
+        "width": 1749,
+        "height": 996
+      }
+    ],
+    "cleanPdfFile": "math-2011-principale-ex05.pdf",
+    "cleanPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2011-principale-ex05.pdf",
+    "cleanCorrectionPdfFile": "math-2011-principale-ex05-corr.pdf",
+    "cleanCorrectionPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2011-principale-ex05-corr.pdf"
+  },
+  {
+    "id": "math-2011-principale-ex06",
+    "subject": "math",
+    "stream": "M",
+    "year": 2011,
+    "session": "principale",
+    "exerciseNumber": 6,
+    "unitIds": [
+      "geometrie-dans-lespace"
+    ],
+    "pdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2011-principale.pdf",
+    "pdfFile": "bac-m-math-2011-principale.pdf",
+    "correctionPdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2011-principale.pdf",
+    "crops": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2011-principale-ex06-p1.webp",
+        "file": "math-2011-principale-ex06-p1.webp",
+        "page": 3,
+        "width": 1918,
+        "height": 1276
+      }
+    ],
+    "corrections": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2011-principale-ex06-corr-p1.webp",
+        "file": "math-2011-principale-ex06-corr-p1.webp",
+        "page": 7,
+        "width": 1704,
+        "height": 1316
+      }
+    ],
+    "cleanPdfFile": "math-2011-principale-ex06.pdf",
+    "cleanPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2011-principale-ex06.pdf",
+    "cleanCorrectionPdfFile": "math-2011-principale-ex06-corr.pdf",
+    "cleanCorrectionPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2011-principale-ex06-corr.pdf"
+  },
+  {
+    "id": "math-2011-principale-ex07",
+    "subject": "math",
+    "stream": "M",
+    "year": 2011,
+    "session": "principale",
+    "exerciseNumber": 7,
+    "unitIds": [
+      "nombres-complexes"
+    ],
+    "pdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2011-principale.pdf",
+    "pdfFile": "bac-m-math-2011-principale.pdf",
+    "correctionPdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2011-principale.pdf",
+    "crops": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2011-principale-ex07-p1.webp",
+        "file": "math-2011-principale-ex07-p1.webp",
+        "page": 3,
+        "width": 1908,
+        "height": 463
+      },
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2011-principale-ex07-p2.webp",
+        "file": "math-2011-principale-ex07-p2.webp",
+        "page": 4,
+        "width": 1893,
+        "height": 1002
+      }
+    ],
+    "corrections": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2011-principale-ex07-corr-p1.webp",
+        "file": "math-2011-principale-ex07-corr-p1.webp",
+        "page": 8,
+        "width": 1664,
+        "height": 757
+      }
+    ],
+    "cleanPdfFile": "math-2011-principale-ex07.pdf",
+    "cleanPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2011-principale-ex07.pdf",
+    "cleanCorrectionPdfFile": "math-2011-principale-ex07-corr.pdf",
+    "cleanCorrectionPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2011-principale-ex07-corr.pdf"
+  },
+  {
+    "id": "math-2011-principale-ex08",
+    "subject": "math",
+    "stream": "M",
+    "year": 2011,
+    "session": "principale",
+    "exerciseNumber": 8,
+    "unitIds": [
+      "fonctions-logarithmiques",
+      "primitives-et-integrales"
+    ],
+    "pdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2011-principale.pdf",
+    "pdfFile": "bac-m-math-2011-principale.pdf",
+    "correctionPdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2011-principale.pdf",
+    "crops": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2011-principale-ex08-p1.webp",
+        "file": "math-2011-principale-ex08-p1.webp",
+        "page": 4,
+        "width": 1878,
+        "height": 1674
+      },
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2011-principale-ex08-p2.webp",
+        "file": "math-2011-principale-ex08-p2.webp",
+        "page": 4,
+        "width": 1903,
+        "height": 623
+      }
+    ],
+    "corrections": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2011-principale-ex08-corr-p1.webp",
+        "file": "math-2011-principale-ex08-corr-p1.webp",
+        "page": 8,
+        "width": 1694,
+        "height": 1560
+      },
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2011-principale-ex08-corr-p2.webp",
+        "file": "math-2011-principale-ex08-corr-p2.webp",
+        "page": 8,
+        "width": 1490,
+        "height": 463
+      }
+    ],
+    "cleanPdfFile": "math-2011-principale-ex08.pdf",
+    "cleanPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2011-principale-ex08.pdf",
+    "cleanCorrectionPdfFile": "math-2011-principale-ex08-corr.pdf",
+    "cleanCorrectionPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2011-principale-ex08-corr.pdf"
+  }
+]

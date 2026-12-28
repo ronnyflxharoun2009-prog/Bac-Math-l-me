@@ -1,0 +1,290 @@
+[
+  {
+    "id": "math-2009-principale-ex01",
+    "subject": "math",
+    "stream": "M",
+    "year": 2009,
+    "session": "principale",
+    "exerciseNumber": 1,
+    "unitIds": [
+      "arithmetique-z"
+    ],
+    "pdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2009-principale.pdf",
+    "pdfFile": "bac-m-math-2009-principale.pdf",
+    "correctionPdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2009-principale.pdf",
+    "crops": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2009-principale-ex01-p1.webp",
+        "file": "math-2009-principale-ex01-p1.webp",
+        "page": 1,
+        "width": 2332,
+        "height": 1206
+      }
+    ],
+    "corrections": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2009-principale-ex01-corr-p1.webp",
+        "file": "math-2009-principale-ex01-corr-p1.webp",
+        "page": 5,
+        "width": 1790,
+        "height": 688
+      }
+    ],
+    "cleanPdfFile": "math-2009-principale-ex01.pdf",
+    "cleanPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2009-principale-ex01.pdf",
+    "cleanCorrectionPdfFile": "math-2009-principale-ex01-corr.pdf",
+    "cleanCorrectionPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2009-principale-ex01-corr.pdf"
+  },
+  {
+    "id": "math-2009-principale-ex02",
+    "subject": "math",
+    "stream": "M",
+    "year": 2009,
+    "session": "principale",
+    "exerciseNumber": 2,
+    "unitIds": [
+      "probabilites"
+    ],
+    "pdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2009-principale.pdf",
+    "pdfFile": "bac-m-math-2009-principale.pdf",
+    "correctionPdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2009-principale.pdf",
+    "crops": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2009-principale-ex02-p1.webp",
+        "file": "math-2009-principale-ex02-p1.webp",
+        "page": 1,
+        "width": 2218,
+        "height": 1042
+      }
+    ],
+    "corrections": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2009-principale-ex02-corr-p1.webp",
+        "file": "math-2009-principale-ex02-corr-p1.webp",
+        "page": 5,
+        "width": 1785,
+        "height": 987
+      }
+    ],
+    "cleanPdfFile": "math-2009-principale-ex02.pdf",
+    "cleanPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2009-principale-ex02.pdf",
+    "cleanCorrectionPdfFile": "math-2009-principale-ex02-corr.pdf",
+    "cleanCorrectionPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2009-principale-ex02-corr.pdf"
+  },
+  {
+    "id": "math-2009-principale-ex03",
+    "subject": "math",
+    "stream": "M",
+    "year": 2009,
+    "session": "principale",
+    "exerciseNumber": 3,
+    "unitIds": [
+      "geometrie-dans-lespace"
+    ],
+    "pdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2009-principale.pdf",
+    "pdfFile": "bac-m-math-2009-principale.pdf",
+    "correctionPdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2009-principale.pdf",
+    "crops": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2009-principale-ex03-p1.webp",
+        "file": "math-2009-principale-ex03-p1.webp",
+        "page": 2,
+        "width": 2337,
+        "height": 1261
+      }
+    ],
+    "corrections": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2009-principale-ex03-corr-p1.webp",
+        "file": "math-2009-principale-ex03-corr-p1.webp",
+        "page": 6,
+        "width": 1775,
+        "height": 1236
+      }
+    ],
+    "cleanPdfFile": "math-2009-principale-ex03.pdf",
+    "cleanPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2009-principale-ex03.pdf",
+    "cleanCorrectionPdfFile": "math-2009-principale-ex03-corr.pdf",
+    "cleanCorrectionPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2009-principale-ex03-corr.pdf"
+  },
+  {
+    "id": "math-2009-principale-ex04",
+    "subject": "math",
+    "stream": "M",
+    "year": 2009,
+    "session": "principale",
+    "exerciseNumber": 4,
+    "unitIds": [
+      "suites-numeriques"
+    ],
+    "pdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2009-principale.pdf",
+    "pdfFile": "bac-m-math-2009-principale.pdf",
+    "correctionPdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2009-principale.pdf",
+    "crops": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2009-principale-ex04-p1.webp",
+        "file": "math-2009-principale-ex04-p1.webp",
+        "page": 2,
+        "width": 2138,
+        "height": 1620
+      }
+    ],
+    "corrections": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2009-principale-ex04-corr-p1.webp",
+        "file": "math-2009-principale-ex04-corr-p1.webp",
+        "page": 6,
+        "width": 1789,
+        "height": 1436
+      }
+    ],
+    "cleanPdfFile": "math-2009-principale-ex04.pdf",
+    "cleanPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2009-principale-ex04.pdf",
+    "cleanCorrectionPdfFile": "math-2009-principale-ex04-corr.pdf",
+    "cleanCorrectionPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2009-principale-ex04-corr.pdf"
+  },
+  {
+    "id": "math-2009-principale-ex05",
+    "subject": "math",
+    "stream": "M",
+    "year": 2009,
+    "session": "principale",
+    "exerciseNumber": 5,
+    "unitIds": [
+      "nombres-complexes"
+    ],
+    "pdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2009-principale.pdf",
+    "pdfFile": "bac-m-math-2009-principale.pdf",
+    "correctionPdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2009-principale.pdf",
+    "crops": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2009-principale-ex05-p1.webp",
+        "file": "math-2009-principale-ex05-p1.webp",
+        "page": 3,
+        "width": 2164,
+        "height": 913
+      }
+    ],
+    "corrections": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2009-principale-ex05-corr-p1.webp",
+        "file": "math-2009-principale-ex05-corr-p1.webp",
+        "page": 7,
+        "width": 1750,
+        "height": 603
+      }
+    ],
+    "cleanPdfFile": "math-2009-principale-ex05.pdf",
+    "cleanPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2009-principale-ex05.pdf",
+    "cleanCorrectionPdfFile": "math-2009-principale-ex05-corr.pdf",
+    "cleanCorrectionPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2009-principale-ex05-corr.pdf"
+  },
+  {
+    "id": "math-2009-principale-ex06",
+    "subject": "math",
+    "stream": "M",
+    "year": 2009,
+    "session": "principale",
+    "exerciseNumber": 6,
+    "unitIds": [
+      "suites-numeriques"
+    ],
+    "pdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2009-principale.pdf",
+    "pdfFile": "bac-m-math-2009-principale.pdf",
+    "correctionPdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2009-principale.pdf",
+    "crops": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2009-principale-ex06-p1.webp",
+        "file": "math-2009-principale-ex06-p1.webp",
+        "page": 3,
+        "width": 2228,
+        "height": 687
+      }
+    ],
+    "corrections": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2009-principale-ex06-corr-p1.webp",
+        "file": "math-2009-principale-ex06-corr-p1.webp",
+        "page": 7,
+        "width": 1800,
+        "height": 524
+      }
+    ],
+    "cleanPdfFile": "math-2009-principale-ex06.pdf",
+    "cleanPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2009-principale-ex06.pdf",
+    "cleanCorrectionPdfFile": "math-2009-principale-ex06-corr.pdf",
+    "cleanCorrectionPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2009-principale-ex06-corr.pdf"
+  },
+  {
+    "id": "math-2009-principale-ex07",
+    "subject": "math",
+    "stream": "M",
+    "year": 2009,
+    "session": "principale",
+    "exerciseNumber": 7,
+    "unitIds": [
+      "geometrie-dans-lespace"
+    ],
+    "pdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2009-principale.pdf",
+    "pdfFile": "bac-m-math-2009-principale.pdf",
+    "correctionPdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2009-principale.pdf",
+    "crops": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2009-principale-ex07-p1.webp",
+        "file": "math-2009-principale-ex07-p1.webp",
+        "page": 3,
+        "width": 2233,
+        "height": 1256
+      }
+    ],
+    "corrections": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2009-principale-ex07-corr-p1.webp",
+        "file": "math-2009-principale-ex07-corr-p1.webp",
+        "page": 7,
+        "width": 1820,
+        "height": 1420
+      }
+    ],
+    "cleanPdfFile": "math-2009-principale-ex07.pdf",
+    "cleanPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2009-principale-ex07.pdf",
+    "cleanCorrectionPdfFile": "math-2009-principale-ex07-corr.pdf",
+    "cleanCorrectionPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2009-principale-ex07-corr.pdf"
+  },
+  {
+    "id": "math-2009-principale-ex08",
+    "subject": "math",
+    "stream": "M",
+    "year": 2009,
+    "session": "principale",
+    "exerciseNumber": 8,
+    "unitIds": [
+      "limites-derivabilite-etude-fonctions"
+    ],
+    "pdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2009-principale.pdf",
+    "pdfFile": "bac-m-math-2009-principale.pdf",
+    "correctionPdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2009-principale.pdf",
+    "crops": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2009-principale-ex08-p1.webp",
+        "file": "math-2009-principale-ex08-p1.webp",
+        "page": 4,
+        "width": 2287,
+        "height": 1415
+      }
+    ],
+    "corrections": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2009-principale-ex08-corr-p1.webp",
+        "file": "math-2009-principale-ex08-corr-p1.webp",
+        "page": 8,
+        "width": 1760,
+        "height": 1550
+      }
+    ],
+    "cleanPdfFile": "math-2009-principale-ex08.pdf",
+    "cleanPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2009-principale-ex08.pdf",
+    "cleanCorrectionPdfFile": "math-2009-principale-ex08-corr.pdf",
+    "cleanCorrectionPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2009-principale-ex08-corr.pdf"
+  }
+]

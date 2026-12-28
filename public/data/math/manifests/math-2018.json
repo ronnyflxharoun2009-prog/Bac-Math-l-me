@@ -1,0 +1,353 @@
+[
+  {
+    "id": "math-2018-principale-ex01",
+    "subject": "math",
+    "stream": "M",
+    "year": 2018,
+    "session": "principale",
+    "exerciseNumber": 1,
+    "unitIds": [
+      "suites-numeriques"
+    ],
+    "pdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2018-principale.pdf",
+    "pdfFile": "bac-m-math-2018-principale.pdf",
+    "correctionPdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2018-principale.pdf",
+    "crops": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2018-principale-ex01-p1.webp",
+        "file": "math-2018-principale-ex01-p1.webp",
+        "page": 1,
+        "width": 2188,
+        "height": 2227
+      },
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2018-principale-ex01-p2.webp",
+        "file": "math-2018-principale-ex01-p2.webp",
+        "page": 7,
+        "width": 2158,
+        "height": 1376
+      }
+    ],
+    "corrections": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2018-principale-ex01-corr-p1.webp",
+        "file": "math-2018-principale-ex01-corr-p1.webp",
+        "page": 7,
+        "width": 2148,
+        "height": 1361
+      }
+    ],
+    "cleanPdfFile": "math-2018-principale-ex01.pdf",
+    "cleanPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2018-principale-ex01.pdf",
+    "cleanCorrectionPdfFile": "math-2018-principale-ex01-corr.pdf",
+    "cleanCorrectionPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2018-principale-ex01-corr.pdf"
+  },
+  {
+    "id": "math-2018-principale-ex02",
+    "subject": "math",
+    "stream": "M",
+    "year": 2018,
+    "session": "principale",
+    "exerciseNumber": 2,
+    "unitIds": [
+      "geometrie-dans-lespace"
+    ],
+    "pdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2018-principale.pdf",
+    "pdfFile": "bac-m-math-2018-principale.pdf",
+    "correctionPdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2018-principale.pdf",
+    "crops": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2018-principale-ex02-p1.webp",
+        "file": "math-2018-principale-ex02-p1.webp",
+        "page": 2,
+        "width": 2183,
+        "height": 1121
+      },
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2018-principale-ex02-p2.webp",
+        "file": "math-2018-principale-ex02-p2.webp",
+        "page": 7,
+        "width": 2153,
+        "height": 1186
+      },
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2018-principale-ex02-p3.webp",
+        "file": "math-2018-principale-ex02-p3.webp",
+        "page": 8,
+        "width": 2158,
+        "height": 583
+      }
+    ],
+    "corrections": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2018-principale-ex02-corr-p1.webp",
+        "file": "math-2018-principale-ex02-corr-p1.webp",
+        "page": 7,
+        "width": 2153,
+        "height": 1191
+      },
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2018-principale-ex02-corr-p2.webp",
+        "file": "math-2018-principale-ex02-corr-p2.webp",
+        "page": 8,
+        "width": 2153,
+        "height": 583
+      }
+    ],
+    "cleanPdfFile": "math-2018-principale-ex02.pdf",
+    "cleanPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2018-principale-ex02.pdf",
+    "cleanCorrectionPdfFile": "math-2018-principale-ex02-corr.pdf",
+    "cleanCorrectionPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2018-principale-ex02-corr.pdf"
+  },
+  {
+    "id": "math-2018-principale-ex03",
+    "subject": "math",
+    "stream": "M",
+    "year": 2018,
+    "session": "principale",
+    "exerciseNumber": 3,
+    "unitIds": [
+      "nombres-complexes"
+    ],
+    "pdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2018-principale.pdf",
+    "pdfFile": "bac-m-math-2018-principale.pdf",
+    "correctionPdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2018-principale.pdf",
+    "crops": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2018-principale-ex03-p1.webp",
+        "file": "math-2018-principale-ex03-p1.webp",
+        "page": 2,
+        "width": 2123,
+        "height": 1609
+      }
+    ],
+    "corrections": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2018-principale-ex03-corr-p1.webp",
+        "file": "math-2018-principale-ex03-corr-p1.webp",
+        "page": 8,
+        "width": 2153,
+        "height": 1405
+      }
+    ],
+    "cleanPdfFile": "math-2018-principale-ex03.pdf",
+    "cleanPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2018-principale-ex03.pdf",
+    "cleanCorrectionPdfFile": "math-2018-principale-ex03-corr.pdf",
+    "cleanCorrectionPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2018-principale-ex03-corr.pdf"
+  },
+  {
+    "id": "math-2018-principale-ex04",
+    "subject": "math",
+    "stream": "M",
+    "year": 2018,
+    "session": "principale",
+    "exerciseNumber": 4,
+    "unitIds": [
+      "fonctions-logarithmiques"
+    ],
+    "pdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2018-principale.pdf",
+    "pdfFile": "bac-m-math-2018-principale.pdf",
+    "correctionPdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2018-principale.pdf",
+    "crops": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2018-principale-ex04-p1.webp",
+        "file": "math-2018-principale-ex04-p1.webp",
+        "page": 3,
+        "width": 2208,
+        "height": 3035
+      }
+    ],
+    "corrections": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2018-principale-ex04-corr-p1.webp",
+        "file": "math-2018-principale-ex04-corr-p1.webp",
+        "page": 8,
+        "width": 2148,
+        "height": 957
+      },
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2018-principale-ex04-corr-p2.webp",
+        "file": "math-2018-principale-ex04-corr-p2.webp",
+        "page": 9,
+        "width": 2168,
+        "height": 2856
+      }
+    ],
+    "cleanPdfFile": "math-2018-principale-ex04.pdf",
+    "cleanPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2018-principale-ex04.pdf",
+    "cleanCorrectionPdfFile": "math-2018-principale-ex04-corr.pdf",
+    "cleanCorrectionPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2018-principale-ex04-corr.pdf"
+  },
+  {
+    "id": "math-2018-principale-ex05",
+    "subject": "math",
+    "stream": "M",
+    "year": 2018,
+    "session": "principale",
+    "exerciseNumber": 5,
+    "unitIds": [
+      "arithmetique-z"
+    ],
+    "pdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2018-principale.pdf",
+    "pdfFile": "bac-m-math-2018-principale.pdf",
+    "correctionPdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2018-principale.pdf",
+    "crops": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2018-principale-ex05-p1.webp",
+        "file": "math-2018-principale-ex05-p1.webp",
+        "page": 4,
+        "width": 1769,
+        "height": 1047
+      }
+    ],
+    "corrections": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2018-principale-ex05-corr-p1.webp",
+        "file": "math-2018-principale-ex05-corr-p1.webp",
+        "page": 10,
+        "width": 2188,
+        "height": 872
+      }
+    ],
+    "cleanPdfFile": "math-2018-principale-ex05.pdf",
+    "cleanPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2018-principale-ex05.pdf",
+    "cleanCorrectionPdfFile": "math-2018-principale-ex05-corr.pdf",
+    "cleanCorrectionPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2018-principale-ex05-corr.pdf"
+  },
+  {
+    "id": "math-2018-principale-ex06",
+    "subject": "math",
+    "stream": "M",
+    "year": 2018,
+    "session": "principale",
+    "exerciseNumber": 6,
+    "unitIds": [
+      "probabilites"
+    ],
+    "pdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2018-principale.pdf",
+    "pdfFile": "bac-m-math-2018-principale.pdf",
+    "correctionPdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2018-principale.pdf",
+    "crops": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2018-principale-ex06-p1.webp",
+        "file": "math-2018-principale-ex06-p1.webp",
+        "page": 4,
+        "width": 2168,
+        "height": 1196
+      }
+    ],
+    "corrections": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2018-principale-ex06-corr-p1.webp",
+        "file": "math-2018-principale-ex06-corr-p1.webp",
+        "page": 10,
+        "width": 2188,
+        "height": 957
+      }
+    ],
+    "cleanPdfFile": "math-2018-principale-ex06.pdf",
+    "cleanPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2018-principale-ex06.pdf",
+    "cleanCorrectionPdfFile": "math-2018-principale-ex06-corr.pdf",
+    "cleanCorrectionPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2018-principale-ex06-corr.pdf"
+  },
+  {
+    "id": "math-2018-principale-ex07",
+    "subject": "math",
+    "stream": "M",
+    "year": 2018,
+    "session": "principale",
+    "exerciseNumber": 7,
+    "unitIds": [
+      "nombres-complexes"
+    ],
+    "pdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2018-principale.pdf",
+    "pdfFile": "bac-m-math-2018-principale.pdf",
+    "correctionPdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2018-principale.pdf",
+    "crops": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2018-principale-ex07-p1.webp",
+        "file": "math-2018-principale-ex07-p1.webp",
+        "page": 4,
+        "width": 2232,
+        "height": 493
+      },
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2018-principale-ex07-p2.webp",
+        "file": "math-2018-principale-ex07-p2.webp",
+        "page": 5,
+        "width": 2193,
+        "height": 1441
+      }
+    ],
+    "corrections": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2018-principale-ex07-corr-p1.webp",
+        "file": "math-2018-principale-ex07-corr-p1.webp",
+        "page": 10,
+        "width": 2198,
+        "height": 808
+      },
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2018-principale-ex07-corr-p2.webp",
+        "file": "math-2018-principale-ex07-corr-p2.webp",
+        "page": 11,
+        "width": 2183,
+        "height": 428
+      }
+    ],
+    "cleanPdfFile": "math-2018-principale-ex07.pdf",
+    "cleanPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2018-principale-ex07.pdf",
+    "cleanCorrectionPdfFile": "math-2018-principale-ex07-corr.pdf",
+    "cleanCorrectionPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2018-principale-ex07-corr.pdf"
+  },
+  {
+    "id": "math-2018-principale-ex08",
+    "subject": "math",
+    "stream": "M",
+    "year": 2018,
+    "session": "principale",
+    "exerciseNumber": 8,
+    "unitIds": [
+      "fonctions-exponentielles"
+    ],
+    "pdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2018-principale.pdf",
+    "pdfFile": "bac-m-math-2018-principale.pdf",
+    "correctionPdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2018-principale.pdf",
+    "crops": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2018-principale-ex08-p1.webp",
+        "file": "math-2018-principale-ex08-p1.webp",
+        "page": 5,
+        "width": 2188,
+        "height": 1604
+      },
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2018-principale-ex08-p2.webp",
+        "file": "math-2018-principale-ex08-p2.webp",
+        "page": 6,
+        "width": 2158,
+        "height": 3010
+      }
+    ],
+    "corrections": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2018-principale-ex08-corr-p1.webp",
+        "file": "math-2018-principale-ex08-corr-p1.webp",
+        "page": 11,
+        "width": 2188,
+        "height": 2203
+      },
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2018-principale-ex08-corr-p2.webp",
+        "file": "math-2018-principale-ex08-corr-p2.webp",
+        "page": 12,
+        "width": 2188,
+        "height": 508
+      }
+    ],
+    "cleanPdfFile": "math-2018-principale-ex08.pdf",
+    "cleanPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2018-principale-ex08.pdf",
+    "cleanCorrectionPdfFile": "math-2018-principale-ex08-corr.pdf",
+    "cleanCorrectionPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2018-principale-ex08-corr.pdf"
+  }
+]

@@ -1,0 +1,325 @@
+[
+  {
+    "id": "math-2022-principale-ex01",
+    "subject": "math",
+    "stream": "M",
+    "year": 2022,
+    "session": "principale",
+    "exerciseNumber": 1,
+    "unitIds": [
+      "arithmetique-z"
+    ],
+    "pdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2022-principale.pdf",
+    "pdfFile": "bac-m-math-2022-principale.pdf",
+    "correctionPdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2022-principale.pdf",
+    "crops": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2022-principale-ex01-p1.webp",
+        "file": "math-2022-principale-ex01-p1.webp",
+        "page": 1,
+        "width": 2208,
+        "height": 952
+      }
+    ],
+    "corrections": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2022-principale-ex01-corr-p1.webp",
+        "file": "math-2022-principale-ex01-corr-p1.webp",
+        "page": 5,
+        "width": 1938,
+        "height": 1948
+      }
+    ],
+    "cleanPdfFile": "math-2022-principale-ex01.pdf",
+    "cleanPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2022-principale-ex01.pdf",
+    "cleanCorrectionPdfFile": "math-2022-principale-ex01-corr.pdf",
+    "cleanCorrectionPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2022-principale-ex01-corr.pdf"
+  },
+  {
+    "id": "math-2022-principale-ex02",
+    "subject": "math",
+    "stream": "M",
+    "year": 2022,
+    "session": "principale",
+    "exerciseNumber": 2,
+    "unitIds": [
+      "suites-numeriques"
+    ],
+    "pdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2022-principale.pdf",
+    "pdfFile": "bac-m-math-2022-principale.pdf",
+    "correctionPdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2022-principale.pdf",
+    "crops": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2022-principale-ex02-p1.webp",
+        "file": "math-2022-principale-ex02-p1.webp",
+        "page": 1,
+        "width": 1959,
+        "height": 867
+      }
+    ],
+    "corrections": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2022-principale-ex02-corr-p1.webp",
+        "file": "math-2022-principale-ex02-corr-p1.webp",
+        "page": 5,
+        "width": 1938,
+        "height": 807
+      }
+    ],
+    "cleanPdfFile": "math-2022-principale-ex02.pdf",
+    "cleanPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2022-principale-ex02.pdf",
+    "cleanCorrectionPdfFile": "math-2022-principale-ex02-corr.pdf",
+    "cleanCorrectionPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2022-principale-ex02-corr.pdf"
+  },
+  {
+    "id": "math-2022-principale-ex03",
+    "subject": "math",
+    "stream": "M",
+    "year": 2022,
+    "session": "principale",
+    "exerciseNumber": 3,
+    "unitIds": [
+      "suites-numeriques"
+    ],
+    "pdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2022-principale.pdf",
+    "pdfFile": "bac-m-math-2022-principale.pdf",
+    "correctionPdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2022-principale.pdf",
+    "crops": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2022-principale-ex03-p1.webp",
+        "file": "math-2022-principale-ex03-p1.webp",
+        "page": 1,
+        "width": 2153,
+        "height": 558
+      },
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2022-principale-ex03-p2.webp",
+        "file": "math-2022-principale-ex03-p2.webp",
+        "page": 2,
+        "width": 2123,
+        "height": 1097
+      }
+    ],
+    "corrections": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2022-principale-ex03-corr-p1.webp",
+        "file": "math-2022-principale-ex03-corr-p1.webp",
+        "page": 6,
+        "width": 1943,
+        "height": 2891
+      }
+    ],
+    "cleanPdfFile": "math-2022-principale-ex03.pdf",
+    "cleanPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2022-principale-ex03.pdf",
+    "cleanCorrectionPdfFile": "math-2022-principale-ex03-corr.pdf",
+    "cleanCorrectionPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2022-principale-ex03-corr.pdf"
+  },
+  {
+    "id": "math-2022-principale-ex04",
+    "subject": "math",
+    "stream": "M",
+    "year": 2022,
+    "session": "principale",
+    "exerciseNumber": 4,
+    "unitIds": [
+      "fonctions-exponentielles"
+    ],
+    "pdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2022-principale.pdf",
+    "pdfFile": "bac-m-math-2022-principale.pdf",
+    "correctionPdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2022-principale.pdf",
+    "crops": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2022-principale-ex04-p1.webp",
+        "file": "math-2022-principale-ex04-p1.webp",
+        "page": 2,
+        "width": 2138,
+        "height": 1908
+      }
+    ],
+    "corrections": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2022-principale-ex04-corr-p1.webp",
+        "file": "math-2022-principale-ex04-corr-p1.webp",
+        "page": 7,
+        "width": 1928,
+        "height": 2900
+      },
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2022-principale-ex04-corr-p2.webp",
+        "file": "math-2022-principale-ex04-corr-p2.webp",
+        "page": 8,
+        "width": 1923,
+        "height": 1460
+      }
+    ],
+    "cleanPdfFile": "math-2022-principale-ex04.pdf",
+    "cleanPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2022-principale-ex04.pdf",
+    "cleanCorrectionPdfFile": "math-2022-principale-ex04-corr.pdf",
+    "cleanCorrectionPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2022-principale-ex04-corr.pdf"
+  },
+  {
+    "id": "math-2022-principale-ex05",
+    "subject": "math",
+    "stream": "M",
+    "year": 2022,
+    "session": "principale",
+    "exerciseNumber": 5,
+    "unitIds": [
+      "arithmetique-z"
+    ],
+    "pdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2022-principale.pdf",
+    "pdfFile": "bac-m-math-2022-principale.pdf",
+    "correctionPdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2022-principale.pdf",
+    "crops": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2022-principale-ex05-p1.webp",
+        "file": "math-2022-principale-ex05-p1.webp",
+        "page": 3,
+        "width": 2167,
+        "height": 1071
+      }
+    ],
+    "corrections": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2022-principale-ex05-corr-p1.webp",
+        "file": "math-2022-principale-ex05-corr-p1.webp",
+        "page": 8,
+        "width": 1938,
+        "height": 1027
+      }
+    ],
+    "cleanPdfFile": "math-2022-principale-ex05.pdf",
+    "cleanPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2022-principale-ex05.pdf",
+    "cleanCorrectionPdfFile": "math-2022-principale-ex05-corr.pdf",
+    "cleanCorrectionPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2022-principale-ex05-corr.pdf"
+  },
+  {
+    "id": "math-2022-principale-ex06",
+    "subject": "math",
+    "stream": "M",
+    "year": 2022,
+    "session": "principale",
+    "exerciseNumber": 6,
+    "unitIds": [
+      "fonctions-logarithmiques"
+    ],
+    "pdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2022-principale.pdf",
+    "pdfFile": "bac-m-math-2022-principale.pdf",
+    "correctionPdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2022-principale.pdf",
+    "crops": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2022-principale-ex06-p1.webp",
+        "file": "math-2022-principale-ex06-p1.webp",
+        "page": 3,
+        "width": 2202,
+        "height": 1351
+      }
+    ],
+    "corrections": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2022-principale-ex06-corr-p1.webp",
+        "file": "math-2022-principale-ex06-corr-p1.webp",
+        "page": 8,
+        "width": 1943,
+        "height": 453
+      },
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2022-principale-ex06-corr-p2.webp",
+        "file": "math-2022-principale-ex06-corr-p2.webp",
+        "page": 9,
+        "width": 1938,
+        "height": 877
+      }
+    ],
+    "cleanPdfFile": "math-2022-principale-ex06.pdf",
+    "cleanPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2022-principale-ex06.pdf",
+    "cleanCorrectionPdfFile": "math-2022-principale-ex06-corr.pdf",
+    "cleanCorrectionPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2022-principale-ex06-corr.pdf"
+  },
+  {
+    "id": "math-2022-principale-ex07",
+    "subject": "math",
+    "stream": "M",
+    "year": 2022,
+    "session": "principale",
+    "exerciseNumber": 7,
+    "unitIds": [
+      "suites-numeriques"
+    ],
+    "pdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2022-principale.pdf",
+    "pdfFile": "bac-m-math-2022-principale.pdf",
+    "correctionPdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2022-principale.pdf",
+    "crops": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2022-principale-ex07-p1.webp",
+        "file": "math-2022-principale-ex07-p1.webp",
+        "page": 3,
+        "width": 2158,
+        "height": 478
+      },
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2022-principale-ex07-p2.webp",
+        "file": "math-2022-principale-ex07-p2.webp",
+        "page": 4,
+        "width": 2083,
+        "height": 743
+      }
+    ],
+    "corrections": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2022-principale-ex07-corr-p1.webp",
+        "file": "math-2022-principale-ex07-corr-p1.webp",
+        "page": 9,
+        "width": 1928,
+        "height": 1092
+      }
+    ],
+    "cleanPdfFile": "math-2022-principale-ex07.pdf",
+    "cleanPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2022-principale-ex07.pdf",
+    "cleanCorrectionPdfFile": "math-2022-principale-ex07-corr.pdf",
+    "cleanCorrectionPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2022-principale-ex07-corr.pdf"
+  },
+  {
+    "id": "math-2022-principale-ex08",
+    "subject": "math",
+    "stream": "M",
+    "year": 2022,
+    "session": "principale",
+    "exerciseNumber": 8,
+    "unitIds": [
+      "fonctions-logarithmiques"
+    ],
+    "pdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2022-principale.pdf",
+    "pdfFile": "bac-m-math-2022-principale.pdf",
+    "correctionPdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2022-principale.pdf",
+    "crops": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2022-principale-ex08-p1.webp",
+        "file": "math-2022-principale-ex08-p1.webp",
+        "page": 4,
+        "width": 2153,
+        "height": 2267
+      }
+    ],
+    "corrections": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2022-principale-ex08-corr-p1.webp",
+        "file": "math-2022-principale-ex08-corr-p1.webp",
+        "page": 9,
+        "width": 1918,
+        "height": 1016
+      },
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2022-principale-ex08-corr-p2.webp",
+        "file": "math-2022-principale-ex08-corr-p2.webp",
+        "page": 10,
+        "width": 1938,
+        "height": 2945
+      }
+    ],
+    "cleanPdfFile": "math-2022-principale-ex08.pdf",
+    "cleanPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2022-principale-ex08.pdf",
+    "cleanCorrectionPdfFile": "math-2022-principale-ex08-corr.pdf",
+    "cleanCorrectionPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2022-principale-ex08-corr.pdf"
+  }
+]

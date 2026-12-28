@@ -113,6 +113,43 @@ export function App() {
     loadData();
   }, [loadData]);
 
+  // Lazily enrich Math exercises with per-year manifest clean PDF URLs when viewing an exercise
+  useEffect(() => {
+    if (activeSubject.id !== 'math' || view.kind !== 'exercise') return;
+    const current = exercises.find((ex) => ex.id === view.exerciseId);
+    if (!current || current.clean_pdf_file || current.year <= 0) return;
+
+    let cancelled = false;
+    fetch(`./data/math/manifests/math-${current.year}.json`)
+      .then((res) => (res.ok ? res.json() : null))
+      .then((yearRaw: unknown[] | null) => {
+        if (cancelled || !Array.isArray(yearRaw)) return;
+        const normalizedYear = normalizeExercises(yearRaw);
+        const byId = new Map(normalizedYear.map((item) => [item.id, item]));
+        setExercises((prev) =>
+          prev.map((ex) => {
+            const match = byId.get(ex.id);
+            return match
+              ? {
+                  ...ex,
+                  clean_pdf_file: match.clean_pdf_file,
+                  clean_pdf_url: match.clean_pdf_url,
+                  clean_correction_pdf_file: match.clean_correction_pdf_file,
+                  clean_correction_pdf_url: match.clean_correction_pdf_url,
+                }
+              : ex;
+          })
+        );
+      })
+      .catch(() => {
+        // Fallback to <id>.pdf handled by PdfReader
+      });
+
+    return () => {
+      cancelled = true;
+    };
+  }, [activeSubject.id, view, exercises]);
+
   const chaptersWithCounts = useMemo(() => {
     return enabledChapters.map((chapter) => ({
       chapter,
@@ -243,7 +280,7 @@ export function App() {
         onGoHome={goToLanding}
       />
 
-      <main className="mx-auto w-full max-w-5xl flex-1 px-4 pt-10 pb-20 sm:px-6 sm:pt-14">
+      <main className="mx-auto w-full max-w-7xl flex-1 px-4 pt-10 pb-20 sm:px-8 sm:pt-14">
         <AnimatePresence mode="wait">
           {view.kind === 'landing' ? (
             <motion.div

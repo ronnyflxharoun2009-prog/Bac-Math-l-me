@@ -39,6 +39,7 @@ interface RawExerciseRecord {
   points?: number;
   primary_unit?: string;
   unitId?: string;
+  unitIds?: string[];
   unitLabel?: string;
   secondary_unit?: string | null;
   sub_topics?: string[];
@@ -49,6 +50,11 @@ interface RawExerciseRecord {
   statement_latex?: string;
   statementLatex?: string;
   solution_latex?: string;
+  cleanPdfFile?: string;
+  cleanPdfUrl?: string;
+  cleanCorrectionPdfFile?: string;
+  cleanCorrectionPdfUrl?: string;
+  correctionCount?: number;
   needs_review?: boolean;
   source_pages?: number[];
   page?: number;
@@ -58,19 +64,25 @@ interface RawExerciseRecord {
 }
 
 /**
- * Normalizes both Math (`exercises.json`) and Physics (`physics-m.json`)
+ * Normalizes Math (`math-index.json` / `math-YYYY.json`) and Physics (`physics-m.json`)
  * datasets into a unified `Exercise` shape without mutating the source files.
  */
 export function normalizeExercises(rawList: unknown[]): Exercise[] {
   return rawList.map((item) => {
     const raw = item as RawExerciseRecord;
     const isPhysics = raw.subject === 'physics' || typeof raw.unitId === 'string';
+    const unitIds = Array.isArray(raw.unitIds) ? raw.unitIds : undefined;
 
     const figureImages = Array.isArray(raw.figure_images)
       ? raw.figure_images
       : Array.isArray(raw.figures)
         ? raw.figures.map((f) => f?.src ?? '').filter(Boolean)
         : null;
+
+    const hasCorrection =
+      typeof raw.correctionCount === 'number'
+        ? raw.correctionCount > 0
+        : Boolean(raw.cleanCorrectionPdfFile || raw.cleanCorrectionPdfUrl);
 
     return {
       id: raw.id,
@@ -83,14 +95,20 @@ export function normalizeExercises(rawList: unknown[]): Exercise[] {
             : undefined,
       exercise_number: raw.exercise_number ?? raw.exerciseNumber ?? 1,
       points: typeof raw.points === 'number' ? raw.points : undefined,
-      primary_unit: raw.primary_unit ?? raw.unitLabel ?? '',
+      primary_unit: raw.primary_unit ?? raw.unitLabel ?? unitIds?.[0] ?? '',
       unit_id: raw.unitId,
+      unit_ids: unitIds,
       secondary_unit: raw.secondary_unit ?? null,
       sub_topics: Array.isArray(raw.sub_topics) ? raw.sub_topics : [],
       has_figure: Boolean(raw.has_figure ?? raw.hasFigure ?? (figureImages && figureImages.length > 0)),
       figure_images: figureImages,
       statement_latex: raw.statement_latex ?? raw.statementLatex ?? '',
       solution_latex: raw.solution_latex ?? '',
+      clean_pdf_file: raw.cleanPdfFile,
+      clean_pdf_url: raw.cleanPdfUrl,
+      clean_correction_pdf_file: raw.cleanCorrectionPdfFile,
+      clean_correction_pdf_url: raw.cleanCorrectionPdfUrl,
+      has_correction: hasCorrection,
       needs_review: raw.needs_review,
       source_pages: raw.source_pages ?? (typeof raw.page === 'number' ? [raw.page] : undefined),
       source_file: raw.source_file ?? raw.sourceFile,

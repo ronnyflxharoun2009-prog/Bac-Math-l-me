@@ -37,7 +37,7 @@ export const Navbar: React.FC<NavbarProps> = ({
 
   return (
     <header className="no-print sticky top-0 z-40 h-16 border-b border-zinc-200/80 bg-[#f8f8f7]/85 backdrop-blur-md dark:border-zinc-800/80 dark:bg-[#0d0f12]/85">
-      <div className="mx-auto flex h-full max-w-5xl items-center justify-between gap-3 px-4 sm:px-6">
+      <div className="mx-auto flex h-full max-w-7xl items-center justify-between gap-3 px-4 sm:px-8">
         <button
           type="button"
           onClick={onGoHome}

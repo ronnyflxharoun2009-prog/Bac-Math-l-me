@@ -1,0 +1,332 @@
+[
+  {
+    "id": "math-2020-principale-ex01",
+    "subject": "math",
+    "stream": "M",
+    "year": 2020,
+    "session": "principale",
+    "exerciseNumber": 1,
+    "unitIds": [
+      "suites-numeriques"
+    ],
+    "pdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2020-principale.pdf",
+    "pdfFile": "bac-m-math-2020-principale.pdf",
+    "correctionPdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2020-principale.pdf",
+    "crops": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2020-principale-ex01-p1.webp",
+        "file": "math-2020-principale-ex01-p1.webp",
+        "page": 1,
+        "width": 2263,
+        "height": 1191
+      }
+    ],
+    "corrections": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2020-principale-ex01-corr-p1.webp",
+        "file": "math-2020-principale-ex01-corr-p1.webp",
+        "page": 5,
+        "width": 2123,
+        "height": 1336
+      },
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2020-principale-ex01-corr-p2.webp",
+        "file": "math-2020-principale-ex01-corr-p2.webp",
+        "page": 5,
+        "width": 2113,
+        "height": 1321
+      }
+    ],
+    "cleanPdfFile": "math-2020-principale-ex01.pdf",
+    "cleanPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2020-principale-ex01.pdf",
+    "cleanCorrectionPdfFile": "math-2020-principale-ex01-corr.pdf",
+    "cleanCorrectionPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2020-principale-ex01-corr.pdf"
+  },
+  {
+    "id": "math-2020-principale-ex02",
+    "subject": "math",
+    "stream": "M",
+    "year": 2020,
+    "session": "principale",
+    "exerciseNumber": 2,
+    "unitIds": [
+      "probabilites"
+    ],
+    "pdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2020-principale.pdf",
+    "pdfFile": "bac-m-math-2020-principale.pdf",
+    "correctionPdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2020-principale.pdf",
+    "crops": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2020-principale-ex02-p1.webp",
+        "file": "math-2020-principale-ex02-p1.webp",
+        "page": 1,
+        "width": 2277,
+        "height": 1136
+      }
+    ],
+    "corrections": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2020-principale-ex02-corr-p1.webp",
+        "file": "math-2020-principale-ex02-corr-p1.webp",
+        "page": 5,
+        "width": 2118,
+        "height": 1031
+      }
+    ],
+    "cleanPdfFile": "math-2020-principale-ex02.pdf",
+    "cleanPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2020-principale-ex02.pdf",
+    "cleanCorrectionPdfFile": "math-2020-principale-ex02-corr.pdf",
+    "cleanCorrectionPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2020-principale-ex02-corr.pdf"
+  },
+  {
+    "id": "math-2020-principale-ex03",
+    "subject": "math",
+    "stream": "M",
+    "year": 2020,
+    "session": "principale",
+    "exerciseNumber": 3,
+    "unitIds": [
+      "arithmetique-z"
+    ],
+    "pdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2020-principale.pdf",
+    "pdfFile": "bac-m-math-2020-principale.pdf",
+    "correctionPdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2020-principale.pdf",
+    "crops": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2020-principale-ex03-p1.webp",
+        "file": "math-2020-principale-ex03-p1.webp",
+        "page": 2,
+        "width": 2203,
+        "height": 1211
+      }
+    ],
+    "corrections": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2020-principale-ex03-corr-p1.webp",
+        "file": "math-2020-principale-ex03-corr-p1.webp",
+        "page": 5,
+        "width": 2108,
+        "height": 369
+      },
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2020-principale-ex03-corr-p2.webp",
+        "file": "math-2020-principale-ex03-corr-p2.webp",
+        "page": 6,
+        "width": 2113,
+        "height": 1036
+      }
+    ],
+    "cleanPdfFile": "math-2020-principale-ex03.pdf",
+    "cleanPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2020-principale-ex03.pdf",
+    "cleanCorrectionPdfFile": "math-2020-principale-ex03-corr.pdf",
+    "cleanCorrectionPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2020-principale-ex03-corr.pdf"
+  },
+  {
+    "id": "math-2020-principale-ex04",
+    "subject": "math",
+    "stream": "M",
+    "year": 2020,
+    "session": "principale",
+    "exerciseNumber": 4,
+    "unitIds": [
+      "fonctions-exponentielles"
+    ],
+    "pdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2020-principale.pdf",
+    "pdfFile": "bac-m-math-2020-principale.pdf",
+    "correctionPdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2020-principale.pdf",
+    "crops": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2020-principale-ex04-p1.webp",
+        "file": "math-2020-principale-ex04-p1.webp",
+        "page": 2,
+        "width": 2198,
+        "height": 1809
+      }
+    ],
+    "corrections": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2020-principale-ex04-corr-p1.webp",
+        "file": "math-2020-principale-ex04-corr-p1.webp",
+        "page": 6,
+        "width": 2113,
+        "height": 1401
+      },
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2020-principale-ex04-corr-p2.webp",
+        "file": "math-2020-principale-ex04-corr-p2.webp",
+        "page": 7,
+        "width": 2133,
+        "height": 947
+      }
+    ],
+    "cleanPdfFile": "math-2020-principale-ex04.pdf",
+    "cleanPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2020-principale-ex04.pdf",
+    "cleanCorrectionPdfFile": "math-2020-principale-ex04-corr.pdf",
+    "cleanCorrectionPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2020-principale-ex04-corr.pdf"
+  },
+  {
+    "id": "math-2020-principale-ex05",
+    "subject": "math",
+    "stream": "M",
+    "year": 2020,
+    "session": "principale",
+    "exerciseNumber": 5,
+    "unitIds": [
+      "arithmetique-z"
+    ],
+    "pdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2020-principale.pdf",
+    "pdfFile": "bac-m-math-2020-principale.pdf",
+    "correctionPdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2020-principale.pdf",
+    "crops": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2020-principale-ex05-p1.webp",
+        "file": "math-2020-principale-ex05-p1.webp",
+        "page": 3,
+        "width": 2187,
+        "height": 792
+      }
+    ],
+    "corrections": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2020-principale-ex05-corr-p1.webp",
+        "file": "math-2020-principale-ex05-corr-p1.webp",
+        "page": 8,
+        "width": 2058,
+        "height": 1844
+      }
+    ],
+    "cleanPdfFile": "math-2020-principale-ex05.pdf",
+    "cleanPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2020-principale-ex05.pdf",
+    "cleanCorrectionPdfFile": "math-2020-principale-ex05-corr.pdf",
+    "cleanCorrectionPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2020-principale-ex05-corr.pdf"
+  },
+  {
+    "id": "math-2020-principale-ex06",
+    "subject": "math",
+    "stream": "M",
+    "year": 2020,
+    "session": "principale",
+    "exerciseNumber": 6,
+    "unitIds": [
+      "probabilites"
+    ],
+    "pdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2020-principale.pdf",
+    "pdfFile": "bac-m-math-2020-principale.pdf",
+    "correctionPdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2020-principale.pdf",
+    "crops": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2020-principale-ex06-p1.webp",
+        "file": "math-2020-principale-ex06-p1.webp",
+        "page": 3,
+        "width": 2187,
+        "height": 1355
+      }
+    ],
+    "corrections": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2020-principale-ex06-corr-p1.webp",
+        "file": "math-2020-principale-ex06-corr-p1.webp",
+        "page": 8,
+        "width": 2058,
+        "height": 732
+      },
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2020-principale-ex06-corr-p2.webp",
+        "file": "math-2020-principale-ex06-corr-p2.webp",
+        "page": 9,
+        "width": 2063,
+        "height": 374
+      }
+    ],
+    "cleanPdfFile": "math-2020-principale-ex06.pdf",
+    "cleanPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2020-principale-ex06.pdf",
+    "cleanCorrectionPdfFile": "math-2020-principale-ex06-corr.pdf",
+    "cleanCorrectionPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2020-principale-ex06-corr.pdf"
+  },
+  {
+    "id": "math-2020-principale-ex07",
+    "subject": "math",
+    "stream": "M",
+    "year": 2020,
+    "session": "principale",
+    "exerciseNumber": 7,
+    "unitIds": [
+      "suites-numeriques"
+    ],
+    "pdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2020-principale.pdf",
+    "pdfFile": "bac-m-math-2020-principale.pdf",
+    "correctionPdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2020-principale.pdf",
+    "crops": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2020-principale-ex07-p1.webp",
+        "file": "math-2020-principale-ex07-p1.webp",
+        "page": 3,
+        "width": 2153,
+        "height": 668
+      },
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2020-principale-ex07-p2.webp",
+        "file": "math-2020-principale-ex07-p2.webp",
+        "page": 4,
+        "width": 2153,
+        "height": 902
+      }
+    ],
+    "corrections": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2020-principale-ex07-corr-p1.webp",
+        "file": "math-2020-principale-ex07-corr-p1.webp",
+        "page": 9,
+        "width": 2068,
+        "height": 1315
+      }
+    ],
+    "cleanPdfFile": "math-2020-principale-ex07.pdf",
+    "cleanPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2020-principale-ex07.pdf",
+    "cleanCorrectionPdfFile": "math-2020-principale-ex07-corr.pdf",
+    "cleanCorrectionPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2020-principale-ex07-corr.pdf"
+  },
+  {
+    "id": "math-2020-principale-ex08",
+    "subject": "math",
+    "stream": "M",
+    "year": 2020,
+    "session": "principale",
+    "exerciseNumber": 8,
+    "unitIds": [
+      "fonctions-logarithmiques"
+    ],
+    "pdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2020-principale.pdf",
+    "pdfFile": "bac-m-math-2020-principale.pdf",
+    "correctionPdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2020-principale.pdf",
+    "crops": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2020-principale-ex08-p1.webp",
+        "file": "math-2020-principale-ex08-p1.webp",
+        "page": 4,
+        "width": 2207,
+        "height": 2093
+      }
+    ],
+    "corrections": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2020-principale-ex08-corr-p2.webp",
+        "file": "math-2020-principale-ex08-corr-p2.webp",
+        "page": 9,
+        "width": 2063,
+        "height": 917
+      },
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2020-principale-ex08-corr-p3.webp",
+        "file": "math-2020-principale-ex08-corr-p3.webp",
+        "page": 10,
+        "width": 2093,
+        "height": 2701
+      }
+    ],
+    "cleanPdfFile": "math-2020-principale-ex08.pdf",
+    "cleanPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2020-principale-ex08.pdf",
+    "cleanCorrectionPdfFile": "math-2020-principale-ex08-corr.pdf",
+    "cleanCorrectionPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2020-principale-ex08-corr.pdf"
+  }
+]

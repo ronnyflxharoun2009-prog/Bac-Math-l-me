@@ -1,0 +1,290 @@
+[
+  {
+    "id": "math-2012-principale-ex01",
+    "subject": "math",
+    "stream": "M",
+    "year": 2012,
+    "session": "principale",
+    "exerciseNumber": 1,
+    "unitIds": [
+      "nombres-complexes"
+    ],
+    "pdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2012-principale.pdf",
+    "pdfFile": "bac-m-math-2012-principale.pdf",
+    "correctionPdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2012-principale.pdf",
+    "crops": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2012-principale-ex01-p1.webp",
+        "file": "math-2012-principale-ex01-p1.webp",
+        "page": 1,
+        "width": 2358,
+        "height": 1261
+      }
+    ],
+    "corrections": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2012-principale-ex01-corr-p1.webp",
+        "file": "math-2012-principale-ex01-corr-p1.webp",
+        "page": 5,
+        "width": 2049,
+        "height": 932
+      }
+    ],
+    "cleanPdfFile": "math-2012-principale-ex01.pdf",
+    "cleanPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2012-principale-ex01.pdf",
+    "cleanCorrectionPdfFile": "math-2012-principale-ex01-corr.pdf",
+    "cleanCorrectionPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2012-principale-ex01-corr.pdf"
+  },
+  {
+    "id": "math-2012-principale-ex02",
+    "subject": "math",
+    "stream": "M",
+    "year": 2012,
+    "session": "principale",
+    "exerciseNumber": 2,
+    "unitIds": [
+      "arithmetique-z"
+    ],
+    "pdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2012-principale.pdf",
+    "pdfFile": "bac-m-math-2012-principale.pdf",
+    "correctionPdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2012-principale.pdf",
+    "crops": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2012-principale-ex02-p1.webp",
+        "file": "math-2012-principale-ex02-p1.webp",
+        "page": 1,
+        "width": 2173,
+        "height": 992
+      }
+    ],
+    "corrections": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2012-principale-ex02-corr-p1.webp",
+        "file": "math-2012-principale-ex02-corr-p1.webp",
+        "page": 5,
+        "width": 2054,
+        "height": 897
+      }
+    ],
+    "cleanPdfFile": "math-2012-principale-ex02.pdf",
+    "cleanPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2012-principale-ex02.pdf",
+    "cleanCorrectionPdfFile": "math-2012-principale-ex02-corr.pdf",
+    "cleanCorrectionPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2012-principale-ex02-corr.pdf"
+  },
+  {
+    "id": "math-2012-principale-ex03",
+    "subject": "math",
+    "stream": "M",
+    "year": 2012,
+    "session": "principale",
+    "exerciseNumber": 3,
+    "unitIds": [
+      "geometrie-dans-lespace"
+    ],
+    "pdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2012-principale.pdf",
+    "pdfFile": "bac-m-math-2012-principale.pdf",
+    "correctionPdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2012-principale.pdf",
+    "crops": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2012-principale-ex03-p1.webp",
+        "file": "math-2012-principale-ex03-p1.webp",
+        "page": 2,
+        "width": 2288,
+        "height": 1017
+      }
+    ],
+    "corrections": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2012-principale-ex03-corr-p1.webp",
+        "file": "math-2012-principale-ex03-corr-p1.webp",
+        "page": 5,
+        "width": 2034,
+        "height": 962
+      }
+    ],
+    "cleanPdfFile": "math-2012-principale-ex03.pdf",
+    "cleanPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2012-principale-ex03.pdf",
+    "cleanCorrectionPdfFile": "math-2012-principale-ex03-corr.pdf",
+    "cleanCorrectionPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2012-principale-ex03-corr.pdf"
+  },
+  {
+    "id": "math-2012-principale-ex04",
+    "subject": "math",
+    "stream": "M",
+    "year": 2012,
+    "session": "principale",
+    "exerciseNumber": 4,
+    "unitIds": [
+      "fonctions-exponentielles"
+    ],
+    "pdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2012-principale.pdf",
+    "pdfFile": "bac-m-math-2012-principale.pdf",
+    "correctionPdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2012-principale.pdf",
+    "crops": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2012-principale-ex04-p1.webp",
+        "file": "math-2012-principale-ex04-p1.webp",
+        "page": 2,
+        "width": 2238,
+        "height": 2014
+      }
+    ],
+    "corrections": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2012-principale-ex04-corr-p2.webp",
+        "file": "math-2012-principale-ex04-corr-p2.webp",
+        "page": 6,
+        "width": 2039,
+        "height": 2837
+      }
+    ],
+    "cleanPdfFile": "math-2012-principale-ex04.pdf",
+    "cleanPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2012-principale-ex04.pdf",
+    "cleanCorrectionPdfFile": "math-2012-principale-ex04-corr.pdf",
+    "cleanCorrectionPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2012-principale-ex04-corr.pdf"
+  },
+  {
+    "id": "math-2012-principale-ex05",
+    "subject": "math",
+    "stream": "M",
+    "year": 2012,
+    "session": "principale",
+    "exerciseNumber": 5,
+    "unitIds": [
+      "nombres-complexes"
+    ],
+    "pdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2012-principale.pdf",
+    "pdfFile": "bac-m-math-2012-principale.pdf",
+    "correctionPdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2012-principale.pdf",
+    "crops": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2012-principale-ex05-p1.webp",
+        "file": "math-2012-principale-ex05-p1.webp",
+        "page": 3,
+        "width": 2243,
+        "height": 1511
+      }
+    ],
+    "corrections": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2012-principale-ex05-corr-p1.webp",
+        "file": "math-2012-principale-ex05-corr-p1.webp",
+        "page": 7,
+        "width": 2069,
+        "height": 1081
+      }
+    ],
+    "cleanPdfFile": "math-2012-principale-ex05.pdf",
+    "cleanPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2012-principale-ex05.pdf",
+    "cleanCorrectionPdfFile": "math-2012-principale-ex05-corr.pdf",
+    "cleanCorrectionPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2012-principale-ex05-corr.pdf"
+  },
+  {
+    "id": "math-2012-principale-ex06",
+    "subject": "math",
+    "stream": "M",
+    "year": 2012,
+    "session": "principale",
+    "exerciseNumber": 6,
+    "unitIds": [
+      "geometrie-dans-lespace"
+    ],
+    "pdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2012-principale.pdf",
+    "pdfFile": "bac-m-math-2012-principale.pdf",
+    "correctionPdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2012-principale.pdf",
+    "crops": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2012-principale-ex06-p1.webp",
+        "file": "math-2012-principale-ex06-p1.webp",
+        "page": 3,
+        "width": 2278,
+        "height": 1176
+      }
+    ],
+    "corrections": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2012-principale-ex06-corr-p1.webp",
+        "file": "math-2012-principale-ex06-corr-p1.webp",
+        "page": 7,
+        "width": 2064,
+        "height": 1092
+      }
+    ],
+    "cleanPdfFile": "math-2012-principale-ex06.pdf",
+    "cleanPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2012-principale-ex06.pdf",
+    "cleanCorrectionPdfFile": "math-2012-principale-ex06-corr.pdf",
+    "cleanCorrectionPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2012-principale-ex06-corr.pdf"
+  },
+  {
+    "id": "math-2012-principale-ex07",
+    "subject": "math",
+    "stream": "M",
+    "year": 2012,
+    "session": "principale",
+    "exerciseNumber": 7,
+    "unitIds": [
+      "suites-numeriques"
+    ],
+    "pdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2012-principale.pdf",
+    "pdfFile": "bac-m-math-2012-principale.pdf",
+    "correctionPdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2012-principale.pdf",
+    "crops": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2012-principale-ex07-p1.webp",
+        "file": "math-2012-principale-ex07-p1.webp",
+        "page": 4,
+        "width": 2153,
+        "height": 867
+      }
+    ],
+    "corrections": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2012-principale-ex07-corr-p1.webp",
+        "file": "math-2012-principale-ex07-corr-p1.webp",
+        "page": 7,
+        "width": 2054,
+        "height": 802
+      }
+    ],
+    "cleanPdfFile": "math-2012-principale-ex07.pdf",
+    "cleanPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2012-principale-ex07.pdf",
+    "cleanCorrectionPdfFile": "math-2012-principale-ex07-corr.pdf",
+    "cleanCorrectionPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2012-principale-ex07-corr.pdf"
+  },
+  {
+    "id": "math-2012-principale-ex08",
+    "subject": "math",
+    "stream": "M",
+    "year": 2012,
+    "session": "principale",
+    "exerciseNumber": 8,
+    "unitIds": [
+      "fonctions-logarithmiques"
+    ],
+    "pdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2012-principale.pdf",
+    "pdfFile": "bac-m-math-2012-principale.pdf",
+    "correctionPdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2012-principale.pdf",
+    "crops": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2012-principale-ex08-p1.webp",
+        "file": "math-2012-principale-ex08-p1.webp",
+        "page": 4,
+        "width": 2263,
+        "height": 1974
+      }
+    ],
+    "corrections": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2012-principale-ex08-corr-p1.webp",
+        "file": "math-2012-principale-ex08-corr-p1.webp",
+        "page": 8,
+        "width": 2069,
+        "height": 2771
+      }
+    ],
+    "cleanPdfFile": "math-2012-principale-ex08.pdf",
+    "cleanPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2012-principale-ex08.pdf",
+    "cleanCorrectionPdfFile": "math-2012-principale-ex08-corr.pdf",
+    "cleanCorrectionPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2012-principale-ex08-corr.pdf"
+  }
+]

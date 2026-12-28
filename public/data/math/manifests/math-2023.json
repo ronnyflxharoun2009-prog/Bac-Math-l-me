@@ -1,0 +1,403 @@
+[
+  {
+    "id": "math-2023-principale-ex01",
+    "subject": "math",
+    "stream": "M",
+    "year": 2023,
+    "session": "principale",
+    "exerciseNumber": 1,
+    "unitIds": [
+      "probabilites"
+    ],
+    "pdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2023-principale.pdf",
+    "pdfFile": "bac-m-math-2023-principale.pdf",
+    "correctionPdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2023-principale.pdf",
+    "crops": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2023-principale-ex01-p1.webp",
+        "file": "math-2023-principale-ex01-p1.webp",
+        "page": 1,
+        "width": 2127,
+        "height": 1270
+      },
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2023-principale-ex01-p2.webp",
+        "file": "math-2023-principale-ex01-p2.webp",
+        "page": 6,
+        "width": 2287,
+        "height": 1539
+      }
+    ],
+    "corrections": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2023-principale-ex01-corr-p1.webp",
+        "file": "math-2023-principale-ex01-corr-p1.webp",
+        "page": 6,
+        "width": 2302,
+        "height": 1554
+      }
+    ],
+    "cleanPdfFile": "math-2023-principale-ex01.pdf",
+    "cleanPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2023-principale-ex01.pdf",
+    "cleanCorrectionPdfFile": "math-2023-principale-ex01-corr.pdf",
+    "cleanCorrectionPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2023-principale-ex01-corr.pdf"
+  },
+  {
+    "id": "math-2023-principale-ex02",
+    "subject": "math",
+    "stream": "M",
+    "year": 2023,
+    "session": "principale",
+    "exerciseNumber": 2,
+    "unitIds": [
+      "suites-numeriques"
+    ],
+    "pdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2023-principale.pdf",
+    "pdfFile": "bac-m-math-2023-principale.pdf",
+    "correctionPdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2023-principale.pdf",
+    "crops": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2023-principale-ex02-p1.webp",
+        "file": "math-2023-principale-ex02-p1.webp",
+        "page": 1,
+        "width": 2227,
+        "height": 932
+      },
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2023-principale-ex02-p2.webp",
+        "file": "math-2023-principale-ex02-p2.webp",
+        "page": 2,
+        "width": 2193,
+        "height": 1062
+      },
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2023-principale-ex02-p3.webp",
+        "file": "math-2023-principale-ex02-p3.webp",
+        "page": 6,
+        "width": 2317,
+        "height": 987
+      },
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2023-principale-ex02-p4.webp",
+        "file": "math-2023-principale-ex02-p4.webp",
+        "page": 7,
+        "width": 2312,
+        "height": 987
+      },
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2023-principale-ex02-p5.webp",
+        "file": "math-2023-principale-ex02-p5.webp",
+        "page": 2,
+        "width": 2203,
+        "height": 1042
+      }
+    ],
+    "corrections": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2023-principale-ex02-corr-p1.webp",
+        "file": "math-2023-principale-ex02-corr-p1.webp",
+        "page": 6,
+        "width": 2302,
+        "height": 972
+      },
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2023-principale-ex02-corr-p2.webp",
+        "file": "math-2023-principale-ex02-corr-p2.webp",
+        "page": 7,
+        "width": 2307,
+        "height": 1002
+      }
+    ],
+    "cleanPdfFile": "math-2023-principale-ex02.pdf",
+    "cleanPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2023-principale-ex02.pdf",
+    "cleanCorrectionPdfFile": "math-2023-principale-ex02-corr.pdf",
+    "cleanCorrectionPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2023-principale-ex02-corr.pdf"
+  },
+  {
+    "id": "math-2023-principale-ex03",
+    "subject": "math",
+    "stream": "M",
+    "year": 2023,
+    "session": "principale",
+    "exerciseNumber": 3,
+    "unitIds": [
+      "arithmetique-z"
+    ],
+    "pdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2023-principale.pdf",
+    "pdfFile": "bac-m-math-2023-principale.pdf",
+    "correctionPdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2023-principale.pdf",
+    "crops": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2023-principale-ex03-p1.webp",
+        "file": "math-2023-principale-ex03-p1.webp",
+        "page": 2,
+        "width": 2223,
+        "height": 1181
+      },
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2023-principale-ex03-p2.webp",
+        "file": "math-2023-principale-ex03-p2.webp",
+        "page": 7,
+        "width": 2307,
+        "height": 1784
+      },
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2023-principale-ex03-p3.webp",
+        "file": "math-2023-principale-ex03-p3.webp",
+        "page": 8,
+        "width": 2312,
+        "height": 827
+      }
+    ],
+    "corrections": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2023-principale-ex03-corr-p1.webp",
+        "file": "math-2023-principale-ex03-corr-p1.webp",
+        "page": 7,
+        "width": 2317,
+        "height": 1789
+      },
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2023-principale-ex03-corr-p2.webp",
+        "file": "math-2023-principale-ex03-corr-p2.webp",
+        "page": 8,
+        "width": 2297,
+        "height": 852
+      }
+    ],
+    "cleanPdfFile": "math-2023-principale-ex03.pdf",
+    "cleanPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2023-principale-ex03.pdf",
+    "cleanCorrectionPdfFile": "math-2023-principale-ex03-corr.pdf",
+    "cleanCorrectionPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2023-principale-ex03-corr.pdf"
+  },
+  {
+    "id": "math-2023-principale-ex04",
+    "subject": "math",
+    "stream": "M",
+    "year": 2023,
+    "session": "principale",
+    "exerciseNumber": 4,
+    "unitIds": [
+      "fonctions-exponentielles",
+      "primitives-et-integrales"
+    ],
+    "pdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2023-principale.pdf",
+    "pdfFile": "bac-m-math-2023-principale.pdf",
+    "correctionPdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2023-principale.pdf",
+    "crops": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2023-principale-ex04-p1.webp",
+        "file": "math-2023-principale-ex04-p1.webp",
+        "page": 2,
+        "width": 2153,
+        "height": 837
+      },
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2023-principale-ex04-p2.webp",
+        "file": "math-2023-principale-ex04-p2.webp",
+        "page": 3,
+        "width": 2143,
+        "height": 1904
+      },
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2023-principale-ex04-p4.webp",
+        "file": "math-2023-principale-ex04-p4.webp",
+        "page": 3,
+        "width": 2138,
+        "height": 1784
+      }
+    ],
+    "corrections": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2023-principale-ex04-corr-p1.webp",
+        "file": "math-2023-principale-ex04-corr-p1.webp",
+        "page": 8,
+        "width": 2297,
+        "height": 1929
+      },
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2023-principale-ex04-corr-p2.webp",
+        "file": "math-2023-principale-ex04-corr-p2.webp",
+        "page": 9,
+        "width": 2307,
+        "height": 2731
+      },
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2023-principale-ex04-corr-p3.webp",
+        "file": "math-2023-principale-ex04-corr-p3.webp",
+        "page": 9,
+        "width": 2312,
+        "height": 758
+      }
+    ],
+    "cleanPdfFile": "math-2023-principale-ex04.pdf",
+    "cleanPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2023-principale-ex04.pdf",
+    "cleanCorrectionPdfFile": "math-2023-principale-ex04-corr.pdf",
+    "cleanCorrectionPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2023-principale-ex04-corr.pdf"
+  },
+  {
+    "id": "math-2023-principale-ex05",
+    "subject": "math",
+    "stream": "M",
+    "year": 2023,
+    "session": "principale",
+    "exerciseNumber": 5,
+    "unitIds": [
+      "probabilites"
+    ],
+    "pdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2023-principale.pdf",
+    "pdfFile": "bac-m-math-2023-principale.pdf",
+    "correctionPdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2023-principale.pdf",
+    "crops": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2023-principale-ex05-p1.webp",
+        "file": "math-2023-principale-ex05-p1.webp",
+        "page": 4,
+        "width": 2167,
+        "height": 1265
+      }
+    ],
+    "corrections": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2023-principale-ex05-corr-p1.webp",
+        "file": "math-2023-principale-ex05-corr-p1.webp",
+        "page": 10,
+        "width": 2307,
+        "height": 1799
+      }
+    ],
+    "cleanPdfFile": "math-2023-principale-ex05.pdf",
+    "cleanPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2023-principale-ex05.pdf",
+    "cleanCorrectionPdfFile": "math-2023-principale-ex05-corr.pdf",
+    "cleanCorrectionPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2023-principale-ex05-corr.pdf"
+  },
+  {
+    "id": "math-2023-principale-ex06",
+    "subject": "math",
+    "stream": "M",
+    "year": 2023,
+    "session": "principale",
+    "exerciseNumber": 6,
+    "unitIds": [
+      "nombres-complexes"
+    ],
+    "pdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2023-principale.pdf",
+    "pdfFile": "bac-m-math-2023-principale.pdf",
+    "correctionPdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2023-principale.pdf",
+    "crops": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2023-principale-ex06-p1.webp",
+        "file": "math-2023-principale-ex06-p1.webp",
+        "page": 4,
+        "width": 2172,
+        "height": 1241
+      }
+    ],
+    "corrections": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2023-principale-ex06-corr-p1.webp",
+        "file": "math-2023-principale-ex06-corr-p1.webp",
+        "page": 10,
+        "width": 2307,
+        "height": 673
+      },
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2023-principale-ex06-corr-p2.webp",
+        "file": "math-2023-principale-ex06-corr-p2.webp",
+        "page": 11,
+        "width": 2307,
+        "height": 459
+      }
+    ],
+    "cleanPdfFile": "math-2023-principale-ex06.pdf",
+    "cleanPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2023-principale-ex06.pdf",
+    "cleanCorrectionPdfFile": "math-2023-principale-ex06-corr.pdf",
+    "cleanCorrectionPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2023-principale-ex06-corr.pdf"
+  },
+  {
+    "id": "math-2023-principale-ex07",
+    "subject": "math",
+    "stream": "M",
+    "year": 2023,
+    "session": "principale",
+    "exerciseNumber": 7,
+    "unitIds": [
+      "arithmetique-z"
+    ],
+    "pdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2023-principale.pdf",
+    "pdfFile": "bac-m-math-2023-principale.pdf",
+    "correctionPdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2023-principale.pdf",
+    "crops": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2023-principale-ex07-p1.webp",
+        "file": "math-2023-principale-ex07-p1.webp",
+        "page": 4,
+        "width": 2252,
+        "height": 329
+      },
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2023-principale-ex07-p2.webp",
+        "file": "math-2023-principale-ex07-p2.webp",
+        "page": 5,
+        "width": 2098,
+        "height": 1052
+      }
+    ],
+    "corrections": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2023-principale-ex07-corr-p1.webp",
+        "file": "math-2023-principale-ex07-corr-p1.webp",
+        "page": 11,
+        "width": 2302,
+        "height": 2387
+      }
+    ],
+    "cleanPdfFile": "math-2023-principale-ex07.pdf",
+    "cleanPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2023-principale-ex07.pdf",
+    "cleanCorrectionPdfFile": "math-2023-principale-ex07-corr.pdf",
+    "cleanCorrectionPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2023-principale-ex07-corr.pdf"
+  },
+  {
+    "id": "math-2023-principale-ex08",
+    "subject": "math",
+    "stream": "M",
+    "year": 2023,
+    "session": "principale",
+    "exerciseNumber": 8,
+    "unitIds": [
+      "fonctions-logarithmiques"
+    ],
+    "pdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2023-principale.pdf",
+    "pdfFile": "bac-m-math-2023-principale.pdf",
+    "correctionPdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2023-principale.pdf",
+    "crops": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2023-principale-ex08-p1.webp",
+        "file": "math-2023-principale-ex08-p1.webp",
+        "page": 5,
+        "width": 2163,
+        "height": 2003
+      }
+    ],
+    "corrections": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2023-principale-ex08-corr-p1.webp",
+        "file": "math-2023-principale-ex08-corr-p1.webp",
+        "page": 12,
+        "width": 2307,
+        "height": 2796
+      },
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2023-principale-ex08-corr-p2.webp",
+        "file": "math-2023-principale-ex08-corr-p2.webp",
+        "page": 13,
+        "width": 2332,
+        "height": 484
+      }
+    ],
+    "cleanPdfFile": "math-2023-principale-ex08.pdf",
+    "cleanPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2023-principale-ex08.pdf",
+    "cleanCorrectionPdfFile": "math-2023-principale-ex08-corr.pdf",
+    "cleanCorrectionPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2023-principale-ex08-corr.pdf"
+  }
+]

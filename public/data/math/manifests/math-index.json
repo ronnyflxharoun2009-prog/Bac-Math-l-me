@@ -1,0 +1,1790 @@
+[
+  {
+    "id": "math-2008-principale-ex01",
+    "year": 2008,
+    "session": "principale",
+    "exerciseNumber": 1,
+    "unitIds": [
+      "nombres-complexes"
+    ],
+    "cropCount": 1,
+    "correctionCount": 1
+  },
+  {
+    "id": "math-2008-principale-ex02",
+    "year": 2008,
+    "session": "principale",
+    "exerciseNumber": 2,
+    "unitIds": [
+      "geometrie-dans-lespace"
+    ],
+    "cropCount": 2,
+    "correctionCount": 2
+  },
+  {
+    "id": "math-2008-principale-ex03",
+    "year": 2008,
+    "session": "principale",
+    "exerciseNumber": 3,
+    "unitIds": [
+      "arithmetique-z"
+    ],
+    "cropCount": 1,
+    "correctionCount": 1
+  },
+  {
+    "id": "math-2008-principale-ex04",
+    "year": 2008,
+    "session": "principale",
+    "exerciseNumber": 4,
+    "unitIds": [
+      "suites-numeriques"
+    ],
+    "cropCount": 1,
+    "correctionCount": 2
+  },
+  {
+    "id": "math-2008-principale-ex05",
+    "year": 2008,
+    "session": "principale",
+    "exerciseNumber": 5,
+    "unitIds": [
+      "nombres-complexes"
+    ],
+    "cropCount": 1,
+    "correctionCount": 1
+  },
+  {
+    "id": "math-2008-principale-ex06",
+    "year": 2008,
+    "session": "principale",
+    "exerciseNumber": 6,
+    "unitIds": [
+      "suites-numeriques"
+    ],
+    "cropCount": 1,
+    "correctionCount": 1
+  },
+  {
+    "id": "math-2008-principale-ex07",
+    "year": 2008,
+    "session": "principale",
+    "exerciseNumber": 7,
+    "unitIds": [
+      "geometrie-dans-lespace"
+    ],
+    "cropCount": 2,
+    "correctionCount": 1
+  },
+  {
+    "id": "math-2008-principale-ex08",
+    "year": 2008,
+    "session": "principale",
+    "exerciseNumber": 8,
+    "unitIds": [
+      "limites-derivabilite-etude-fonctions",
+      "fonctions-exponentielles"
+    ],
+    "cropCount": 1,
+    "correctionCount": 1
+  },
+  {
+    "id": "math-2009-principale-ex01",
+    "year": 2009,
+    "session": "principale",
+    "exerciseNumber": 1,
+    "unitIds": [
+      "arithmetique-z"
+    ],
+    "cropCount": 1,
+    "correctionCount": 1
+  },
+  {
+    "id": "math-2009-principale-ex02",
+    "year": 2009,
+    "session": "principale",
+    "exerciseNumber": 2,
+    "unitIds": [
+      "probabilites"
+    ],
+    "cropCount": 1,
+    "correctionCount": 1
+  },
+  {
+    "id": "math-2009-principale-ex03",
+    "year": 2009,
+    "session": "principale",
+    "exerciseNumber": 3,
+    "unitIds": [
+      "geometrie-dans-lespace"
+    ],
+    "cropCount": 1,
+    "correctionCount": 1
+  },
+  {
+    "id": "math-2009-principale-ex04",
+    "year": 2009,
+    "session": "principale",
+    "exerciseNumber": 4,
+    "unitIds": [
+      "suites-numeriques"
+    ],
+    "cropCount": 1,
+    "correctionCount": 1
+  },
+  {
+    "id": "math-2009-principale-ex05",
+    "year": 2009,
+    "session": "principale",
+    "exerciseNumber": 5,
+    "unitIds": [
+      "nombres-complexes"
+    ],
+    "cropCount": 1,
+    "correctionCount": 1
+  },
+  {
+    "id": "math-2009-principale-ex06",
+    "year": 2009,
+    "session": "principale",
+    "exerciseNumber": 6,
+    "unitIds": [
+      "suites-numeriques"
+    ],
+    "cropCount": 1,
+    "correctionCount": 1
+  },
+  {
+    "id": "math-2009-principale-ex07",
+    "year": 2009,
+    "session": "principale",
+    "exerciseNumber": 7,
+    "unitIds": [
+      "geometrie-dans-lespace"
+    ],
+    "cropCount": 1,
+    "correctionCount": 1
+  },
+  {
+    "id": "math-2009-principale-ex08",
+    "year": 2009,
+    "session": "principale",
+    "exerciseNumber": 8,
+    "unitIds": [
+      "limites-derivabilite-etude-fonctions"
+    ],
+    "cropCount": 1,
+    "correctionCount": 1
+  },
+  {
+    "id": "math-2010-principale-ex01",
+    "year": 2010,
+    "session": "principale",
+    "exerciseNumber": 1,
+    "unitIds": [
+      "arithmetique-z"
+    ],
+    "cropCount": 1,
+    "correctionCount": 1
+  },
+  {
+    "id": "math-2010-principale-ex02",
+    "year": 2010,
+    "session": "principale",
+    "exerciseNumber": 2,
+    "unitIds": [
+      "geometrie-dans-lespace"
+    ],
+    "cropCount": 1,
+    "correctionCount": 1
+  },
+  {
+    "id": "math-2010-principale-ex03",
+    "year": 2010,
+    "session": "principale",
+    "exerciseNumber": 3,
+    "unitIds": [
+      "nombres-complexes"
+    ],
+    "cropCount": 1,
+    "correctionCount": 1
+  },
+  {
+    "id": "math-2010-principale-ex04",
+    "year": 2010,
+    "session": "principale",
+    "exerciseNumber": 4,
+    "unitIds": [
+      "fonctions-exponentielles"
+    ],
+    "cropCount": 1,
+    "correctionCount": 1
+  },
+  {
+    "id": "math-2010-principale-ex05",
+    "year": 2010,
+    "session": "principale",
+    "exerciseNumber": 5,
+    "unitIds": [
+      "arithmetique-z"
+    ],
+    "cropCount": 1,
+    "correctionCount": 1
+  },
+  {
+    "id": "math-2010-principale-ex06",
+    "year": 2010,
+    "session": "principale",
+    "exerciseNumber": 6,
+    "unitIds": [
+      "geometrie-dans-lespace",
+      "nombres-complexes"
+    ],
+    "cropCount": 1,
+    "correctionCount": 1
+  },
+  {
+    "id": "math-2010-principale-ex07",
+    "year": 2010,
+    "session": "principale",
+    "exerciseNumber": 7,
+    "unitIds": [
+      "geometrie-dans-lespace"
+    ],
+    "cropCount": 1,
+    "correctionCount": 1
+  },
+  {
+    "id": "math-2010-principale-ex08",
+    "year": 2010,
+    "session": "principale",
+    "exerciseNumber": 8,
+    "unitIds": [
+      "fonctions-logarithmiques"
+    ],
+    "cropCount": 1,
+    "correctionCount": 1
+  },
+  {
+    "id": "math-2011-principale-ex01",
+    "year": 2011,
+    "session": "principale",
+    "exerciseNumber": 1,
+    "unitIds": [
+      "nombres-complexes",
+      "geometrie-dans-lespace"
+    ],
+    "cropCount": 1,
+    "correctionCount": 1
+  },
+  {
+    "id": "math-2011-principale-ex02",
+    "year": 2011,
+    "session": "principale",
+    "exerciseNumber": 2,
+    "unitIds": [
+      "geometrie-dans-lespace"
+    ],
+    "cropCount": 1,
+    "correctionCount": 1
+  },
+  {
+    "id": "math-2011-principale-ex03",
+    "year": 2011,
+    "session": "principale",
+    "exerciseNumber": 3,
+    "unitIds": [
+      "suites-numeriques"
+    ],
+    "cropCount": 1,
+    "correctionCount": 1
+  },
+  {
+    "id": "math-2011-principale-ex04",
+    "year": 2011,
+    "session": "principale",
+    "exerciseNumber": 4,
+    "unitIds": [
+      "fonctions-exponentielles",
+      "primitives-et-integrales"
+    ],
+    "cropCount": 2,
+    "correctionCount": 2
+  },
+  {
+    "id": "math-2011-principale-ex05",
+    "year": 2011,
+    "session": "principale",
+    "exerciseNumber": 5,
+    "unitIds": [
+      "arithmetique-z"
+    ],
+    "cropCount": 1,
+    "correctionCount": 1
+  },
+  {
+    "id": "math-2011-principale-ex06",
+    "year": 2011,
+    "session": "principale",
+    "exerciseNumber": 6,
+    "unitIds": [
+      "geometrie-dans-lespace"
+    ],
+    "cropCount": 1,
+    "correctionCount": 1
+  },
+  {
+    "id": "math-2011-principale-ex07",
+    "year": 2011,
+    "session": "principale",
+    "exerciseNumber": 7,
+    "unitIds": [
+      "nombres-complexes"
+    ],
+    "cropCount": 2,
+    "correctionCount": 1
+  },
+  {
+    "id": "math-2011-principale-ex08",
+    "year": 2011,
+    "session": "principale",
+    "exerciseNumber": 8,
+    "unitIds": [
+      "fonctions-logarithmiques",
+      "primitives-et-integrales"
+    ],
+    "cropCount": 2,
+    "correctionCount": 2
+  },
+  {
+    "id": "math-2012-principale-ex01",
+    "year": 2012,
+    "session": "principale",
+    "exerciseNumber": 1,
+    "unitIds": [
+      "nombres-complexes"
+    ],
+    "cropCount": 1,
+    "correctionCount": 1
+  },
+  {
+    "id": "math-2012-principale-ex02",
+    "year": 2012,
+    "session": "principale",
+    "exerciseNumber": 2,
+    "unitIds": [
+      "arithmetique-z"
+    ],
+    "cropCount": 1,
+    "correctionCount": 1
+  },
+  {
+    "id": "math-2012-principale-ex03",
+    "year": 2012,
+    "session": "principale",
+    "exerciseNumber": 3,
+    "unitIds": [
+      "geometrie-dans-lespace"
+    ],
+    "cropCount": 1,
+    "correctionCount": 1
+  },
+  {
+    "id": "math-2012-principale-ex04",
+    "year": 2012,
+    "session": "principale",
+    "exerciseNumber": 4,
+    "unitIds": [
+      "fonctions-exponentielles"
+    ],
+    "cropCount": 1,
+    "correctionCount": 1
+  },
+  {
+    "id": "math-2012-principale-ex05",
+    "year": 2012,
+    "session": "principale",
+    "exerciseNumber": 5,
+    "unitIds": [
+      "nombres-complexes"
+    ],
+    "cropCount": 1,
+    "correctionCount": 1
+  },
+  {
+    "id": "math-2012-principale-ex06",
+    "year": 2012,
+    "session": "principale",
+    "exerciseNumber": 6,
+    "unitIds": [
+      "geometrie-dans-lespace"
+    ],
+    "cropCount": 1,
+    "correctionCount": 1
+  },
+  {
+    "id": "math-2012-principale-ex07",
+    "year": 2012,
+    "session": "principale",
+    "exerciseNumber": 7,
+    "unitIds": [
+      "suites-numeriques"
+    ],
+    "cropCount": 1,
+    "correctionCount": 1
+  },
+  {
+    "id": "math-2012-principale-ex08",
+    "year": 2012,
+    "session": "principale",
+    "exerciseNumber": 8,
+    "unitIds": [
+      "fonctions-logarithmiques"
+    ],
+    "cropCount": 1,
+    "correctionCount": 1
+  },
+  {
+    "id": "math-2013-principale-ex01",
+    "year": 2013,
+    "session": "principale",
+    "exerciseNumber": 1,
+    "unitIds": [
+      "nombres-complexes"
+    ],
+    "cropCount": 1,
+    "correctionCount": 1
+  },
+  {
+    "id": "math-2013-principale-ex02",
+    "year": 2013,
+    "session": "principale",
+    "exerciseNumber": 2,
+    "unitIds": [
+      "arithmetique-z"
+    ],
+    "cropCount": 1,
+    "correctionCount": 1
+  },
+  {
+    "id": "math-2013-principale-ex03",
+    "year": 2013,
+    "session": "principale",
+    "exerciseNumber": 3,
+    "unitIds": [
+      "geometrie-dans-lespace"
+    ],
+    "cropCount": 1,
+    "correctionCount": 1
+  },
+  {
+    "id": "math-2013-principale-ex04",
+    "year": 2013,
+    "session": "principale",
+    "exerciseNumber": 4,
+    "unitIds": [
+      "fonctions-exponentielles",
+      "fonctions-logarithmiques"
+    ],
+    "cropCount": 2,
+    "correctionCount": 2
+  },
+  {
+    "id": "math-2013-principale-ex05",
+    "year": 2013,
+    "session": "principale",
+    "exerciseNumber": 5,
+    "unitIds": [
+      "arithmetique-z"
+    ],
+    "cropCount": 1,
+    "correctionCount": 1
+  },
+  {
+    "id": "math-2013-principale-ex06",
+    "year": 2013,
+    "session": "principale",
+    "exerciseNumber": 6,
+    "unitIds": [
+      "nombres-complexes"
+    ],
+    "cropCount": 1,
+    "correctionCount": 1
+  },
+  {
+    "id": "math-2013-principale-ex07",
+    "year": 2013,
+    "session": "principale",
+    "exerciseNumber": 7,
+    "unitIds": [
+      "geometrie-dans-lespace"
+    ],
+    "cropCount": 1,
+    "correctionCount": 2
+  },
+  {
+    "id": "math-2013-principale-ex08",
+    "year": 2013,
+    "session": "principale",
+    "exerciseNumber": 8,
+    "unitIds": [
+      "fonctions-exponentielles"
+    ],
+    "cropCount": 2,
+    "correctionCount": 1
+  },
+  {
+    "id": "math-2014-principale-ex01",
+    "year": 2014,
+    "session": "principale",
+    "exerciseNumber": 1,
+    "unitIds": [
+      "geometrie-dans-lespace",
+      "nombres-complexes"
+    ],
+    "cropCount": 1,
+    "correctionCount": 1
+  },
+  {
+    "id": "math-2014-principale-ex02",
+    "year": 2014,
+    "session": "principale",
+    "exerciseNumber": 2,
+    "unitIds": [
+      "nombres-complexes"
+    ],
+    "cropCount": 1,
+    "correctionCount": 1
+  },
+  {
+    "id": "math-2014-principale-ex03",
+    "year": 2014,
+    "session": "principale",
+    "exerciseNumber": 3,
+    "unitIds": [
+      "arithmetique-z"
+    ],
+    "cropCount": 1,
+    "correctionCount": 2
+  },
+  {
+    "id": "math-2014-principale-ex04",
+    "year": 2014,
+    "session": "principale",
+    "exerciseNumber": 4,
+    "unitIds": [
+      "fonctions-exponentielles"
+    ],
+    "cropCount": 1,
+    "correctionCount": 1
+  },
+  {
+    "id": "math-2014-principale-ex05",
+    "year": 2014,
+    "session": "principale",
+    "exerciseNumber": 5,
+    "unitIds": [
+      "nombres-complexes"
+    ],
+    "cropCount": 1,
+    "correctionCount": 1
+  },
+  {
+    "id": "math-2014-principale-ex06",
+    "year": 2014,
+    "session": "principale",
+    "exerciseNumber": 6,
+    "unitIds": [
+      "suites-numeriques"
+    ],
+    "cropCount": 1,
+    "correctionCount": 2
+  },
+  {
+    "id": "math-2014-principale-ex07",
+    "year": 2014,
+    "session": "principale",
+    "exerciseNumber": 7,
+    "unitIds": [
+      "geometrie-dans-lespace"
+    ],
+    "cropCount": 1,
+    "correctionCount": 1
+  },
+  {
+    "id": "math-2014-principale-ex08",
+    "year": 2014,
+    "session": "principale",
+    "exerciseNumber": 8,
+    "unitIds": [
+      "fonctions-logarithmiques",
+      "primitives-et-integrales"
+    ],
+    "cropCount": 2,
+    "correctionCount": 2
+  },
+  {
+    "id": "math-2015-principale-ex01",
+    "year": 2015,
+    "session": "principale",
+    "exerciseNumber": 1,
+    "unitIds": [
+      "geometrie-dans-lespace"
+    ],
+    "cropCount": 1,
+    "correctionCount": 0
+  },
+  {
+    "id": "math-2015-principale-ex02",
+    "year": 2015,
+    "session": "principale",
+    "exerciseNumber": 2,
+    "unitIds": [
+      "nombres-complexes"
+    ],
+    "cropCount": 1,
+    "correctionCount": 0
+  },
+  {
+    "id": "math-2015-principale-ex03",
+    "year": 2015,
+    "session": "principale",
+    "exerciseNumber": 3,
+    "unitIds": [
+      "arithmetique-z"
+    ],
+    "cropCount": 1,
+    "correctionCount": 0
+  },
+  {
+    "id": "math-2015-principale-ex04",
+    "year": 2015,
+    "session": "principale",
+    "exerciseNumber": 4,
+    "unitIds": [
+      "fonctions-logarithmiques"
+    ],
+    "cropCount": 1,
+    "correctionCount": 0
+  },
+  {
+    "id": "math-2015-principale-ex05",
+    "year": 2015,
+    "session": "principale",
+    "exerciseNumber": 5,
+    "unitIds": [
+      "suites-numeriques",
+      "nombres-complexes",
+      "arithmetique-z",
+      "geometrie-dans-lespace"
+    ],
+    "cropCount": 4,
+    "correctionCount": 0
+  },
+  {
+    "id": "math-2015-principale-ex06",
+    "year": 2015,
+    "session": "principale",
+    "exerciseNumber": 6,
+    "unitIds": [
+      "nombres-complexes"
+    ],
+    "cropCount": 2,
+    "correctionCount": 0
+  },
+  {
+    "id": "math-2015-principale-ex07",
+    "year": 2015,
+    "session": "principale",
+    "exerciseNumber": 7,
+    "unitIds": [
+      "geometrie-dans-lespace"
+    ],
+    "cropCount": 1,
+    "correctionCount": 0
+  },
+  {
+    "id": "math-2015-principale-ex08",
+    "year": 2015,
+    "session": "principale",
+    "exerciseNumber": 8,
+    "unitIds": [
+      "fonctions-exponentielles"
+    ],
+    "cropCount": 1,
+    "correctionCount": 0
+  },
+  {
+    "id": "math-2016-principale-ex01",
+    "year": 2016,
+    "session": "principale",
+    "exerciseNumber": 1,
+    "unitIds": [
+      "geometrie-dans-lespace"
+    ],
+    "cropCount": 1,
+    "correctionCount": 1
+  },
+  {
+    "id": "math-2016-principale-ex02",
+    "year": 2016,
+    "session": "principale",
+    "exerciseNumber": 2,
+    "unitIds": [
+      "suites-numeriques",
+      "arithmetique-z"
+    ],
+    "cropCount": 2,
+    "correctionCount": 2
+  },
+  {
+    "id": "math-2016-principale-ex03",
+    "year": 2016,
+    "session": "principale",
+    "exerciseNumber": 3,
+    "unitIds": [
+      "nombres-complexes",
+      "fonctions-logarithmiques"
+    ],
+    "cropCount": 1,
+    "correctionCount": 1
+  },
+  {
+    "id": "math-2016-principale-ex04",
+    "year": 2016,
+    "session": "principale",
+    "exerciseNumber": 4,
+    "unitIds": [
+      "fonctions-logarithmiques",
+      "primitives-et-integrales"
+    ],
+    "cropCount": 2,
+    "correctionCount": 4
+  },
+  {
+    "id": "math-2016-principale-ex05",
+    "year": 2016,
+    "session": "principale",
+    "exerciseNumber": 5,
+    "unitIds": [
+      "geometrie-dans-lespace"
+    ],
+    "cropCount": 1,
+    "correctionCount": 1
+  },
+  {
+    "id": "math-2016-principale-ex06",
+    "year": 2016,
+    "session": "principale",
+    "exerciseNumber": 6,
+    "unitIds": [
+      "nombres-complexes"
+    ],
+    "cropCount": 1,
+    "correctionCount": 2
+  },
+  {
+    "id": "math-2016-principale-ex07",
+    "year": 2016,
+    "session": "principale",
+    "exerciseNumber": 7,
+    "unitIds": [
+      "arithmetique-z"
+    ],
+    "cropCount": 1,
+    "correctionCount": 1
+  },
+  {
+    "id": "math-2016-principale-ex08",
+    "year": 2016,
+    "session": "principale",
+    "exerciseNumber": 8,
+    "unitIds": [
+      "fonctions-exponentielles",
+      "primitives-et-integrales"
+    ],
+    "cropCount": 2,
+    "correctionCount": 4
+  },
+  {
+    "id": "math-2017-exeptionnel-ex01",
+    "year": 2017,
+    "session": "exeptionnel",
+    "exerciseNumber": 1,
+    "unitIds": [
+      "arithmetique-z"
+    ],
+    "cropCount": 1,
+    "correctionCount": 1
+  },
+  {
+    "id": "math-2017-exeptionnel-ex02",
+    "year": 2017,
+    "session": "exeptionnel",
+    "exerciseNumber": 2,
+    "unitIds": [
+      "geometrie-dans-lespace"
+    ],
+    "cropCount": 2,
+    "correctionCount": 2
+  },
+  {
+    "id": "math-2017-exeptionnel-ex03",
+    "year": 2017,
+    "session": "exeptionnel",
+    "exerciseNumber": 3,
+    "unitIds": [
+      "nombres-complexes"
+    ],
+    "cropCount": 1,
+    "correctionCount": 2
+  },
+  {
+    "id": "math-2017-exeptionnel-ex04",
+    "year": 2017,
+    "session": "exeptionnel",
+    "exerciseNumber": 4,
+    "unitIds": [
+      "fonctions-logarithmiques"
+    ],
+    "cropCount": 2,
+    "correctionCount": 3
+  },
+  {
+    "id": "math-2017-exeptionnel-ex05",
+    "year": 2017,
+    "session": "exeptionnel",
+    "exerciseNumber": 5,
+    "unitIds": [
+      "geometrie-dans-lespace"
+    ],
+    "cropCount": 1,
+    "correctionCount": 1
+  },
+  {
+    "id": "math-2017-exeptionnel-ex06",
+    "year": 2017,
+    "session": "exeptionnel",
+    "exerciseNumber": 6,
+    "unitIds": [
+      "nombres-complexes",
+      "suites-numeriques"
+    ],
+    "cropCount": 1,
+    "correctionCount": 2
+  },
+  {
+    "id": "math-2017-exeptionnel-ex07",
+    "year": 2017,
+    "session": "exeptionnel",
+    "exerciseNumber": 7,
+    "unitIds": [
+      "suites-numeriques"
+    ],
+    "cropCount": 1,
+    "correctionCount": 2
+  },
+  {
+    "id": "math-2017-exeptionnel-ex08",
+    "year": 2017,
+    "session": "exeptionnel",
+    "exerciseNumber": 8,
+    "unitIds": [
+      "fonctions-exponentielles",
+      "arithmetique-z"
+    ],
+    "cropCount": 1,
+    "correctionCount": 2
+  },
+  {
+    "id": "math-2017-principale-ex01",
+    "year": 2017,
+    "session": "principale",
+    "exerciseNumber": 1,
+    "unitIds": [
+      "geometrie-dans-lespace"
+    ],
+    "cropCount": 1,
+    "correctionCount": 1
+  },
+  {
+    "id": "math-2017-principale-ex02",
+    "year": 2017,
+    "session": "principale",
+    "exerciseNumber": 2,
+    "unitIds": [
+      "arithmetique-z"
+    ],
+    "cropCount": 1,
+    "correctionCount": 2
+  },
+  {
+    "id": "math-2017-principale-ex03",
+    "year": 2017,
+    "session": "principale",
+    "exerciseNumber": 3,
+    "unitIds": [
+      "nombres-complexes"
+    ],
+    "cropCount": 1,
+    "correctionCount": 2
+  },
+  {
+    "id": "math-2017-principale-ex04",
+    "year": 2017,
+    "session": "principale",
+    "exerciseNumber": 4,
+    "unitIds": [
+      "fonctions-exponentielles"
+    ],
+    "cropCount": 1,
+    "correctionCount": 3
+  },
+  {
+    "id": "math-2017-principale-ex05",
+    "year": 2017,
+    "session": "principale",
+    "exerciseNumber": 5,
+    "unitIds": [
+      "suites-numeriques"
+    ],
+    "cropCount": 1,
+    "correctionCount": 1
+  },
+  {
+    "id": "math-2017-principale-ex06",
+    "year": 2017,
+    "session": "principale",
+    "exerciseNumber": 6,
+    "unitIds": [
+      "geometrie-dans-lespace"
+    ],
+    "cropCount": 1,
+    "correctionCount": 2
+  },
+  {
+    "id": "math-2017-principale-ex07",
+    "year": 2017,
+    "session": "principale",
+    "exerciseNumber": 7,
+    "unitIds": [
+      "nombres-complexes"
+    ],
+    "cropCount": 2,
+    "correctionCount": 1
+  },
+  {
+    "id": "math-2017-principale-ex08",
+    "year": 2017,
+    "session": "principale",
+    "exerciseNumber": 8,
+    "unitIds": [
+      "fonctions-logarithmiques",
+      "primitives-et-integrales"
+    ],
+    "cropCount": 2,
+    "correctionCount": 6
+  },
+  {
+    "id": "math-2018-principale-ex01",
+    "year": 2018,
+    "session": "principale",
+    "exerciseNumber": 1,
+    "unitIds": [
+      "suites-numeriques"
+    ],
+    "cropCount": 2,
+    "correctionCount": 1
+  },
+  {
+    "id": "math-2018-principale-ex02",
+    "year": 2018,
+    "session": "principale",
+    "exerciseNumber": 2,
+    "unitIds": [
+      "geometrie-dans-lespace"
+    ],
+    "cropCount": 3,
+    "correctionCount": 2
+  },
+  {
+    "id": "math-2018-principale-ex03",
+    "year": 2018,
+    "session": "principale",
+    "exerciseNumber": 3,
+    "unitIds": [
+      "nombres-complexes"
+    ],
+    "cropCount": 1,
+    "correctionCount": 1
+  },
+  {
+    "id": "math-2018-principale-ex04",
+    "year": 2018,
+    "session": "principale",
+    "exerciseNumber": 4,
+    "unitIds": [
+      "fonctions-logarithmiques"
+    ],
+    "cropCount": 1,
+    "correctionCount": 2
+  },
+  {
+    "id": "math-2018-principale-ex05",
+    "year": 2018,
+    "session": "principale",
+    "exerciseNumber": 5,
+    "unitIds": [
+      "arithmetique-z"
+    ],
+    "cropCount": 1,
+    "correctionCount": 1
+  },
+  {
+    "id": "math-2018-principale-ex06",
+    "year": 2018,
+    "session": "principale",
+    "exerciseNumber": 6,
+    "unitIds": [
+      "probabilites"
+    ],
+    "cropCount": 1,
+    "correctionCount": 1
+  },
+  {
+    "id": "math-2018-principale-ex07",
+    "year": 2018,
+    "session": "principale",
+    "exerciseNumber": 7,
+    "unitIds": [
+      "nombres-complexes"
+    ],
+    "cropCount": 2,
+    "correctionCount": 2
+  },
+  {
+    "id": "math-2018-principale-ex08",
+    "year": 2018,
+    "session": "principale",
+    "exerciseNumber": 8,
+    "unitIds": [
+      "fonctions-exponentielles"
+    ],
+    "cropCount": 2,
+    "correctionCount": 2
+  },
+  {
+    "id": "math-2019-principale-ex01",
+    "year": 2019,
+    "session": "principale",
+    "exerciseNumber": 1,
+    "unitIds": [
+      "arithmetique-z"
+    ],
+    "cropCount": 1,
+    "correctionCount": 1
+  },
+  {
+    "id": "math-2019-principale-ex02",
+    "year": 2019,
+    "session": "principale",
+    "exerciseNumber": 2,
+    "unitIds": [
+      "geometrie-dans-lespace"
+    ],
+    "cropCount": 2,
+    "correctionCount": 2
+  },
+  {
+    "id": "math-2019-principale-ex03",
+    "year": 2019,
+    "session": "principale",
+    "exerciseNumber": 3,
+    "unitIds": [
+      "nombres-complexes"
+    ],
+    "cropCount": 1,
+    "correctionCount": 2
+  },
+  {
+    "id": "math-2019-principale-ex04",
+    "year": 2019,
+    "session": "principale",
+    "exerciseNumber": 4,
+    "unitIds": [
+      "fonctions-logarithmiques",
+      "primitives-et-integrales"
+    ],
+    "cropCount": 4,
+    "correctionCount": 6
+  },
+  {
+    "id": "math-2019-principale-ex05",
+    "year": 2019,
+    "session": "principale",
+    "exerciseNumber": 5,
+    "unitIds": [
+      "probabilites"
+    ],
+    "cropCount": 1,
+    "correctionCount": 1
+  },
+  {
+    "id": "math-2019-principale-ex06",
+    "year": 2019,
+    "session": "principale",
+    "exerciseNumber": 6,
+    "unitIds": [
+      "suites-numeriques",
+      "arithmetique-z"
+    ],
+    "cropCount": 1,
+    "correctionCount": 1
+  },
+  {
+    "id": "math-2019-principale-ex07",
+    "year": 2019,
+    "session": "principale",
+    "exerciseNumber": 7,
+    "unitIds": [
+      "nombres-complexes"
+    ],
+    "cropCount": 2,
+    "correctionCount": 1
+  },
+  {
+    "id": "math-2019-principale-ex08",
+    "year": 2019,
+    "session": "principale",
+    "exerciseNumber": 8,
+    "unitIds": [
+      "fonctions-exponentielles"
+    ],
+    "cropCount": 1,
+    "correctionCount": 2
+  },
+  {
+    "id": "math-2020-principale-ex01",
+    "year": 2020,
+    "session": "principale",
+    "exerciseNumber": 1,
+    "unitIds": [
+      "suites-numeriques",
+      "arithmetique-z"
+    ],
+    "cropCount": 1,
+    "correctionCount": 2
+  },
+  {
+    "id": "math-2020-principale-ex02",
+    "year": 2020,
+    "session": "principale",
+    "exerciseNumber": 2,
+    "unitIds": [
+      "probabilites"
+    ],
+    "cropCount": 1,
+    "correctionCount": 1
+  },
+  {
+    "id": "math-2020-principale-ex03",
+    "year": 2020,
+    "session": "principale",
+    "exerciseNumber": 3,
+    "unitIds": [
+      "arithmetique-z"
+    ],
+    "cropCount": 1,
+    "correctionCount": 2
+  },
+  {
+    "id": "math-2020-principale-ex04",
+    "year": 2020,
+    "session": "principale",
+    "exerciseNumber": 4,
+    "unitIds": [
+      "fonctions-exponentielles"
+    ],
+    "cropCount": 1,
+    "correctionCount": 2
+  },
+  {
+    "id": "math-2020-principale-ex05",
+    "year": 2020,
+    "session": "principale",
+    "exerciseNumber": 5,
+    "unitIds": [
+      "arithmetique-z"
+    ],
+    "cropCount": 1,
+    "correctionCount": 1
+  },
+  {
+    "id": "math-2020-principale-ex06",
+    "year": 2020,
+    "session": "principale",
+    "exerciseNumber": 6,
+    "unitIds": [
+      "probabilites"
+    ],
+    "cropCount": 1,
+    "correctionCount": 2
+  },
+  {
+    "id": "math-2020-principale-ex07",
+    "year": 2020,
+    "session": "principale",
+    "exerciseNumber": 7,
+    "unitIds": [
+      "suites-numeriques"
+    ],
+    "cropCount": 2,
+    "correctionCount": 1
+  },
+  {
+    "id": "math-2020-principale-ex08",
+    "year": 2020,
+    "session": "principale",
+    "exerciseNumber": 8,
+    "unitIds": [
+      "fonctions-logarithmiques",
+      "arithmetique-z"
+    ],
+    "cropCount": 1,
+    "correctionCount": 2
+  },
+  {
+    "id": "math-2021-principale-ex01",
+    "year": 2021,
+    "session": "principale",
+    "exerciseNumber": 1,
+    "unitIds": [
+      "suites-numeriques"
+    ],
+    "cropCount": 2,
+    "correctionCount": 1
+  },
+  {
+    "id": "math-2021-principale-ex02",
+    "year": 2021,
+    "session": "principale",
+    "exerciseNumber": 2,
+    "unitIds": [
+      "probabilites"
+    ],
+    "cropCount": 3,
+    "correctionCount": 1
+  },
+  {
+    "id": "math-2021-principale-ex03",
+    "year": 2021,
+    "session": "principale",
+    "exerciseNumber": 3,
+    "unitIds": [
+      "arithmetique-z"
+    ],
+    "cropCount": 2,
+    "correctionCount": 1
+  },
+  {
+    "id": "math-2021-principale-ex04",
+    "year": 2021,
+    "session": "principale",
+    "exerciseNumber": 4,
+    "unitIds": [
+      "fonctions-exponentielles"
+    ],
+    "cropCount": 3,
+    "correctionCount": 2
+  },
+  {
+    "id": "math-2021-principale-ex05",
+    "year": 2021,
+    "session": "principale",
+    "exerciseNumber": 5,
+    "unitIds": [
+      "suites-numeriques"
+    ],
+    "cropCount": 2,
+    "correctionCount": 1
+  },
+  {
+    "id": "math-2021-principale-ex06",
+    "year": 2021,
+    "session": "principale",
+    "exerciseNumber": 6,
+    "unitIds": [
+      "probabilites"
+    ],
+    "cropCount": 2,
+    "correctionCount": 1
+  },
+  {
+    "id": "math-2021-principale-ex07",
+    "year": 2021,
+    "session": "principale",
+    "exerciseNumber": 7,
+    "unitIds": [
+      "arithmetique-z"
+    ],
+    "cropCount": 3,
+    "correctionCount": 1
+  },
+  {
+    "id": "math-2021-principale-ex08",
+    "year": 2021,
+    "session": "principale",
+    "exerciseNumber": 8,
+    "unitIds": [
+      "fonctions-logarithmiques"
+    ],
+    "cropCount": 4,
+    "correctionCount": 2
+  },
+  {
+    "id": "math-2022-principale-ex01",
+    "year": 2022,
+    "session": "principale",
+    "exerciseNumber": 1,
+    "unitIds": [
+      "arithmetique-z"
+    ],
+    "cropCount": 1,
+    "correctionCount": 1
+  },
+  {
+    "id": "math-2022-principale-ex02",
+    "year": 2022,
+    "session": "principale",
+    "exerciseNumber": 2,
+    "unitIds": [
+      "suites-numeriques"
+    ],
+    "cropCount": 1,
+    "correctionCount": 1
+  },
+  {
+    "id": "math-2022-principale-ex03",
+    "year": 2022,
+    "session": "principale",
+    "exerciseNumber": 3,
+    "unitIds": [
+      "suites-numeriques"
+    ],
+    "cropCount": 2,
+    "correctionCount": 1
+  },
+  {
+    "id": "math-2022-principale-ex04",
+    "year": 2022,
+    "session": "principale",
+    "exerciseNumber": 4,
+    "unitIds": [
+      "fonctions-exponentielles"
+    ],
+    "cropCount": 1,
+    "correctionCount": 2
+  },
+  {
+    "id": "math-2022-principale-ex05",
+    "year": 2022,
+    "session": "principale",
+    "exerciseNumber": 5,
+    "unitIds": [
+      "arithmetique-z"
+    ],
+    "cropCount": 1,
+    "correctionCount": 1
+  },
+  {
+    "id": "math-2022-principale-ex06",
+    "year": 2022,
+    "session": "principale",
+    "exerciseNumber": 6,
+    "unitIds": [
+      "fonctions-logarithmiques"
+    ],
+    "cropCount": 1,
+    "correctionCount": 2
+  },
+  {
+    "id": "math-2022-principale-ex07",
+    "year": 2022,
+    "session": "principale",
+    "exerciseNumber": 7,
+    "unitIds": [
+      "suites-numeriques"
+    ],
+    "cropCount": 2,
+    "correctionCount": 1
+  },
+  {
+    "id": "math-2022-principale-ex08",
+    "year": 2022,
+    "session": "principale",
+    "exerciseNumber": 8,
+    "unitIds": [
+      "fonctions-logarithmiques"
+    ],
+    "cropCount": 1,
+    "correctionCount": 2
+  },
+  {
+    "id": "math-2023-principale-ex01",
+    "year": 2023,
+    "session": "principale",
+    "exerciseNumber": 1,
+    "unitIds": [
+      "probabilites",
+      "suites-numeriques"
+    ],
+    "cropCount": 2,
+    "correctionCount": 1
+  },
+  {
+    "id": "math-2023-principale-ex02",
+    "year": 2023,
+    "session": "principale",
+    "exerciseNumber": 2,
+    "unitIds": [
+      "suites-numeriques"
+    ],
+    "cropCount": 5,
+    "correctionCount": 2
+  },
+  {
+    "id": "math-2023-principale-ex03",
+    "year": 2023,
+    "session": "principale",
+    "exerciseNumber": 3,
+    "unitIds": [
+      "arithmetique-z"
+    ],
+    "cropCount": 3,
+    "correctionCount": 2
+  },
+  {
+    "id": "math-2023-principale-ex04",
+    "year": 2023,
+    "session": "principale",
+    "exerciseNumber": 4,
+    "unitIds": [
+      "fonctions-exponentielles",
+      "primitives-et-integrales"
+    ],
+    "cropCount": 3,
+    "correctionCount": 3
+  },
+  {
+    "id": "math-2023-principale-ex05",
+    "year": 2023,
+    "session": "principale",
+    "exerciseNumber": 5,
+    "unitIds": [
+      "probabilites"
+    ],
+    "cropCount": 1,
+    "correctionCount": 1
+  },
+  {
+    "id": "math-2023-principale-ex06",
+    "year": 2023,
+    "session": "principale",
+    "exerciseNumber": 6,
+    "unitIds": [
+      "nombres-complexes"
+    ],
+    "cropCount": 1,
+    "correctionCount": 2
+  },
+  {
+    "id": "math-2023-principale-ex07",
+    "year": 2023,
+    "session": "principale",
+    "exerciseNumber": 7,
+    "unitIds": [
+      "arithmetique-z"
+    ],
+    "cropCount": 2,
+    "correctionCount": 1
+  },
+  {
+    "id": "math-2023-principale-ex08",
+    "year": 2023,
+    "session": "principale",
+    "exerciseNumber": 8,
+    "unitIds": [
+      "fonctions-logarithmiques"
+    ],
+    "cropCount": 1,
+    "correctionCount": 2
+  },
+  {
+    "id": "math-2024-principale-ex01",
+    "year": 2024,
+    "session": "principale",
+    "exerciseNumber": 1,
+    "unitIds": [
+      "probabilites",
+      "nombres-complexes"
+    ],
+    "cropCount": 1,
+    "correctionCount": 1
+  },
+  {
+    "id": "math-2024-principale-ex02",
+    "year": 2024,
+    "session": "principale",
+    "exerciseNumber": 2,
+    "unitIds": [
+      "nombres-complexes"
+    ],
+    "cropCount": 1,
+    "correctionCount": 1
+  },
+  {
+    "id": "math-2024-principale-ex03",
+    "year": 2024,
+    "session": "principale",
+    "exerciseNumber": 3,
+    "unitIds": [
+      "arithmetique-z"
+    ],
+    "cropCount": 1,
+    "correctionCount": 1
+  },
+  {
+    "id": "math-2024-principale-ex04",
+    "year": 2024,
+    "session": "principale",
+    "exerciseNumber": 4,
+    "unitIds": [
+      "fonctions-exponentielles"
+    ],
+    "cropCount": 2,
+    "correctionCount": 2
+  },
+  {
+    "id": "math-2024-principale-ex05",
+    "year": 2024,
+    "session": "principale",
+    "exerciseNumber": 5,
+    "unitIds": [
+      "probabilites"
+    ],
+    "cropCount": 1,
+    "correctionCount": 1
+  },
+  {
+    "id": "math-2024-principale-ex06",
+    "year": 2024,
+    "session": "principale",
+    "exerciseNumber": 6,
+    "unitIds": [
+      "nombres-complexes"
+    ],
+    "cropCount": 1,
+    "correctionCount": 1
+  },
+  {
+    "id": "math-2024-principale-ex07",
+    "year": 2024,
+    "session": "principale",
+    "exerciseNumber": 7,
+    "unitIds": [
+      "arithmetique-z"
+    ],
+    "cropCount": 1,
+    "correctionCount": 1
+  },
+  {
+    "id": "math-2024-principale-ex08",
+    "year": 2024,
+    "session": "principale",
+    "exerciseNumber": 8,
+    "unitIds": [
+      "fonctions-logarithmiques"
+    ],
+    "cropCount": 2,
+    "correctionCount": 2
+  },
+  {
+    "id": "math-2025-principale-ex01",
+    "year": 2025,
+    "session": "principale",
+    "exerciseNumber": 1,
+    "unitIds": [
+      "probabilites"
+    ],
+    "cropCount": 1,
+    "correctionCount": 0
+  },
+  {
+    "id": "math-2025-principale-ex02",
+    "year": 2025,
+    "session": "principale",
+    "exerciseNumber": 2,
+    "unitIds": [
+      "nombres-complexes"
+    ],
+    "cropCount": 1,
+    "correctionCount": 0
+  },
+  {
+    "id": "math-2025-principale-ex03",
+    "year": 2025,
+    "session": "principale",
+    "exerciseNumber": 3,
+    "unitIds": [
+      "probabilites"
+    ],
+    "cropCount": 1,
+    "correctionCount": 0
+  },
+  {
+    "id": "math-2025-principale-ex04",
+    "year": 2025,
+    "session": "principale",
+    "exerciseNumber": 4,
+    "unitIds": [
+      "fonctions-exponentielles"
+    ],
+    "cropCount": 1,
+    "correctionCount": 0
+  },
+  {
+    "id": "math-2025-principale-ex05",
+    "year": 2025,
+    "session": "principale",
+    "exerciseNumber": 5,
+    "unitIds": [
+      "suites-numeriques"
+    ],
+    "cropCount": 1,
+    "correctionCount": 0
+  },
+  {
+    "id": "math-2025-principale-ex06",
+    "year": 2025,
+    "session": "principale",
+    "exerciseNumber": 6,
+    "unitIds": [
+      "nombres-complexes"
+    ],
+    "cropCount": 1,
+    "correctionCount": 0
+  },
+  {
+    "id": "math-2025-principale-ex07",
+    "year": 2025,
+    "session": "principale",
+    "exerciseNumber": 7,
+    "unitIds": [
+      "arithmetique-z"
+    ],
+    "cropCount": 2,
+    "correctionCount": 0
+  },
+  {
+    "id": "math-2025-principale-ex08",
+    "year": 2025,
+    "session": "principale",
+    "exerciseNumber": 8,
+    "unitIds": [
+      "fonctions-logarithmiques",
+      "primitives-et-integrales"
+    ],
+    "cropCount": 2,
+    "correctionCount": 0
+  },
+  {
+    "id": "math-2026-principale-ex01",
+    "year": 2026,
+    "session": "principale",
+    "exerciseNumber": 1,
+    "unitIds": [
+      "probabilites"
+    ],
+    "cropCount": 2,
+    "correctionCount": 1
+  },
+  {
+    "id": "math-2026-principale-ex02",
+    "year": 2026,
+    "session": "principale",
+    "exerciseNumber": 2,
+    "unitIds": [
+      "nombres-complexes"
+    ],
+    "cropCount": 2,
+    "correctionCount": 1
+  },
+  {
+    "id": "math-2026-principale-ex03",
+    "year": 2026,
+    "session": "principale",
+    "exerciseNumber": 3,
+    "unitIds": [
+      "arithmetique-z"
+    ],
+    "cropCount": 1,
+    "correctionCount": 1
+  },
+  {
+    "id": "math-2026-principale-ex04",
+    "year": 2026,
+    "session": "principale",
+    "exerciseNumber": 4,
+    "unitIds": [
+      "fonctions-logarithmiques",
+      "primitives-et-integrales"
+    ],
+    "cropCount": 4,
+    "correctionCount": 3
+  },
+  {
+    "id": "math-2026-principale-ex05",
+    "year": 2026,
+    "session": "principale",
+    "exerciseNumber": 5,
+    "unitIds": [
+      "arithmetique-z"
+    ],
+    "cropCount": 1,
+    "correctionCount": 1
+  },
+  {
+    "id": "math-2026-principale-ex06",
+    "year": 2026,
+    "session": "principale",
+    "exerciseNumber": 6,
+    "unitIds": [
+      "probabilites"
+    ],
+    "cropCount": 1,
+    "correctionCount": 1
+  },
+  {
+    "id": "math-2026-principale-ex07",
+    "year": 2026,
+    "session": "principale",
+    "exerciseNumber": 7,
+    "unitIds": [
+      "nombres-complexes"
+    ],
+    "cropCount": 2,
+    "correctionCount": 1
+  },
+  {
+    "id": "math-2026-principale-ex08",
+    "year": 2026,
+    "session": "principale",
+    "exerciseNumber": 8,
+    "unitIds": [
+      "fonctions-exponentielles",
+      "primitives-et-integrales"
+    ],
+    "cropCount": 2,
+    "correctionCount": 3
+  }
+]

@@ -1,0 +1,727 @@
+[
+  {
+    "id": "math-2017-exeptionnel-ex01",
+    "subject": "math",
+    "stream": "M",
+    "year": 2017,
+    "session": "exeptionnel",
+    "exerciseNumber": 1,
+    "unitIds": [
+      "arithmetique-z"
+    ],
+    "pdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2017-exeptionnel.pdf",
+    "pdfFile": "bac-m-math-2017-exeptionnel.pdf",
+    "correctionPdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2017-exeptionnel.pdf",
+    "crops": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2017-exeptionnel-ex01-p1.webp",
+        "file": "math-2017-exeptionnel-ex01-p1.webp",
+        "page": 1,
+        "width": 2228,
+        "height": 981
+      }
+    ],
+    "corrections": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2017-exeptionnel-ex01-corr-p1.webp",
+        "file": "math-2017-exeptionnel-ex01-corr-p1.webp",
+        "page": 6,
+        "width": 2193,
+        "height": 1510
+      }
+    ],
+    "cleanPdfFile": "math-2017-exeptionnel-ex01.pdf",
+    "cleanPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2017-exeptionnel-ex01.pdf",
+    "cleanCorrectionPdfFile": "math-2017-exeptionnel-ex01-corr.pdf",
+    "cleanCorrectionPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2017-exeptionnel-ex01-corr.pdf"
+  },
+  {
+    "id": "math-2017-exeptionnel-ex02",
+    "subject": "math",
+    "stream": "M",
+    "year": 2017,
+    "session": "exeptionnel",
+    "exerciseNumber": 2,
+    "unitIds": [
+      "geometrie-dans-lespace"
+    ],
+    "pdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2017-exeptionnel.pdf",
+    "pdfFile": "bac-m-math-2017-exeptionnel.pdf",
+    "correctionPdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2017-exeptionnel.pdf",
+    "crops": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2017-exeptionnel-ex02-p1.webp",
+        "file": "math-2017-exeptionnel-ex02-p1.webp",
+        "page": 1,
+        "width": 2183,
+        "height": 1176
+      },
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2017-exeptionnel-ex02-p2.webp",
+        "file": "math-2017-exeptionnel-ex02-p2.webp",
+        "page": 2,
+        "width": 1964,
+        "height": 334
+      }
+    ],
+    "corrections": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2017-exeptionnel-ex02-corr-p1.webp",
+        "file": "math-2017-exeptionnel-ex02-corr-p1.webp",
+        "page": 6,
+        "width": 2198,
+        "height": 1107
+      },
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2017-exeptionnel-ex02-corr-p2.webp",
+        "file": "math-2017-exeptionnel-ex02-corr-p2.webp",
+        "page": 7,
+        "width": 2203,
+        "height": 1590
+      }
+    ],
+    "cleanPdfFile": "math-2017-exeptionnel-ex02.pdf",
+    "cleanPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2017-exeptionnel-ex02.pdf",
+    "cleanCorrectionPdfFile": "math-2017-exeptionnel-ex02-corr.pdf",
+    "cleanCorrectionPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2017-exeptionnel-ex02-corr.pdf"
+  },
+  {
+    "id": "math-2017-exeptionnel-ex03",
+    "subject": "math",
+    "stream": "M",
+    "year": 2017,
+    "session": "exeptionnel",
+    "exerciseNumber": 3,
+    "unitIds": [
+      "nombres-complexes"
+    ],
+    "pdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2017-exeptionnel.pdf",
+    "pdfFile": "bac-m-math-2017-exeptionnel.pdf",
+    "correctionPdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2017-exeptionnel.pdf",
+    "crops": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2017-exeptionnel-ex03-p1.webp",
+        "file": "math-2017-exeptionnel-ex03-p1.webp",
+        "page": 2,
+        "width": 2142,
+        "height": 1530
+      }
+    ],
+    "corrections": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2017-exeptionnel-ex03-corr-p1.webp",
+        "file": "math-2017-exeptionnel-ex03-corr-p1.webp",
+        "page": 7,
+        "width": 2193,
+        "height": 1067
+      },
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2017-exeptionnel-ex03-corr-p2.webp",
+        "file": "math-2017-exeptionnel-ex03-corr-p2.webp",
+        "page": 8,
+        "width": 2193,
+        "height": 1087
+      }
+    ],
+    "cleanPdfFile": "math-2017-exeptionnel-ex03.pdf",
+    "cleanPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2017-exeptionnel-ex03.pdf",
+    "cleanCorrectionPdfFile": "math-2017-exeptionnel-ex03-corr.pdf",
+    "cleanCorrectionPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2017-exeptionnel-ex03-corr.pdf"
+  },
+  {
+    "id": "math-2017-exeptionnel-ex04",
+    "subject": "math",
+    "stream": "M",
+    "year": 2017,
+    "session": "exeptionnel",
+    "exerciseNumber": 4,
+    "unitIds": [
+      "fonctions-logarithmiques"
+    ],
+    "pdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2017-exeptionnel.pdf",
+    "pdfFile": "bac-m-math-2017-exeptionnel.pdf",
+    "correctionPdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2017-exeptionnel.pdf",
+    "crops": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2017-exeptionnel-ex04-p1.webp",
+        "file": "math-2017-exeptionnel-ex04-p1.webp",
+        "page": 2,
+        "width": 2148,
+        "height": 1161
+      },
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2017-exeptionnel-ex04-p2.webp",
+        "file": "math-2017-exeptionnel-ex04-p2.webp",
+        "page": 3,
+        "width": 2272,
+        "height": 1575
+      }
+    ],
+    "corrections": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2017-exeptionnel-ex04-corr-p1.webp",
+        "file": "math-2017-exeptionnel-ex04-corr-p1.webp",
+        "page": 8,
+        "width": 2208,
+        "height": 1521
+      },
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2017-exeptionnel-ex04-corr-p2.webp",
+        "file": "math-2017-exeptionnel-ex04-corr-p2.webp",
+        "page": 9,
+        "width": 2198,
+        "height": 2657
+      },
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2017-exeptionnel-ex04-corr-p3.webp",
+        "file": "math-2017-exeptionnel-ex04-corr-p3.webp",
+        "page": 10,
+        "width": 2183,
+        "height": 763
+      }
+    ],
+    "cleanPdfFile": "math-2017-exeptionnel-ex04.pdf",
+    "cleanPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2017-exeptionnel-ex04.pdf",
+    "cleanCorrectionPdfFile": "math-2017-exeptionnel-ex04-corr.pdf",
+    "cleanCorrectionPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2017-exeptionnel-ex04-corr.pdf"
+  },
+  {
+    "id": "math-2017-exeptionnel-ex05",
+    "subject": "math",
+    "stream": "M",
+    "year": 2017,
+    "session": "exeptionnel",
+    "exerciseNumber": 5,
+    "unitIds": [
+      "geometrie-dans-lespace"
+    ],
+    "pdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2017-exeptionnel.pdf",
+    "pdfFile": "bac-m-math-2017-exeptionnel.pdf",
+    "correctionPdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2017-exeptionnel.pdf",
+    "crops": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2017-exeptionnel-ex05-p1.webp",
+        "file": "math-2017-exeptionnel-ex05-p1.webp",
+        "page": 4,
+        "width": 2252,
+        "height": 1171
+      }
+    ],
+    "corrections": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2017-exeptionnel-ex05-corr-p1.webp",
+        "file": "math-2017-exeptionnel-ex05-corr-p1.webp",
+        "page": 11,
+        "width": 2203,
+        "height": 1770
+      }
+    ],
+    "cleanPdfFile": "math-2017-exeptionnel-ex05.pdf",
+    "cleanPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2017-exeptionnel-ex05.pdf",
+    "cleanCorrectionPdfFile": "math-2017-exeptionnel-ex05-corr.pdf",
+    "cleanCorrectionPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2017-exeptionnel-ex05-corr.pdf"
+  },
+  {
+    "id": "math-2017-exeptionnel-ex06",
+    "subject": "math",
+    "stream": "M",
+    "year": 2017,
+    "session": "exeptionnel",
+    "exerciseNumber": 6,
+    "unitIds": [
+      "nombres-complexes",
+      "suites-numeriques"
+    ],
+    "pdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2017-exeptionnel.pdf",
+    "pdfFile": "bac-m-math-2017-exeptionnel.pdf",
+    "correctionPdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2017-exeptionnel.pdf",
+    "crops": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2017-exeptionnel-ex06-p1.webp",
+        "file": "math-2017-exeptionnel-ex06-p1.webp",
+        "page": 4,
+        "width": 2182,
+        "height": 1544
+      }
+    ],
+    "corrections": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2017-exeptionnel-ex06-corr-p1.webp",
+        "file": "math-2017-exeptionnel-ex06-corr-p1.webp",
+        "page": 11,
+        "width": 2203,
+        "height": 633
+      },
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2017-exeptionnel-ex06-corr-p2.webp",
+        "file": "math-2017-exeptionnel-ex06-corr-p2.webp",
+        "page": 12,
+        "width": 2193,
+        "height": 1750
+      }
+    ],
+    "cleanPdfFile": "math-2017-exeptionnel-ex06.pdf",
+    "cleanPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2017-exeptionnel-ex06.pdf",
+    "cleanCorrectionPdfFile": "math-2017-exeptionnel-ex06-corr.pdf",
+    "cleanCorrectionPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2017-exeptionnel-ex06-corr.pdf"
+  },
+  {
+    "id": "math-2017-exeptionnel-ex07",
+    "subject": "math",
+    "stream": "M",
+    "year": 2017,
+    "session": "exeptionnel",
+    "exerciseNumber": 7,
+    "unitIds": [
+      "suites-numeriques"
+    ],
+    "pdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2017-exeptionnel.pdf",
+    "pdfFile": "bac-m-math-2017-exeptionnel.pdf",
+    "correctionPdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2017-exeptionnel.pdf",
+    "crops": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2017-exeptionnel-ex07-p1.webp",
+        "file": "math-2017-exeptionnel-ex07-p1.webp",
+        "page": 5,
+        "width": 2222,
+        "height": 1236
+      }
+    ],
+    "corrections": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2017-exeptionnel-ex07-corr-p1.webp",
+        "file": "math-2017-exeptionnel-ex07-corr-p1.webp",
+        "page": 12,
+        "width": 2183,
+        "height": 892
+      },
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2017-exeptionnel-ex07-corr-p2.webp",
+        "file": "math-2017-exeptionnel-ex07-corr-p2.webp",
+        "page": 13,
+        "width": 2188,
+        "height": 379
+      }
+    ],
+    "cleanPdfFile": "math-2017-exeptionnel-ex07.pdf",
+    "cleanPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2017-exeptionnel-ex07.pdf",
+    "cleanCorrectionPdfFile": "math-2017-exeptionnel-ex07-corr.pdf",
+    "cleanCorrectionPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2017-exeptionnel-ex07-corr.pdf"
+  },
+  {
+    "id": "math-2017-exeptionnel-ex08",
+    "subject": "math",
+    "stream": "M",
+    "year": 2017,
+    "session": "exeptionnel",
+    "exerciseNumber": 8,
+    "unitIds": [
+      "fonctions-exponentielles"
+    ],
+    "pdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2017-exeptionnel.pdf",
+    "pdfFile": "bac-m-math-2017-exeptionnel.pdf",
+    "correctionPdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2017-exeptionnel.pdf",
+    "crops": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2017-exeptionnel-ex08-p1.webp",
+        "file": "math-2017-exeptionnel-ex08-p1.webp",
+        "page": 5,
+        "width": 2192,
+        "height": 1670
+      }
+    ],
+    "corrections": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2017-exeptionnel-ex08-corr-p2.webp",
+        "file": "math-2017-exeptionnel-ex08-corr-p2.webp",
+        "page": 13,
+        "width": 2193,
+        "height": 2378
+      },
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2017-exeptionnel-ex08-corr-p3.webp",
+        "file": "math-2017-exeptionnel-ex08-corr-p3.webp",
+        "page": 14,
+        "width": 2183,
+        "height": 1879
+      }
+    ],
+    "cleanPdfFile": "math-2017-exeptionnel-ex08.pdf",
+    "cleanPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2017-exeptionnel-ex08.pdf",
+    "cleanCorrectionPdfFile": "math-2017-exeptionnel-ex08-corr.pdf",
+    "cleanCorrectionPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2017-exeptionnel-ex08-corr.pdf"
+  },
+  {
+    "id": "math-2017-principale-ex01",
+    "subject": "math",
+    "stream": "M",
+    "year": 2017,
+    "session": "principale",
+    "exerciseNumber": 1,
+    "unitIds": [
+      "geometrie-dans-lespace"
+    ],
+    "pdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2017-principale.pdf",
+    "pdfFile": "bac-m-math-2017-principale.pdf",
+    "correctionPdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2017-principale.pdf",
+    "crops": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2017-principale-ex01-p1.webp",
+        "file": "math-2017-principale-ex01-p1.webp",
+        "page": 1,
+        "width": 2122,
+        "height": 1061
+      }
+    ],
+    "corrections": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2017-principale-ex01-corr-p1.webp",
+        "file": "math-2017-principale-ex01-corr-p1.webp",
+        "page": 5,
+        "width": 2138,
+        "height": 1589
+      }
+    ],
+    "cleanPdfFile": "math-2017-principale-ex01.pdf",
+    "cleanPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2017-principale-ex01.pdf",
+    "cleanCorrectionPdfFile": "math-2017-principale-ex01-corr.pdf",
+    "cleanCorrectionPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2017-principale-ex01-corr.pdf"
+  },
+  {
+    "id": "math-2017-principale-ex02",
+    "subject": "math",
+    "stream": "M",
+    "year": 2017,
+    "session": "principale",
+    "exerciseNumber": 2,
+    "unitIds": [
+      "arithmetique-z"
+    ],
+    "pdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2017-principale.pdf",
+    "pdfFile": "bac-m-math-2017-principale.pdf",
+    "correctionPdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2017-principale.pdf",
+    "crops": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2017-principale-ex02-p1.webp",
+        "file": "math-2017-principale-ex02-p1.webp",
+        "page": 1,
+        "width": 2237,
+        "height": 917
+      }
+    ],
+    "corrections": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2017-principale-ex02-corr-p1.webp",
+        "file": "math-2017-principale-ex02-corr-p1.webp",
+        "page": 5,
+        "width": 2123,
+        "height": 1032
+      },
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2017-principale-ex02-corr-p2.webp",
+        "file": "math-2017-principale-ex02-corr-p2.webp",
+        "page": 6,
+        "width": 2138,
+        "height": 1196
+      }
+    ],
+    "cleanPdfFile": "math-2017-principale-ex02.pdf",
+    "cleanPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2017-principale-ex02.pdf",
+    "cleanCorrectionPdfFile": "math-2017-principale-ex02-corr.pdf",
+    "cleanCorrectionPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2017-principale-ex02-corr.pdf"
+  },
+  {
+    "id": "math-2017-principale-ex03",
+    "subject": "math",
+    "stream": "M",
+    "year": 2017,
+    "session": "principale",
+    "exerciseNumber": 3,
+    "unitIds": [
+      "nombres-complexes"
+    ],
+    "pdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2017-principale.pdf",
+    "pdfFile": "bac-m-math-2017-principale.pdf",
+    "correctionPdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2017-principale.pdf",
+    "crops": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2017-principale-ex03-p1.webp",
+        "file": "math-2017-principale-ex03-p1.webp",
+        "page": 2,
+        "width": 2212,
+        "height": 1226
+      }
+    ],
+    "corrections": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2017-principale-ex03-corr-p1.webp",
+        "file": "math-2017-principale-ex03-corr-p1.webp",
+        "page": 6,
+        "width": 2138,
+        "height": 1560
+      },
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2017-principale-ex03-corr-p2.webp",
+        "file": "math-2017-principale-ex03-corr-p2.webp",
+        "page": 7,
+        "width": 2128,
+        "height": 1096
+      }
+    ],
+    "cleanPdfFile": "math-2017-principale-ex03.pdf",
+    "cleanPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2017-principale-ex03.pdf",
+    "cleanCorrectionPdfFile": "math-2017-principale-ex03-corr.pdf",
+    "cleanCorrectionPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2017-principale-ex03-corr.pdf"
+  },
+  {
+    "id": "math-2017-principale-ex04",
+    "subject": "math",
+    "stream": "M",
+    "year": 2017,
+    "session": "principale",
+    "exerciseNumber": 4,
+    "unitIds": [
+      "fonctions-exponentielles"
+    ],
+    "pdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2017-principale.pdf",
+    "pdfFile": "bac-m-math-2017-principale.pdf",
+    "correctionPdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2017-principale.pdf",
+    "crops": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2017-principale-ex04-p1.webp",
+        "file": "math-2017-principale-ex04-p1.webp",
+        "page": 2,
+        "width": 2182,
+        "height": 1704
+      }
+    ],
+    "corrections": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2017-principale-ex04-corr-p1.webp",
+        "file": "math-2017-principale-ex04-corr-p1.webp",
+        "page": 7,
+        "width": 2138,
+        "height": 1689
+      },
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2017-principale-ex04-corr-p2.webp",
+        "file": "math-2017-principale-ex04-corr-p2.webp",
+        "page": 8,
+        "width": 2128,
+        "height": 2780
+      },
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2017-principale-ex04-corr-p3.webp",
+        "file": "math-2017-principale-ex04-corr-p3.webp",
+        "page": 9,
+        "width": 2138,
+        "height": 2706
+      }
+    ],
+    "cleanPdfFile": "math-2017-principale-ex04.pdf",
+    "cleanPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2017-principale-ex04.pdf",
+    "cleanCorrectionPdfFile": "math-2017-principale-ex04-corr.pdf",
+    "cleanCorrectionPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2017-principale-ex04-corr.pdf"
+  },
+  {
+    "id": "math-2017-principale-ex05",
+    "subject": "math",
+    "stream": "M",
+    "year": 2017,
+    "session": "principale",
+    "exerciseNumber": 5,
+    "unitIds": [
+      "suites-numeriques"
+    ],
+    "pdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2017-principale.pdf",
+    "pdfFile": "bac-m-math-2017-principale.pdf",
+    "correctionPdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2017-principale.pdf",
+    "crops": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2017-principale-ex05-p1.webp",
+        "file": "math-2017-principale-ex05-p1.webp",
+        "page": 3,
+        "width": 2123,
+        "height": 912
+      }
+    ],
+    "corrections": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2017-principale-ex05-corr-p1.webp",
+        "file": "math-2017-principale-ex05-corr-p1.webp",
+        "page": 10,
+        "width": 2133,
+        "height": 872
+      }
+    ],
+    "cleanPdfFile": "math-2017-principale-ex05.pdf",
+    "cleanPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2017-principale-ex05.pdf",
+    "cleanCorrectionPdfFile": "math-2017-principale-ex05-corr.pdf",
+    "cleanCorrectionPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2017-principale-ex05-corr.pdf"
+  },
+  {
+    "id": "math-2017-principale-ex06",
+    "subject": "math",
+    "stream": "M",
+    "year": 2017,
+    "session": "principale",
+    "exerciseNumber": 6,
+    "unitIds": [
+      "geometrie-dans-lespace"
+    ],
+    "pdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2017-principale.pdf",
+    "pdfFile": "bac-m-math-2017-principale.pdf",
+    "correctionPdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2017-principale.pdf",
+    "crops": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2017-principale-ex06-p1.webp",
+        "file": "math-2017-principale-ex06-p1.webp",
+        "page": 3,
+        "width": 2123,
+        "height": 1315
+      }
+    ],
+    "corrections": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2017-principale-ex06-corr-p1.webp",
+        "file": "math-2017-principale-ex06-corr-p1.webp",
+        "page": 10,
+        "width": 2138,
+        "height": 1913
+      },
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2017-principale-ex06-corr-p2.webp",
+        "file": "math-2017-principale-ex06-corr-p2.webp",
+        "page": 11,
+        "width": 2128,
+        "height": 159
+      }
+    ],
+    "cleanPdfFile": "math-2017-principale-ex06.pdf",
+    "cleanPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2017-principale-ex06.pdf",
+    "cleanCorrectionPdfFile": "math-2017-principale-ex06-corr.pdf",
+    "cleanCorrectionPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2017-principale-ex06-corr.pdf"
+  },
+  {
+    "id": "math-2017-principale-ex07",
+    "subject": "math",
+    "stream": "M",
+    "year": 2017,
+    "session": "principale",
+    "exerciseNumber": 7,
+    "unitIds": [
+      "nombres-complexes"
+    ],
+    "pdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2017-principale.pdf",
+    "pdfFile": "bac-m-math-2017-principale.pdf",
+    "correctionPdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2017-principale.pdf",
+    "crops": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2017-principale-ex07-p1.webp",
+        "file": "math-2017-principale-ex07-p1.webp",
+        "page": 3,
+        "width": 2083,
+        "height": 578
+      },
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2017-principale-ex07-p2.webp",
+        "file": "math-2017-principale-ex07-p2.webp",
+        "page": 4,
+        "width": 2063,
+        "height": 668
+      }
+    ],
+    "corrections": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2017-principale-ex07-corr-p1.webp",
+        "file": "math-2017-principale-ex07-corr-p1.webp",
+        "page": 11,
+        "width": 2138,
+        "height": 2093
+      }
+    ],
+    "cleanPdfFile": "math-2017-principale-ex07.pdf",
+    "cleanPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2017-principale-ex07.pdf",
+    "cleanCorrectionPdfFile": "math-2017-principale-ex07-corr.pdf",
+    "cleanCorrectionPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2017-principale-ex07-corr.pdf"
+  },
+  {
+    "id": "math-2017-principale-ex08",
+    "subject": "math",
+    "stream": "M",
+    "year": 2017,
+    "session": "principale",
+    "exerciseNumber": 8,
+    "unitIds": [
+      "fonctions-logarithmiques",
+      "primitives-et-integrales"
+    ],
+    "pdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2017-principale.pdf",
+    "pdfFile": "bac-m-math-2017-principale.pdf",
+    "correctionPdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2017-principale.pdf",
+    "crops": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2017-principale-ex08-p1.webp",
+        "file": "math-2017-principale-ex08-p1.webp",
+        "page": 4,
+        "width": 2178,
+        "height": 2247
+      },
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2017-principale-ex08-p2.webp",
+        "file": "math-2017-principale-ex08-p2.webp",
+        "page": 4,
+        "width": 2163,
+        "height": 2257
+      }
+    ],
+    "corrections": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2017-principale-ex08-corr-p1.webp",
+        "file": "math-2017-principale-ex08-corr-p1.webp",
+        "page": 11,
+        "width": 2133,
+        "height": 504
+      },
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2017-principale-ex08-corr-p2.webp",
+        "file": "math-2017-principale-ex08-corr-p2.webp",
+        "page": 12,
+        "width": 2138,
+        "height": 2711
+      },
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2017-principale-ex08-corr-p3.webp",
+        "file": "math-2017-principale-ex08-corr-p3.webp",
+        "page": 13,
+        "width": 2148,
+        "height": 1839
+      },
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2017-principale-ex08-corr-p4.webp",
+        "file": "math-2017-principale-ex08-corr-p4.webp",
+        "page": 11,
+        "width": 2133,
+        "height": 513
+      },
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2017-principale-ex08-corr-p5.webp",
+        "file": "math-2017-principale-ex08-corr-p5.webp",
+        "page": 12,
+        "width": 2133,
+        "height": 2716
+      },
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2017-principale-ex08-corr-p6.webp",
+        "file": "math-2017-principale-ex08-corr-p6.webp",
+        "page": 13,
+        "width": 2143,
+        "height": 1839
+      }
+    ],
+    "cleanPdfFile": "math-2017-principale-ex08.pdf",
+    "cleanPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2017-principale-ex08.pdf",
+    "cleanCorrectionPdfFile": "math-2017-principale-ex08-corr.pdf",
+    "cleanCorrectionPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2017-principale-ex08-corr.pdf"
+  }
+]

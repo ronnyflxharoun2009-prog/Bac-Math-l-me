@@ -12,7 +12,9 @@ import {
 } from '@phosphor-icons/react';
 import type { ChapterConfig, Exercise, Language, SubjectConfig } from '../types/exercise';
 import { resolveAssetUrl } from '../utils/exerciseHelpers';
+import { resolveCleanPdfUrl } from '../config/assets';
 import { LatexText } from './MathRenderer';
+import { PdfReader } from './PdfReader';
 import { getCopy } from '../i18n/translations';
 
 interface ExerciseDetailViewProps {
@@ -49,6 +51,18 @@ export const ExerciseDetailView: React.FC<ExerciseDetailViewProps> = ({
   const BackIcon = lang === 'ar' ? ArrowRight : ArrowLeft;
   const PrevIcon = lang === 'ar' ? CaretRight : CaretLeft;
   const NextIcon = lang === 'ar' ? CaretLeft : CaretRight;
+  const isMathPdfMode = !exercise.is_physics && subject.id === 'math';
+  const exercisePdfUrl = isMathPdfMode
+    ? resolveCleanPdfUrl(exercise.clean_pdf_url, exercise.clean_pdf_file ?? `${exercise.id}.pdf`)
+    : null;
+  const correctionPdfUrl =
+    isMathPdfMode && exercise.has_correction
+      ? resolveCleanPdfUrl(
+          exercise.clean_correction_pdf_url,
+          exercise.clean_correction_pdf_file ?? `${exercise.id}-corr.pdf`
+        )
+      : null;
+
   const figurePaths = exercise.figure_images?.filter(Boolean) ?? [];
   const idBadge = copy.idCardBadge(exercise.year, exercise.subject, exercise.exercise_number);
   const hasSolution = Boolean(exercise.solution_latex?.trim());
@@ -199,7 +213,7 @@ export const ExerciseDetailView: React.FC<ExerciseDetailViewProps> = ({
           animate={{ opacity: 1, y: 0 }}
           exit={reduceMotion ? undefined : { opacity: 0, y: -4 }}
           transition={{ duration: 0.35, ease: FLUID_EASE }}
-          className="print-sheet print-exercise -mx-4 border-y border-zinc-200/90 bg-white px-4 py-6 shadow-md sm:mx-auto sm:max-w-[210mm] sm:rounded-xl sm:border sm:p-10 md:p-12 dark:border-zinc-800 dark:bg-[#13161b]"
+          className="print-sheet print-exercise -mx-4 mb-8 border-y border-zinc-200/90 bg-white px-4 py-6 shadow-md sm:mx-auto sm:max-w-6xl sm:rounded-xl sm:border sm:p-10 md:p-12 dark:border-zinc-800 dark:bg-[#13161b]"
         >
           {/* Header */}
           <header className="mb-6 border-b border-zinc-200 pb-5 sm:mb-8 sm:pb-6 dark:border-zinc-800">
@@ -218,8 +232,18 @@ export const ExerciseDetailView: React.FC<ExerciseDetailViewProps> = ({
             </div>
           </header>
 
-          {/* Formatted Problem Statement (RTL + LTR KaTeX math with horizontal scroll protection) */}
-          {hasReadableStatement && (
+          {isMathPdfMode ? (
+            <PdfReader
+              lang={lang}
+              exerciseId={exercise.id}
+              exercisePdfUrl={exercisePdfUrl}
+              correctionPdfUrl={correctionPdfUrl}
+              hasCorrection={Boolean(exercise.has_correction)}
+            />
+          ) : (
+            <>
+              {/* Formatted Problem Statement (RTL + LTR KaTeX math with horizontal scroll protection) */}
+              {hasReadableStatement && (
             <div
               dir="rtl"
               className="font-arabic max-w-full overflow-x-hidden text-[16px] leading-[1.85] text-zinc-900 sm:text-[17px] dark:text-zinc-100"
@@ -292,6 +316,8 @@ export const ExerciseDetailView: React.FC<ExerciseDetailViewProps> = ({
               </motion.section>
             )}
           </AnimatePresence>
+            </>
+          )}
         </motion.article>
       </AnimatePresence>
 

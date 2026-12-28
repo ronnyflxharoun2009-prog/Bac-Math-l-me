@@ -1,0 +1,241 @@
+[
+  {
+    "id": "math-2015-principale-ex01",
+    "subject": "math",
+    "stream": "M",
+    "year": 2015,
+    "session": "principale",
+    "exerciseNumber": 1,
+    "unitIds": [
+      "geometrie-dans-lespace"
+    ],
+    "pdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2015-principale.pdf",
+    "pdfFile": "bac-m-math-2015-principale.pdf",
+    "correctionPdfUrl": null,
+    "crops": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2015-principale-ex01-p1.webp",
+        "file": "math-2015-principale-ex01-p1.webp",
+        "page": 1,
+        "width": 2217,
+        "height": 2325
+      }
+    ],
+    "corrections": [],
+    "cleanPdfFile": "math-2015-principale-ex01.pdf",
+    "cleanPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2015-principale-ex01.pdf"
+  },
+  {
+    "id": "math-2015-principale-ex02",
+    "subject": "math",
+    "stream": "M",
+    "year": 2015,
+    "session": "principale",
+    "exerciseNumber": 2,
+    "unitIds": [
+      "nombres-complexes"
+    ],
+    "pdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2015-principale.pdf",
+    "pdfFile": "bac-m-math-2015-principale.pdf",
+    "correctionPdfUrl": null,
+    "crops": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2015-principale-ex02-p1.webp",
+        "file": "math-2015-principale-ex02-p1.webp",
+        "page": 2,
+        "width": 2163,
+        "height": 1574
+      }
+    ],
+    "corrections": [],
+    "cleanPdfFile": "math-2015-principale-ex02.pdf",
+    "cleanPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2015-principale-ex02.pdf"
+  },
+  {
+    "id": "math-2015-principale-ex03",
+    "subject": "math",
+    "stream": "M",
+    "year": 2015,
+    "session": "principale",
+    "exerciseNumber": 3,
+    "unitIds": [
+      "arithmetique-z"
+    ],
+    "pdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2015-principale.pdf",
+    "pdfFile": "bac-m-math-2015-principale.pdf",
+    "correctionPdfUrl": null,
+    "crops": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2015-principale-ex03-p1.webp",
+        "file": "math-2015-principale-ex03-p1.webp",
+        "page": 2,
+        "width": 2174,
+        "height": 1558
+      }
+    ],
+    "corrections": [],
+    "cleanPdfFile": "math-2015-principale-ex03.pdf",
+    "cleanPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2015-principale-ex03.pdf"
+  },
+  {
+    "id": "math-2015-principale-ex04",
+    "subject": "math",
+    "stream": "M",
+    "year": 2015,
+    "session": "principale",
+    "exerciseNumber": 4,
+    "unitIds": [
+      "fonctions-logarithmiques"
+    ],
+    "pdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2015-principale.pdf",
+    "pdfFile": "bac-m-math-2015-principale.pdf",
+    "correctionPdfUrl": null,
+    "crops": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2015-principale-ex04-p1.webp",
+        "file": "math-2015-principale-ex04-p1.webp",
+        "page": 3,
+        "width": 2159,
+        "height": 3125
+      }
+    ],
+    "corrections": [],
+    "cleanPdfFile": "math-2015-principale-ex04.pdf",
+    "cleanPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2015-principale-ex04.pdf"
+  },
+  {
+    "id": "math-2015-principale-ex05",
+    "subject": "math",
+    "stream": "M",
+    "year": 2015,
+    "session": "principale",
+    "exerciseNumber": 5,
+    "unitIds": [
+      "suites-numeriques",
+      "nombres-complexes",
+      "arithmetique-z",
+      "geometrie-dans-lespace"
+    ],
+    "pdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2015-principale.pdf",
+    "pdfFile": "bac-m-math-2015-principale.pdf",
+    "correctionPdfUrl": null,
+    "crops": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2015-principale-ex05-p1.webp",
+        "file": "math-2015-principale-ex05-p1.webp",
+        "page": 4,
+        "width": 2263,
+        "height": 614
+      },
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2015-principale-ex05-p2.webp",
+        "file": "math-2015-principale-ex05-p2.webp",
+        "page": 4,
+        "width": 2253,
+        "height": 987
+      },
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2015-principale-ex05-p3.webp",
+        "file": "math-2015-principale-ex05-p3.webp",
+        "page": 4,
+        "width": 2336,
+        "height": 1561
+      },
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2015-principale-ex05-p4.webp",
+        "file": "math-2015-principale-ex05-p4.webp",
+        "page": 4,
+        "width": 2361,
+        "height": 2337
+      }
+    ],
+    "corrections": [],
+    "cleanPdfFile": "math-2015-principale-ex05.pdf",
+    "cleanPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2015-principale-ex05.pdf"
+  },
+  {
+    "id": "math-2015-principale-ex06",
+    "subject": "math",
+    "stream": "M",
+    "year": 2015,
+    "session": "principale",
+    "exerciseNumber": 6,
+    "unitIds": [
+      "nombres-complexes"
+    ],
+    "pdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2015-principale.pdf",
+    "pdfFile": "bac-m-math-2015-principale.pdf",
+    "correctionPdfUrl": null,
+    "crops": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2015-principale-ex06-p1.webp",
+        "file": "math-2015-principale-ex06-p1.webp",
+        "page": 4,
+        "width": 2282,
+        "height": 643
+      },
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2015-principale-ex06-p2.webp",
+        "file": "math-2015-principale-ex06-p2.webp",
+        "page": 5,
+        "width": 2317,
+        "height": 979
+      }
+    ],
+    "corrections": [],
+    "cleanPdfFile": "math-2015-principale-ex06.pdf",
+    "cleanPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2015-principale-ex06.pdf"
+  },
+  {
+    "id": "math-2015-principale-ex07",
+    "subject": "math",
+    "stream": "M",
+    "year": 2015,
+    "session": "principale",
+    "exerciseNumber": 7,
+    "unitIds": [
+      "geometrie-dans-lespace"
+    ],
+    "pdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2015-principale.pdf",
+    "pdfFile": "bac-m-math-2015-principale.pdf",
+    "correctionPdfUrl": null,
+    "crops": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2015-principale-ex07-p1.webp",
+        "file": "math-2015-principale-ex07-p1.webp",
+        "page": 5,
+        "width": 2272,
+        "height": 2085
+      }
+    ],
+    "corrections": [],
+    "cleanPdfFile": "math-2015-principale-ex07.pdf",
+    "cleanPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2015-principale-ex07.pdf"
+  },
+  {
+    "id": "math-2015-principale-ex08",
+    "subject": "math",
+    "stream": "M",
+    "year": 2015,
+    "session": "principale",
+    "exerciseNumber": 8,
+    "unitIds": [
+      "fonctions-exponentielles"
+    ],
+    "pdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2015-principale.pdf",
+    "pdfFile": "bac-m-math-2015-principale.pdf",
+    "correctionPdfUrl": null,
+    "crops": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2015-principale-ex08-p1.webp",
+        "file": "math-2015-principale-ex08-p1.webp",
+        "page": 6,
+        "width": 2243,
+        "height": 2867
+      }
+    ],
+    "corrections": [],
+    "cleanPdfFile": "math-2015-principale-ex08.pdf",
+    "cleanPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2015-principale-ex08.pdf"
+  }
+]

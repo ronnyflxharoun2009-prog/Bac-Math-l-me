@@ -1,25 +1,19 @@
 import type { ChapterConfig, Exercise, SubjectConfig } from '../types/exercise';
 
-const FUNCTIONS_UNIT = 'الدوال العددية (الأسية واللوغاريتمية)';
 const INTEGRAL_UNIT = 'الحساب التكاملي والدوال الأصلية';
 const SEQUENCES_UNIT = 'المتتاليات العددية';
 const COMPLEX_UNIT = 'الأعداد المركبة';
 const PROBA_UNIT = 'الاحتمالات';
 const ARITH_UNIT = 'الحساب (القسمة في Z والموافقات)';
 const SPACE_UNIT = 'الهندسة في الفضاء';
-const DIFF_EQ_UNIT = 'المعادلات التفاضلية';
 
-function hasUnit(ex: Exercise, unit: string): boolean {
-  return ex.primary_unit === unit || ex.secondary_unit === unit;
-}
-
-function combinedText(ex: Exercise): string {
-  return `${ex.statement_latex}\n${ex.solution_latex ?? ''}\n${ex.sub_topics.join(' ')}`;
+function hasMathUnit(ex: Exercise, slug: string): boolean {
+  return Array.isArray(ex.unit_ids) && ex.unit_ids.includes(slug);
 }
 
 export const MATH_CHAPTERS: ChapterConfig[] = [
   {
-    id: 'exp',
+    id: 'fonctions-exponentielles',
     enabled: true,
     title: {
       fr: 'Fonctions Exponentielles',
@@ -34,14 +28,10 @@ export const MATH_CHAPTERS: ChapterConfig[] = [
     badgeLatex: 'e^x',
     badgeScale: 'md',
     primaryUnitAr: 'الدوال الأسية',
-    matches: (ex) => {
-      if (!hasUnit(ex, FUNCTIONS_UNIT) && !hasUnit(ex, INTEGRAL_UNIT)) return false;
-      const text = combinedText(ex);
-      return /e\^|\\exp|الأسية/.test(text);
-    },
+    matches: (ex) => hasMathUnit(ex, 'fonctions-exponentielles'),
   },
   {
-    id: 'ln',
+    id: 'fonctions-logarithmiques',
     enabled: true,
     title: {
       fr: 'Fonctions Logarithmiques',
@@ -56,14 +46,10 @@ export const MATH_CHAPTERS: ChapterConfig[] = [
     badgeLatex: '\\ln(x)',
     badgeScale: 'sm',
     primaryUnitAr: 'الدوال اللوغاريتمية',
-    matches: (ex) => {
-      if (!hasUnit(ex, FUNCTIONS_UNIT) && !hasUnit(ex, INTEGRAL_UNIT)) return false;
-      const text = combinedText(ex);
-      return /\\ln|لوغاريتم/.test(text);
-    },
+    matches: (ex) => hasMathUnit(ex, 'fonctions-logarithmiques'),
   },
   {
-    id: 'suites',
+    id: 'suites-numeriques',
     enabled: true,
     title: {
       fr: 'Suites Numériques',
@@ -78,22 +64,15 @@ export const MATH_CHAPTERS: ChapterConfig[] = [
     badgeLatex: '(u_n)',
     badgeScale: 'md',
     primaryUnitAr: SEQUENCES_UNIT,
-    matches: (ex) => {
-      if (hasUnit(ex, SEQUENCES_UNIT)) return true;
-      const hasSequenceSubtopic = ex.sub_topics.some((t) =>
-        ['البرهان بالتراجع', 'اتجاه التغير والتقارب', 'المتتاليات الحسابية والهندسية', 'المتتاليات المتجاورة'].includes(t)
-      );
-      const mentionsSequence = /المتتالية|u_n|v_n/.test(ex.statement_latex);
-      return hasSequenceSubtopic && mentionsSequence;
-    },
+    matches: (ex) => hasMathUnit(ex, 'suites-numeriques'),
   },
   {
-    id: 'integrales',
+    id: 'primitives-et-integrales',
     enabled: true,
     title: {
-      fr: 'Calcul Intégral & Primitives',
+      fr: 'Primitives & Calcul Intégral',
       ar: 'الحساب التكاملي والدوال الأصلية',
-      en: 'Integral Calculus & Antiderivatives',
+      en: 'Antiderivatives & Integral Calculus',
     },
     subtitle: {
       fr: 'Primitives, intégration par parties et calcul d’aires planes',
@@ -103,32 +82,28 @@ export const MATH_CHAPTERS: ChapterConfig[] = [
     badgeLatex: '\\int_a^b',
     badgeScale: 'md',
     primaryUnitAr: INTEGRAL_UNIT,
-    matches: (ex) =>
-      hasUnit(ex, INTEGRAL_UNIT) ||
-      /\\int|التكامل|الدالة الأصلية|أصلية/.test(combinedText(ex)),
+    matches: (ex) => hasMathUnit(ex, 'primitives-et-integrales'),
   },
   {
-    id: 'equations-differentielles',
+    id: 'limites-derivabilite-etude-fonctions',
     enabled: true,
     title: {
-      fr: 'Équations Différentielles',
-      ar: 'المعادلات التفاضلية',
-      en: 'Differential Equations',
+      fr: 'Limites, Dérivabilité & Étude de Fonctions',
+      ar: 'النهايات، الاشتقاقية ودراسة الدوال',
+      en: 'Limits, Differentiability & Function Analysis',
     },
     subtitle: {
-      fr: 'Équations différentielles linéaires du premier ordre et solutions particulières',
-      ar: 'المعادلات التفاضلية من الرتبة الأولى وتعيين الحلول الخاصة',
-      en: 'First-order linear differential equations and particular solutions',
+      fr: 'Asymptotes, dérivées, variations et représentations graphiques',
+      ar: 'المستقيمات المقاربة، المشتقات، اتجاه التغير والتمثيل البياني',
+      en: 'Asymptotes, derivatives, monotonicity, and curve sketching',
     },
-    badgeLatex: "y'=ay",
-    badgeScale: 'sm',
-    primaryUnitAr: DIFF_EQ_UNIT,
-    matches: (ex) =>
-      hasUnit(ex, DIFF_EQ_UNIT) ||
-      /تفاضلية|différentielle/i.test(combinedText(ex)),
+    badgeLatex: "f'(x)",
+    badgeScale: 'md',
+    primaryUnitAr: 'النهايات والاشتقاقية',
+    matches: (ex) => hasMathUnit(ex, 'limites-derivabilite-etude-fonctions'),
   },
   {
-    id: 'complexes',
+    id: 'nombres-complexes',
     enabled: true,
     title: {
       fr: 'Nombres Complexes',
@@ -143,7 +118,7 @@ export const MATH_CHAPTERS: ChapterConfig[] = [
     badgeLatex: 'z',
     badgeScale: 'md',
     primaryUnitAr: COMPLEX_UNIT,
-    matches: (ex) => hasUnit(ex, COMPLEX_UNIT),
+    matches: (ex) => hasMathUnit(ex, 'nombres-complexes'),
   },
   {
     id: 'probabilites',
@@ -161,10 +136,10 @@ export const MATH_CHAPTERS: ChapterConfig[] = [
     badgeLatex: 'P(A)',
     badgeScale: 'sm',
     primaryUnitAr: PROBA_UNIT,
-    matches: (ex) => hasUnit(ex, PROBA_UNIT),
+    matches: (ex) => hasMathUnit(ex, 'probabilites'),
   },
   {
-    id: 'arithmetique',
+    id: 'arithmetique-z',
     enabled: true,
     title: {
       fr: 'Arithmétique / PGCD & Congruences',
@@ -179,10 +154,10 @@ export const MATH_CHAPTERS: ChapterConfig[] = [
     badgeLatex: '\\mathbb{Z}',
     badgeScale: 'md',
     primaryUnitAr: ARITH_UNIT,
-    matches: (ex) => hasUnit(ex, ARITH_UNIT),
+    matches: (ex) => hasMathUnit(ex, 'arithmetique-z'),
   },
   {
-    id: 'geometrie',
+    id: 'geometrie-dans-lespace',
     enabled: true,
     title: {
       fr: 'Géométrie dans l’espace',
@@ -197,7 +172,7 @@ export const MATH_CHAPTERS: ChapterConfig[] = [
     badgeLatex: '\\vec{u}',
     badgeScale: 'md',
     primaryUnitAr: SPACE_UNIT,
-    matches: (ex) => hasUnit(ex, SPACE_UNIT),
+    matches: (ex) => hasMathUnit(ex, 'geometrie-dans-lespace'),
   },
 ];
 
@@ -352,7 +327,7 @@ export const SUBJECTS: SubjectConfig[] = [
     },
     badgeLatex: '\\int f',
     yearRange: '2008-2026',
-    dataPath: './data/math/exercises.json',
+    dataPath: './data/math/manifests/math-index.json',
     assetBasePath: './data/math/',
     chapters: MATH_CHAPTERS,
   },

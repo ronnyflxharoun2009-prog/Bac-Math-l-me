@@ -1,0 +1,395 @@
+[
+  {
+    "id": "math-2021-principale-ex01",
+    "subject": "math",
+    "stream": "M",
+    "year": 2021,
+    "session": "principale",
+    "exerciseNumber": 1,
+    "unitIds": [
+      "suites-numeriques"
+    ],
+    "pdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2021-principale.pdf",
+    "pdfFile": "bac-m-math-2021-principale.pdf",
+    "correctionPdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2021-principale.pdf",
+    "crops": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2021-principale-ex01-p1.webp",
+        "file": "math-2021-principale-ex01-p1.webp",
+        "page": 1,
+        "width": 2243,
+        "height": 1405
+      },
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2021-principale-ex01-p2.webp",
+        "file": "math-2021-principale-ex01-p2.webp",
+        "page": 5,
+        "width": 2168,
+        "height": 1181
+      }
+    ],
+    "corrections": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2021-principale-ex01-corr-p1.webp",
+        "file": "math-2021-principale-ex01-corr-p1.webp",
+        "page": 5,
+        "width": 2148,
+        "height": 1176
+      }
+    ],
+    "cleanPdfFile": "math-2021-principale-ex01.pdf",
+    "cleanPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2021-principale-ex01.pdf",
+    "cleanCorrectionPdfFile": "math-2021-principale-ex01-corr.pdf",
+    "cleanCorrectionPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2021-principale-ex01-corr.pdf"
+  },
+  {
+    "id": "math-2021-principale-ex02",
+    "subject": "math",
+    "stream": "M",
+    "year": 2021,
+    "session": "principale",
+    "exerciseNumber": 2,
+    "unitIds": [
+      "probabilites"
+    ],
+    "pdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2021-principale.pdf",
+    "pdfFile": "bac-m-math-2021-principale.pdf",
+    "correctionPdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2021-principale.pdf",
+    "crops": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2021-principale-ex02-p1.webp",
+        "file": "math-2021-principale-ex02-p1.webp",
+        "page": 1,
+        "width": 2188,
+        "height": 892
+      },
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2021-principale-ex02-p2.webp",
+        "file": "math-2021-principale-ex02-p2.webp",
+        "page": 2,
+        "width": 2138,
+        "height": 185
+      },
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2021-principale-ex02-p3.webp",
+        "file": "math-2021-principale-ex02-p3.webp",
+        "page": 5,
+        "width": 2163,
+        "height": 643
+      }
+    ],
+    "corrections": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2021-principale-ex02-corr-p1.webp",
+        "file": "math-2021-principale-ex02-corr-p1.webp",
+        "page": 5,
+        "width": 2158,
+        "height": 638
+      }
+    ],
+    "cleanPdfFile": "math-2021-principale-ex02.pdf",
+    "cleanPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2021-principale-ex02.pdf",
+    "cleanCorrectionPdfFile": "math-2021-principale-ex02-corr.pdf",
+    "cleanCorrectionPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2021-principale-ex02-corr.pdf"
+  },
+  {
+    "id": "math-2021-principale-ex03",
+    "subject": "math",
+    "stream": "M",
+    "year": 2021,
+    "session": "principale",
+    "exerciseNumber": 3,
+    "unitIds": [
+      "arithmetique-z"
+    ],
+    "pdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2021-principale.pdf",
+    "pdfFile": "bac-m-math-2021-principale.pdf",
+    "correctionPdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2021-principale.pdf",
+    "crops": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2021-principale-ex03-p1.webp",
+        "file": "math-2021-principale-ex03-p1.webp",
+        "page": 2,
+        "width": 2202,
+        "height": 932
+      },
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2021-principale-ex03-p2.webp",
+        "file": "math-2021-principale-ex03-p2.webp",
+        "page": 5,
+        "width": 2158,
+        "height": 941
+      }
+    ],
+    "corrections": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2021-principale-ex03-corr-p1.webp",
+        "file": "math-2021-principale-ex03-corr-p1.webp",
+        "page": 5,
+        "width": 2158,
+        "height": 921
+      }
+    ],
+    "cleanPdfFile": "math-2021-principale-ex03.pdf",
+    "cleanPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2021-principale-ex03.pdf",
+    "cleanCorrectionPdfFile": "math-2021-principale-ex03-corr.pdf",
+    "cleanCorrectionPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2021-principale-ex03-corr.pdf"
+  },
+  {
+    "id": "math-2021-principale-ex04",
+    "subject": "math",
+    "stream": "M",
+    "year": 2021,
+    "session": "principale",
+    "exerciseNumber": 4,
+    "unitIds": [
+      "fonctions-exponentielles"
+    ],
+    "pdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2021-principale.pdf",
+    "pdfFile": "bac-m-math-2021-principale.pdf",
+    "correctionPdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2021-principale.pdf",
+    "crops": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2021-principale-ex04-p1.webp",
+        "file": "math-2021-principale-ex04-p1.webp",
+        "page": 2,
+        "width": 2227,
+        "height": 1888
+      },
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2021-principale-ex04-p2.webp",
+        "file": "math-2021-principale-ex04-p2.webp",
+        "page": 6,
+        "width": 2158,
+        "height": 2795
+      },
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2021-principale-ex04-p3.webp",
+        "file": "math-2021-principale-ex04-p3.webp",
+        "page": 7,
+        "width": 2153,
+        "height": 2123
+      }
+    ],
+    "corrections": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2021-principale-ex04-corr-p1.webp",
+        "file": "math-2021-principale-ex04-corr-p1.webp",
+        "page": 6,
+        "width": 2163,
+        "height": 2800
+      },
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2021-principale-ex04-corr-p2.webp",
+        "file": "math-2021-principale-ex04-corr-p2.webp",
+        "page": 7,
+        "width": 2148,
+        "height": 2123
+      }
+    ],
+    "cleanPdfFile": "math-2021-principale-ex04.pdf",
+    "cleanPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2021-principale-ex04.pdf",
+    "cleanCorrectionPdfFile": "math-2021-principale-ex04-corr.pdf",
+    "cleanCorrectionPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2021-principale-ex04-corr.pdf"
+  },
+  {
+    "id": "math-2021-principale-ex05",
+    "subject": "math",
+    "stream": "M",
+    "year": 2021,
+    "session": "principale",
+    "exerciseNumber": 5,
+    "unitIds": [
+      "suites-numeriques"
+    ],
+    "pdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2021-principale.pdf",
+    "pdfFile": "bac-m-math-2021-principale.pdf",
+    "correctionPdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2021-principale.pdf",
+    "crops": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2021-principale-ex05-p1.webp",
+        "file": "math-2021-principale-ex05-p1.webp",
+        "page": 3,
+        "width": 2173,
+        "height": 1495
+      },
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2021-principale-ex05-p2.webp",
+        "file": "math-2021-principale-ex05-p2.webp",
+        "page": 8,
+        "width": 2143,
+        "height": 1380
+      }
+    ],
+    "corrections": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2021-principale-ex05-corr-p1.webp",
+        "file": "math-2021-principale-ex05-corr-p1.webp",
+        "page": 8,
+        "width": 2158,
+        "height": 1385
+      }
+    ],
+    "cleanPdfFile": "math-2021-principale-ex05.pdf",
+    "cleanPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2021-principale-ex05.pdf",
+    "cleanCorrectionPdfFile": "math-2021-principale-ex05-corr.pdf",
+    "cleanCorrectionPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2021-principale-ex05-corr.pdf"
+  },
+  {
+    "id": "math-2021-principale-ex06",
+    "subject": "math",
+    "stream": "M",
+    "year": 2021,
+    "session": "principale",
+    "exerciseNumber": 6,
+    "unitIds": [
+      "probabilites"
+    ],
+    "pdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2021-principale.pdf",
+    "pdfFile": "bac-m-math-2021-principale.pdf",
+    "correctionPdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2021-principale.pdf",
+    "crops": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2021-principale-ex06-p1.webp",
+        "file": "math-2021-principale-ex06-p1.webp",
+        "page": 3,
+        "width": 2247,
+        "height": 867
+      },
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2021-principale-ex06-p2.webp",
+        "file": "math-2021-principale-ex06-p2.webp",
+        "page": 8,
+        "width": 2158,
+        "height": 1171
+      }
+    ],
+    "corrections": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2021-principale-ex06-corr-p1.webp",
+        "file": "math-2021-principale-ex06-corr-p1.webp",
+        "page": 8,
+        "width": 2158,
+        "height": 1141
+      }
+    ],
+    "cleanPdfFile": "math-2021-principale-ex06.pdf",
+    "cleanPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2021-principale-ex06.pdf",
+    "cleanCorrectionPdfFile": "math-2021-principale-ex06-corr.pdf",
+    "cleanCorrectionPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2021-principale-ex06-corr.pdf"
+  },
+  {
+    "id": "math-2021-principale-ex07",
+    "subject": "math",
+    "stream": "M",
+    "year": 2021,
+    "session": "principale",
+    "exerciseNumber": 7,
+    "unitIds": [
+      "arithmetique-z"
+    ],
+    "pdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2021-principale.pdf",
+    "pdfFile": "bac-m-math-2021-principale.pdf",
+    "correctionPdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2021-principale.pdf",
+    "crops": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2021-principale-ex07-p1.webp",
+        "file": "math-2021-principale-ex07-p1.webp",
+        "page": 3,
+        "width": 2187,
+        "height": 598
+      },
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2021-principale-ex07-p2.webp",
+        "file": "math-2021-principale-ex07-p2.webp",
+        "page": 4,
+        "width": 2188,
+        "height": 489
+      },
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2021-principale-ex07-p3.webp",
+        "file": "math-2021-principale-ex07-p3.webp",
+        "page": 9,
+        "width": 2158,
+        "height": 1185
+      }
+    ],
+    "corrections": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2021-principale-ex07-corr-p1.webp",
+        "file": "math-2021-principale-ex07-corr-p1.webp",
+        "page": 9,
+        "width": 2168,
+        "height": 1185
+      }
+    ],
+    "cleanPdfFile": "math-2021-principale-ex07.pdf",
+    "cleanPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2021-principale-ex07.pdf",
+    "cleanCorrectionPdfFile": "math-2021-principale-ex07-corr.pdf",
+    "cleanCorrectionPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2021-principale-ex07-corr.pdf"
+  },
+  {
+    "id": "math-2021-principale-ex08",
+    "subject": "math",
+    "stream": "M",
+    "year": 2021,
+    "session": "principale",
+    "exerciseNumber": 8,
+    "unitIds": [
+      "fonctions-logarithmiques"
+    ],
+    "pdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2021-principale.pdf",
+    "pdfFile": "bac-m-math-2021-principale.pdf",
+    "correctionPdfUrl": "https://placeholder.local/bac-m/pdfs/bac-m-math-2021-principale.pdf",
+    "crops": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2021-principale-ex08-p1.webp",
+        "file": "math-2021-principale-ex08-p1.webp",
+        "page": 4,
+        "width": 2227,
+        "height": 2521
+      },
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2021-principale-ex08-p2.webp",
+        "file": "math-2021-principale-ex08-p2.webp",
+        "page": 9,
+        "width": 2158,
+        "height": 1555
+      },
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2021-principale-ex08-p3.webp",
+        "file": "math-2021-principale-ex08-p3.webp",
+        "page": 10,
+        "width": 2163,
+        "height": 2631
+      },
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2021-principale-ex08-p4.webp",
+        "file": "math-2021-principale-ex08-p4.webp",
+        "page": 4,
+        "width": 2217,
+        "height": 2521
+      }
+    ],
+    "corrections": [
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2021-principale-ex08-corr-p1.webp",
+        "file": "math-2021-principale-ex08-corr-p1.webp",
+        "page": 9,
+        "width": 2173,
+        "height": 1560
+      },
+      {
+        "url": "https://placeholder.local/bac-m/crops/math-2021-principale-ex08-corr-p2.webp",
+        "file": "math-2021-principale-ex08-corr-p2.webp",
+        "page": 10,
+        "width": 2158,
+        "height": 2641
+      }
+    ],
+    "cleanPdfFile": "math-2021-principale-ex08.pdf",
+    "cleanPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2021-principale-ex08.pdf",
+    "cleanCorrectionPdfFile": "math-2021-principale-ex08-corr.pdf",
+    "cleanCorrectionPdfUrl": "https://placeholder.local/bac-m/pdfs/clean/math-2021-principale-ex08-corr.pdf"
+  }
+]
