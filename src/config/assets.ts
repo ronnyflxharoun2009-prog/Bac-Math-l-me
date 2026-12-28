@@ -5,7 +5,7 @@
 export const MATH_PDF_BASE_URL = (
   import.meta.env.VITE_MATH_PDF_BASE_URL ||
   import.meta.env.VITE_MATH_ASSET_BASE_URL ||
-  ''
+  'https://huggingface.co/datasets/hRnZ8/bac-m-math-clean-pdfs/resolve/main'
 ).replace(/\/+$/, '');
 
 export const MATH_RELEASE_BASE_URL = (
@@ -20,7 +20,7 @@ export const MATH_RELEASE_BASE_URL = (
 export function resolveCleanPdfUrl(
   manifestUrl?: string | null,
   cleanFile?: string | null,
-  year?: number
+  _year?: number
 ): string | null {
   const file =
     cleanFile?.trim() ||
@@ -28,13 +28,7 @@ export function resolveCleanPdfUrl(
     '';
   if (!file) return null;
 
-  if (MATH_PDF_BASE_URL) {
-    return year && year > 0
-      ? `${MATH_PDF_BASE_URL}/${year}/${file}`
-      : `${MATH_PDF_BASE_URL}/${file}`;
-  }
-
-  return `./data/math/pdfs/clean/${file}`;
+  return `${MATH_PDF_BASE_URL}/${file}`;
 }
 
 /**

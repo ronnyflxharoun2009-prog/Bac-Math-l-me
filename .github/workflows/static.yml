@@ -40,6 +40,7 @@ jobs:
         run: npm ci
       - name: Build
         env:
+          VITE_MATH_PDF_BASE_URL: https://huggingface.co/datasets/hRnZ8/bac-m-math-clean-pdfs/resolve/main
           VITE_MATH_RELEASE_BASE_URL: https://github.com/ronnyflxharoun2009-prog/Bac-Math-l-me/releases/download/math-clean-2008-2026/
         run: npm run build
       - name: Setup Pages

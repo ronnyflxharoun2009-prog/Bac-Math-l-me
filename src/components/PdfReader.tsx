@@ -75,15 +75,24 @@ export const PdfReader: React.FC<PdfReaderProps> = ({
     }
 
     let cancelled = false;
+    const abortController = new AbortController();
     let loadingTask: pdfjsLib.PDFDocumentLoadingTask | null = null;
 
     setIsRendering(true);
     setLoadError(false);
 
-    loadingTask = pdfjsLib.getDocument({ url: activeUrl });
-    loadingTask.promise
+    fetch(activeUrl, { signal: abortController.signal })
+      .then((res) => {
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        return res.arrayBuffer();
+      })
+      .then((bytes) => {
+        if (cancelled) return null;
+        loadingTask = pdfjsLib.getDocument({ data: new Uint8Array(bytes) });
+        return loadingTask.promise;
+      })
       .then(async (pdfDoc) => {
-        if (cancelled) return;
+        if (cancelled || !pdfDoc) return;
         setPageCount(pdfDoc.numPages);
 
         const dpr = Math.min(window.devicePixelRatio || 1, 2);
@@ -133,6 +142,7 @@ export const PdfReader: React.FC<PdfReaderProps> = ({
 
     return () => {
       cancelled = true;
+      abortController.abort();
       loadingTask?.destroy().catch(() => {});
     };
   }, [activeUrl, zoom, fitWidth]);
