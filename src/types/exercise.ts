@@ -12,6 +12,7 @@ export interface Exercise {
   year: number;
   subject?: 1 | 2;
   exercise_number: number;
+  display_exercise_number?: number;
   points?: number;
   primary_unit: string;
   unit_id?: string;

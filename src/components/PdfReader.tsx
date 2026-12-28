@@ -53,6 +53,23 @@ export const PdfReader: React.FC<PdfReaderProps> = ({
     setLoadError(false);
   }, [exerciseId]);
 
+  // Verify active PDF is reachable (prevents raw 404 page inside iframe)
+  useEffect(() => {
+    if (!activeUrl) return;
+    let cancelled = false;
+    setLoadError(false);
+    fetch(activeUrl, { method: 'HEAD' })
+      .then((res) => {
+        if (!cancelled && !res.ok) setLoadError(true);
+      })
+      .catch(() => {
+        // Ignore CORS/network errors on HEAD for cross-origin PDFs; iframe will handle
+      });
+    return () => {
+      cancelled = true;
+    };
+  }, [activeUrl]);
+
   // Sync native Fullscreen API state
   useEffect(() => {
     const onFsChange = () => {
@@ -348,6 +365,17 @@ export const PdfReader: React.FC<PdfReaderProps> = ({
             <p className="mt-3 text-sm font-medium text-zinc-700 dark:text-zinc-300">
               {copy.pdfLoadError}
             </p>
+            {activeUrl && (
+              <a
+                href={activeUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="mt-3 inline-flex items-center gap-1.5 rounded-lg border border-zinc-200 bg-white px-3 py-1.5 text-xs font-medium text-zinc-700 hover:bg-zinc-50 dark:border-zinc-700 dark:bg-zinc-900 dark:text-zinc-200"
+              >
+                <DownloadSimple size={14} />
+                <span>{activeFilename}</span>
+              </a>
+            )}
           </div>
         ) : (
           <div

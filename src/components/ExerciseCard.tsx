@@ -16,7 +16,11 @@ export const ExerciseCard: React.FC<ExerciseCardProps> = React.memo(
   ({ exercise, lang, index, onOpenExercise }) => {
     const copy = getCopy(lang);
     const reduceMotion = useReducedMotion();
-    const idBadge = copy.idCardBadge(exercise.year, exercise.subject, exercise.exercise_number);
+    const idBadge = copy.idCardBadge(
+      exercise.year,
+      exercise.subject,
+      exercise.display_exercise_number ?? exercise.exercise_number
+    );
 
     return (
       <motion.button

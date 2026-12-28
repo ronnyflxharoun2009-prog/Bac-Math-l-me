@@ -63,8 +63,9 @@ export const ExerciseDetailView: React.FC<ExerciseDetailViewProps> = ({
         )
       : null;
 
+  const displayExNum = exercise.display_exercise_number ?? exercise.exercise_number;
   const figurePaths = exercise.figure_images?.filter(Boolean) ?? [];
-  const idBadge = copy.idCardBadge(exercise.year, exercise.subject, exercise.exercise_number);
+  const idBadge = copy.idCardBadge(exercise.year, exercise.subject, displayExNum);
   const hasSolution = Boolean(exercise.solution_latex?.trim());
   const cleanedStatement = exercise.statement_latex.trim();
   const hasReadableStatement =
@@ -227,7 +228,7 @@ export const ExerciseDetailView: React.FC<ExerciseDetailViewProps> = ({
                 </h1>
               </div>
               <span className="rounded-lg bg-zinc-100 px-3 py-1.5 font-mono text-xs font-medium text-zinc-700 dark:bg-zinc-800 dark:text-zinc-300">
-                {copy.exerciseHeaderMeta(exercise.exercise_number, exercise.points)}
+                {copy.exerciseHeaderMeta(displayExNum, exercise.points)}
               </span>
             </div>
           </header>

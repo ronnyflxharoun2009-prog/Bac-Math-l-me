@@ -84,16 +84,25 @@ export function normalizeExercises(rawList: unknown[]): Exercise[] {
         ? raw.correctionCount > 0
         : Boolean(raw.cleanCorrectionPdfFile || raw.cleanCorrectionPdfUrl);
 
+    const rawExNum = raw.exercise_number ?? raw.exerciseNumber ?? 1;
+    const derivedSubject: 1 | 2 | undefined =
+      raw.subject === 1 || raw.subject === 2
+        ? raw.subject
+        : raw.subjectNumber === 1 || raw.subjectNumber === 2
+          ? raw.subjectNumber
+          : !isPhysics
+            ? rawExNum >= 5
+              ? 2
+              : 1
+            : undefined;
+    const displayExNum = !isPhysics && rawExNum >= 5 ? rawExNum - 4 : rawExNum;
+
     return {
       id: raw.id,
       year: typeof raw.year === 'number' ? raw.year : 0,
-      subject:
-        raw.subject === 1 || raw.subject === 2
-          ? raw.subject
-          : raw.subjectNumber === 1 || raw.subjectNumber === 2
-            ? raw.subjectNumber
-            : undefined,
-      exercise_number: raw.exercise_number ?? raw.exerciseNumber ?? 1,
+      subject: derivedSubject,
+      exercise_number: rawExNum,
+      display_exercise_number: displayExNum,
       points: typeof raw.points === 'number' ? raw.points : undefined,
       primary_unit: raw.primary_unit ?? raw.unitLabel ?? unitIds?.[0] ?? '',
       unit_id: raw.unitId,
