@@ -1,4 +1,5 @@
 import React, { useCallback, useEffect, useRef, useState } from 'react';
+import * as pdfjsLib from 'pdfjs-dist';
 import {
   ArrowsIn,
   ArrowsOut,
@@ -11,11 +12,14 @@ import {
 } from '@phosphor-icons/react';
 import type { Language } from '../types/exercise';
 import { getCopy } from '../i18n/translations';
-import { resolveYearBundleUrl } from '../config/assets';
+
+pdfjsLib.GlobalWorkerOptions.workerSrc = new URL(
+  'pdfjs-dist/build/pdf.worker.min.mjs',
+  import.meta.url
+).toString();
 
 interface PdfReaderProps {
   lang: Language;
-  year: number;
   exerciseId: string;
   exercisePdfUrl: string | null;
   correctionPdfUrl: string | null;
@@ -26,22 +30,24 @@ type DocTab = 'exercise' | 'correction';
 
 export const PdfReader: React.FC<PdfReaderProps> = ({
   lang,
-  year,
   exerciseId,
   exercisePdfUrl,
   correctionPdfUrl,
   hasCorrection,
 }) => {
   const copy = getCopy(lang);
-  const bundleUrl = resolveYearBundleUrl(year);
   const containerRef = useRef<HTMLDivElement>(null);
+  const viewportRef = useRef<HTMLDivElement>(null);
+  const pagesHostRef = useRef<HTMLDivElement>(null);
 
   const [activeTab, setActiveTab] = useState<DocTab>('exercise');
   const [zoom, setZoom] = useState<number>(100);
   const [fitWidth, setFitWidth] = useState<boolean>(true);
   const [isFullscreen, setIsFullscreen] = useState<boolean>(false);
   const [isCssFullscreen, setIsCssFullscreen] = useState<boolean>(false);
+  const [isRendering, setIsRendering] = useState<boolean>(false);
   const [loadError, setLoadError] = useState<boolean>(false);
+  const [pageCount, setPageCount] = useState<number>(0);
 
   const canShowCorrection = hasCorrection && Boolean(correctionPdfUrl);
   const activeUrl =
@@ -51,28 +57,85 @@ export const PdfReader: React.FC<PdfReaderProps> = ({
       ? `${exerciseId}-corr.pdf`
       : `${exerciseId}.pdf`;
 
-  // Reset tab and error state when switching exercises
   useEffect(() => {
     setActiveTab('exercise');
     setLoadError(false);
   }, [exerciseId]);
 
-  // Verify active PDF is reachable (prevents raw 404 page inside iframe)
+  // Render PDF pages inline via pdfjs-dist
   useEffect(() => {
-    if (!activeUrl) return;
+    const host = pagesHostRef.current;
+    if (!host) return;
+    host.innerHTML = '';
+
+    if (!activeUrl) {
+      setLoadError(true);
+      setPageCount(0);
+      return;
+    }
+
     let cancelled = false;
+    let loadingTask: pdfjsLib.PDFDocumentLoadingTask | null = null;
+
+    setIsRendering(true);
     setLoadError(false);
-    fetch(activeUrl, { method: 'HEAD' })
-      .then((res) => {
-        if (!cancelled && !res.ok) setLoadError(true);
+
+    loadingTask = pdfjsLib.getDocument({ url: activeUrl });
+    loadingTask.promise
+      .then(async (pdfDoc) => {
+        if (cancelled) return;
+        setPageCount(pdfDoc.numPages);
+
+        const dpr = Math.min(window.devicePixelRatio || 1, 2);
+        const containerWidth = Math.max((viewportRef.current?.clientWidth ?? 800) - 32, 320);
+
+        for (let pageNum = 1; pageNum <= pdfDoc.numPages; pageNum += 1) {
+          if (cancelled) return;
+          const page = await pdfDoc.getPage(pageNum);
+          if (cancelled) return;
+
+          const baseViewport = page.getViewport({ scale: 1 });
+          const targetScale = fitWidth
+            ? containerWidth / baseViewport.width
+            : (zoom / 100) * 1.25;
+          const viewport = page.getViewport({ scale: targetScale });
+
+          const canvas = document.createElement('canvas');
+          canvas.width = Math.floor(viewport.width * dpr);
+          canvas.height = Math.floor(viewport.height * dpr);
+          canvas.style.width = `${Math.floor(viewport.width)}px`;
+          canvas.style.height = `${Math.floor(viewport.height)}px`;
+          canvas.className =
+            'mx-auto block rounded-lg border border-zinc-200/80 bg-white shadow-sm dark:border-zinc-800';
+
+          const ctx = canvas.getContext('2d');
+          if (ctx) {
+            ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+            await page.render({ canvasContext: ctx, viewport, canvas }).promise;
+          }
+
+          if (!cancelled) {
+            host.appendChild(canvas);
+          }
+        }
       })
       .catch(() => {
-        // Ignore CORS/network errors on HEAD for cross-origin PDFs; iframe will handle
+        if (!cancelled) {
+          setLoadError(true);
+          setPageCount(0);
+        }
+      })
+      .finally(() => {
+        if (!cancelled) {
+          setIsRendering(false);
+        }
       });
+
     return () => {
       cancelled = true;
+      loadingTask?.destroy().catch(() => {});
     };
-  }, [activeUrl]);
+  }, [activeUrl, zoom, fitWidth]);
 
   // Sync native Fullscreen API state
   useEffect(() => {
@@ -313,6 +376,12 @@ export const PdfReader: React.FC<PdfReaderProps> = ({
           >
             <ArrowsOutLineHorizontal size={15} />
           </button>
+
+          {pageCount > 0 && (
+            <span className="hidden px-1.5 font-mono text-[11px] text-zinc-500 md:inline dark:text-zinc-400">
+              {pageCount}p
+            </span>
+          )}
         </div>
 
         {/* Download, Print & Fullscreen */}
@@ -358,58 +427,38 @@ export const PdfReader: React.FC<PdfReaderProps> = ({
 
       {/* PDF Viewport */}
       <div
-        className={`relative flex-1 overflow-auto bg-zinc-100/70 dark:bg-zinc-950 ${
+        ref={viewportRef}
+        className={`relative flex-1 overflow-auto bg-zinc-100/70 p-4 dark:bg-zinc-950 ${
           inAnyFullscreen ? 'h-full' : 'h-[72dvh] min-h-[460px]'
         }`}
         style={{ touchAction: 'pan-x pan-y pinch-zoom' }}
       >
+        {isRendering && (
+          <div className="mb-3 text-center font-mono text-xs text-zinc-500 dark:text-zinc-400">
+            {copy.loadingTitle}
+          </div>
+        )}
+
         {!activeUrl || loadError ? (
           <div className="flex h-full flex-col items-center justify-center p-8 text-center">
             <WarningCircle size={28} className="text-zinc-400 dark:text-zinc-500" />
             <p className="mt-3 text-sm font-medium text-zinc-700 dark:text-zinc-300">
               {copy.pdfLoadError}
             </p>
-            <div className="mt-4 flex flex-wrap items-center justify-center gap-2">
-              {bundleUrl && (
-                <a
-                  href={bundleUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1.5 rounded-lg bg-emerald-700 px-3.5 py-2 text-xs font-medium text-white hover:bg-emerald-800 dark:bg-emerald-500 dark:text-zinc-950 dark:hover:bg-emerald-400"
-                >
-                  <DownloadSimple size={15} />
-                  <span>{copy.downloadYearBundle(year)}</span>
-                </a>
-              )}
-              {activeUrl && (
-                <a
-                  href={activeUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1.5 rounded-lg border border-zinc-200 bg-white px-3 py-2 text-xs font-medium text-zinc-700 hover:bg-zinc-50 dark:border-zinc-700 dark:bg-zinc-900 dark:text-zinc-200"
-                >
-                  <DownloadSimple size={14} />
-                  <span>{activeFilename}</span>
-                </a>
-              )}
-            </div>
+            {activeUrl && (
+              <a
+                href={activeUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="mt-3 inline-flex items-center gap-1.5 rounded-lg border border-zinc-200 bg-white px-3 py-2 text-xs font-medium text-zinc-700 hover:bg-zinc-50 dark:border-zinc-700 dark:bg-zinc-900 dark:text-zinc-200"
+              >
+                <DownloadSimple size={14} />
+                <span>{activeFilename}</span>
+              </a>
+            )}
           </div>
         ) : (
-          <div
-            className="mx-auto h-full transition-all duration-150"
-            style={{
-              width: fitWidth ? '100%' : `${zoom}%`,
-              minWidth: '100%',
-            }}
-          >
-            <iframe
-              key={activeUrl}
-              src={`${activeUrl}#toolbar=0&navpanes=0`}
-              title={activeFilename}
-              onError={() => setLoadError(true)}
-              className="h-full w-full border-0 bg-white dark:bg-zinc-900"
-            />
-          </div>
+          <div ref={pagesHostRef} className="space-y-4" />
         )}
       </div>
     </div>

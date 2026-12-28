@@ -53,13 +53,18 @@ export const ExerciseDetailView: React.FC<ExerciseDetailViewProps> = ({
   const NextIcon = lang === 'ar' ? CaretLeft : CaretRight;
   const isMathPdfMode = !exercise.is_physics && subject.id === 'math';
   const exercisePdfUrl = isMathPdfMode
-    ? resolveCleanPdfUrl(exercise.clean_pdf_url, exercise.clean_pdf_file ?? `${exercise.id}.pdf`)
+    ? resolveCleanPdfUrl(
+        exercise.clean_pdf_url,
+        exercise.clean_pdf_file ?? `${exercise.id}.pdf`,
+        exercise.year
+      )
     : null;
   const correctionPdfUrl =
     isMathPdfMode && exercise.has_correction
       ? resolveCleanPdfUrl(
           exercise.clean_correction_pdf_url,
-          exercise.clean_correction_pdf_file ?? `${exercise.id}-corr.pdf`
+          exercise.clean_correction_pdf_file ?? `${exercise.id}-corr.pdf`,
+          exercise.year
         )
       : null;
 
@@ -236,7 +241,6 @@ export const ExerciseDetailView: React.FC<ExerciseDetailViewProps> = ({
           {isMathPdfMode ? (
             <PdfReader
               lang={lang}
-              year={exercise.year}
               exerciseId={exercise.id}
               exercisePdfUrl={exercisePdfUrl}
               correctionPdfUrl={correctionPdfUrl}
