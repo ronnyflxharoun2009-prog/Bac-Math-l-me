@@ -236,6 +236,7 @@ export const ExerciseDetailView: React.FC<ExerciseDetailViewProps> = ({
           {isMathPdfMode ? (
             <PdfReader
               lang={lang}
+              year={exercise.year}
               exerciseId={exercise.id}
               exercisePdfUrl={exercisePdfUrl}
               correctionPdfUrl={correctionPdfUrl}

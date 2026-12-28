@@ -11,9 +11,11 @@ import {
 } from '@phosphor-icons/react';
 import type { Language } from '../types/exercise';
 import { getCopy } from '../i18n/translations';
+import { resolveYearBundleUrl } from '../config/assets';
 
 interface PdfReaderProps {
   lang: Language;
+  year: number;
   exerciseId: string;
   exercisePdfUrl: string | null;
   correctionPdfUrl: string | null;
@@ -24,12 +26,14 @@ type DocTab = 'exercise' | 'correction';
 
 export const PdfReader: React.FC<PdfReaderProps> = ({
   lang,
+  year,
   exerciseId,
   exercisePdfUrl,
   correctionPdfUrl,
   hasCorrection,
 }) => {
   const copy = getCopy(lang);
+  const bundleUrl = resolveYearBundleUrl(year);
   const containerRef = useRef<HTMLDivElement>(null);
 
   const [activeTab, setActiveTab] = useState<DocTab>('exercise');
@@ -365,17 +369,30 @@ export const PdfReader: React.FC<PdfReaderProps> = ({
             <p className="mt-3 text-sm font-medium text-zinc-700 dark:text-zinc-300">
               {copy.pdfLoadError}
             </p>
-            {activeUrl && (
-              <a
-                href={activeUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="mt-3 inline-flex items-center gap-1.5 rounded-lg border border-zinc-200 bg-white px-3 py-1.5 text-xs font-medium text-zinc-700 hover:bg-zinc-50 dark:border-zinc-700 dark:bg-zinc-900 dark:text-zinc-200"
-              >
-                <DownloadSimple size={14} />
-                <span>{activeFilename}</span>
-              </a>
-            )}
+            <div className="mt-4 flex flex-wrap items-center justify-center gap-2">
+              {bundleUrl && (
+                <a
+                  href={bundleUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1.5 rounded-lg bg-emerald-700 px-3.5 py-2 text-xs font-medium text-white hover:bg-emerald-800 dark:bg-emerald-500 dark:text-zinc-950 dark:hover:bg-emerald-400"
+                >
+                  <DownloadSimple size={15} />
+                  <span>{copy.downloadYearBundle(year)}</span>
+                </a>
+              )}
+              {activeUrl && (
+                <a
+                  href={activeUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1.5 rounded-lg border border-zinc-200 bg-white px-3 py-2 text-xs font-medium text-zinc-700 hover:bg-zinc-50 dark:border-zinc-700 dark:bg-zinc-900 dark:text-zinc-200"
+                >
+                  <DownloadSimple size={14} />
+                  <span>{activeFilename}</span>
+                </a>
+              )}
+            </div>
           </div>
         ) : (
           <div

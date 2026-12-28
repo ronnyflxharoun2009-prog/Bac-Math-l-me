@@ -6,6 +6,19 @@ export const MATH_ASSET_BASE_URL = (
   import.meta.env.VITE_MATH_ASSET_BASE_URL ?? ''
 ).replace(/\/+$/, '');
 
+export const MATH_RELEASE_BASE_URL = (
+  import.meta.env.VITE_MATH_RELEASE_BASE_URL ||
+  'https://github.com/ronnyflxharoun2009-prog/Bac-Math-l-me/releases/download/math-clean-2008-2026'
+).replace(/\/+$/, '');
+
+/**
+ * Resolves the yearly GitHub Release ZIP bundle URL (`math-<YYYY>-clean.zip`).
+ */
+export function resolveYearBundleUrl(year: number): string | null {
+  if (!year || year <= 0) return null;
+  return `${MATH_RELEASE_BASE_URL}/math-${year}-clean.zip`;
+}
+
 /**
  * Resolves a clean A4 PDF URL against `MATH_ASSET_BASE_URL`, stripping any
  * placeholder origin from manifest URLs.
