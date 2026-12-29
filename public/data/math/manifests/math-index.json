@@ -271,8 +271,7 @@
     "session": "principale",
     "exerciseNumber": 1,
     "unitIds": [
-      "nombres-complexes",
-      "geometrie-dans-lespace"
+      "nombres-complexes"
     ],
     "cropCount": 1,
     "correctionCount": 1
@@ -539,8 +538,7 @@
     "session": "principale",
     "exerciseNumber": 1,
     "unitIds": [
-      "geometrie-dans-lespace",
-      "nombres-complexes"
+      "geometrie-dans-lespace"
     ],
     "cropCount": 1,
     "correctionCount": 1
@@ -743,8 +741,7 @@
     "session": "principale",
     "exerciseNumber": 3,
     "unitIds": [
-      "nombres-complexes",
-      "fonctions-logarithmiques"
+      "nombres-complexes"
     ],
     "cropCount": 1,
     "correctionCount": 1
@@ -890,8 +887,7 @@
     "session": "exeptionnel",
     "exerciseNumber": 8,
     "unitIds": [
-      "fonctions-exponentielles",
-      "arithmetique-z"
+      "fonctions-exponentielles"
     ],
     "cropCount": 1,
     "correctionCount": 2
@@ -1169,8 +1165,7 @@
     "session": "principale",
     "exerciseNumber": 1,
     "unitIds": [
-      "suites-numeriques",
-      "arithmetique-z"
+      "suites-numeriques"
     ],
     "cropCount": 1,
     "correctionCount": 2
@@ -1247,8 +1242,7 @@
     "session": "principale",
     "exerciseNumber": 8,
     "unitIds": [
-      "fonctions-logarithmiques",
-      "arithmetique-z"
+      "fonctions-logarithmiques"
     ],
     "cropCount": 1,
     "correctionCount": 2
@@ -1435,8 +1429,7 @@
     "session": "principale",
     "exerciseNumber": 1,
     "unitIds": [
-      "probabilites",
-      "suites-numeriques"
+      "probabilites"
     ],
     "cropCount": 2,
     "correctionCount": 1
@@ -1525,8 +1518,7 @@
     "session": "principale",
     "exerciseNumber": 1,
     "unitIds": [
-      "probabilites",
-      "nombres-complexes"
+      "probabilites"
     ],
     "cropCount": 1,
     "correctionCount": 1
